@@ -1,15 +1,85 @@
 {
-  "aktualisiert": "2026-11-28T16:04:24.134241+00:00",
+  "aktualisiert": "2026-11-29T16:07:28.422152+00:00",
   "zeitraum_tage": 7,
   "videos": [
     {
+      "kanal": "Christoph Magnussen",
+      "titel": "3 KI-Agents shippen deinen Code 🚢",
+      "link": "https://www.youtube.com/shorts/8QgNYX73jJE",
+      "video_id": "8QgNYX73jJE",
+      "thumbnail": "https://img.youtube.com/vi/8QgNYX73jJE/mqdefault.jpg",
+      "datum": "2026-11-29T16:00:38+00:00",
+      "datum_de": "29.11.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "MikesWorld",
+      "titel": "Gemini Notebook ist jetzt ein Monster: 1 PDF wird zu 8 Inhalten 🤯",
+      "link": "https://www.youtube.com/watch?v=WYjihtsKrN8",
+      "video_id": "WYjihtsKrN8",
+      "thumbnail": "https://img.youtube.com/vi/WYjihtsKrN8/mqdefault.jpg",
+      "datum": "2026-11-29T15:39:53Z",
+      "datum_de": "29.11.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Everlast AI",
+      "titel": "Claude hat soeben 1000 Apps gekillt - ALLES was du jetzt wissen musst",
+      "link": "https://www.youtube.com/watch?v=eiRBD8W3H3M",
+      "video_id": "eiRBD8W3H3M",
+      "thumbnail": "https://img.youtube.com/vi/eiRBD8W3H3M/mqdefault.jpg",
+      "datum": "2026-11-29T09:15:37+00:00",
+      "datum_de": "29.11.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "Klartext mit Ki",
+      "titel": "Gemini Notebook: Bedienungsanleitung einfach erklärt",
+      "link": "https://www.youtube.com/watch?v=mtVSRov2lKU",
+      "video_id": "mtVSRov2lKU",
+      "thumbnail": "https://img.youtube.com/vi/mtVSRov2lKU/mqdefault.jpg",
+      "datum": "2026-11-28T17:00:21Z",
+      "datum_de": "28.11.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Schlau mit KI",
+      "titel": "Warum ChatGPT lügt – und der eine Satz, der hilft",
+      "link": "https://www.youtube.com/watch?v=w7EtGXzhO3g",
+      "video_id": "w7EtGXzhO3g",
+      "thumbnail": "https://img.youtube.com/vi/w7EtGXzhO3g/mqdefault.jpg",
+      "datum": "2026-11-28T13:08:25Z",
+      "datum_de": "28.11.2026",
+      "quelle": "suche"
+    },
+    {
       "kanal": "Sele‘s KI-Studio",
-      "titel": "KI Tool 02 - Claude: Was kann die KI kostenlos?",
+      "titel": "Perplexity - Was kann die KI kostenlos? - KI-Tool 03",
+      "link": "https://www.youtube.com/watch?v=FrMVaxha6ZQ",
+      "video_id": "FrMVaxha6ZQ",
+      "thumbnail": "https://img.youtube.com/vi/FrMVaxha6ZQ/mqdefault.jpg",
+      "datum": "2026-11-28T10:33:12Z",
+      "datum_de": "28.11.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Sele‘s KI-Studio",
+      "titel": "Claude - Was kann die KI kostenlos? - KI-Tool 02",
       "link": "https://www.youtube.com/watch?v=oBaA2q-qqsk",
       "video_id": "oBaA2q-qqsk",
       "thumbnail": "https://img.youtube.com/vi/oBaA2q-qqsk/mqdefault.jpg",
       "datum": "2026-11-28T01:06:18Z",
       "datum_de": "28.11.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Metics Media | Deutsch",
+      "titel": "Claude AI: Deine Website in 5 Minuten Hochladen und Hosten (Website Veröffentlichen)",
+      "link": "https://www.youtube.com/watch?v=iIaTRixvPAM",
+      "video_id": "iIaTRixvPAM",
+      "thumbnail": "https://img.youtube.com/vi/iIaTRixvPAM/mqdefault.jpg",
+      "datum": "2026-11-27T16:30:25Z",
+      "datum_de": "27.11.2026",
       "quelle": "suche"
     },
     {
@@ -63,16 +133,6 @@
       "quelle": "suche"
     },
     {
-      "kanal": "Kevin Welter",
-      "titel": "Claude Code auf Windows installieren: Desktop-App und welches Claude Abo du brauchst | Kurs Teil 1",
-      "link": "https://www.youtube.com/watch?v=eL6brVtqLwc",
-      "video_id": "eL6brVtqLwc",
-      "thumbnail": "https://img.youtube.com/vi/eL6brVtqLwc/mqdefault.jpg",
-      "datum": "2026-11-26T20:38:46Z",
-      "datum_de": "26.11.2026",
-      "quelle": "suche"
-    },
-    {
       "kanal": "KIwi – KI einfach erklärt",
       "titel": "Codex Tutorial Deutsch: Codex CLI installieren &amp; richtig nutzen (GPT-6.2 Sol)",
       "link": "https://www.youtube.com/watch?v=17RiujmAYX0",
@@ -84,71 +144,11 @@
     },
     {
       "kanal": "Artience",
-      "titel": "10 KI-Tools, die du kostenlos nutzen kannst – Nr. 1 nutze ich täglich",
+      "titel": "Kostenlose KI-Tools: 10, die du kennen musst – Nr. 1 nutze ich täglich",
       "link": "https://www.youtube.com/watch?v=-kIstKM5VYc",
       "video_id": "-kIstKM5VYc",
       "thumbnail": "https://img.youtube.com/vi/-kIstKM5VYc/mqdefault.jpg",
       "datum": "2026-11-26T19:37:12Z",
-      "datum_de": "26.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Everlast AI",
-      "titel": "KI-Agenten machen jetzt ALLES am Computer! Der Mensch ist der Flaschenhals (Browser Use Interview)",
-      "link": "https://www.youtube.com/watch?v=a-IkqL0b17w",
-      "video_id": "a-IkqL0b17w",
-      "thumbnail": "https://img.youtube.com/vi/a-IkqL0b17w/mqdefault.jpg",
-      "datum": "2026-11-26T16:15:24+00:00",
-      "datum_de": "26.11.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "KI mit Dennis",
-      "titel": "Google Gemini auf Deutsch: Grundkurs für Anfänger in 12 Schritten",
-      "link": "https://www.youtube.com/watch?v=qiWSVS6IysI",
-      "video_id": "qiWSVS6IysI",
-      "thumbnail": "https://img.youtube.com/vi/qiWSVS6IysI/mqdefault.jpg",
-      "datum": "2026-11-26T16:00:39Z",
-      "datum_de": "26.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Klick für Klick",
-      "titel": "n8n 2.41: Kompletter Kurs — Fortgeschrittene Funktionen",
-      "link": "https://www.youtube.com/watch?v=d6yg63SPyOY",
-      "video_id": "d6yg63SPyOY",
-      "thumbnail": "https://img.youtube.com/vi/d6yg63SPyOY/mqdefault.jpg",
-      "datum": "2026-11-26T16:00:07Z",
-      "datum_de": "26.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "🫰Hasnain Tech Skills🫰",
-      "titel": "New AI Models Explained | Gemini 4, Claude &amp; ChatGPT — Which Is Best?",
-      "link": "https://www.youtube.com/watch?v=3uG1Rv83nog",
-      "video_id": "3uG1Rv83nog",
-      "thumbnail": "https://img.youtube.com/vi/3uG1Rv83nog/mqdefault.jpg",
-      "datum": "2026-11-26T15:25:08Z",
-      "datum_de": "26.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "AI-KnowHow",
-      "titel": "Agenten oder Skills? Was Anthropic Entwicklern rät",
-      "link": "https://www.youtube.com/watch?v=pUD4CBBrTts",
-      "video_id": "pUD4CBBrTts",
-      "thumbnail": "https://img.youtube.com/vi/pUD4CBBrTts/mqdefault.jpg",
-      "datum": "2026-11-26T15:20:18Z",
-      "datum_de": "26.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Agentenküche",
-      "titel": "KI Agent erstellen ohne Code (Claude + n8n): Angebote in Sekunden",
-      "link": "https://www.youtube.com/watch?v=iuZ9-b_SF7I",
-      "video_id": "iuZ9-b_SF7I",
-      "thumbnail": "https://img.youtube.com/vi/iuZ9-b_SF7I/mqdefault.jpg",
-      "datum": "2026-11-26T00:00:26Z",
       "datum_de": "26.11.2026",
       "quelle": "suche"
     }
