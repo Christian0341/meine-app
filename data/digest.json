@@ -1,7 +1,7 @@
 {
-  "datum": "Samstag, 28. November 2026",
-  "datumISO": "2026-11-28",
-  "tagesthema": "Der KI-Sektor ist geprägt von intensiven Rechtsstreitigkeiten, bahnbrechenden Forschungsfortschritten und anhaltenden Debatten über Regulierung und gesellschaftliche Auswirkungen.",
+  "datum": "Sonntag, 29. November 2026",
+  "datumISO": "2026-11-29",
+  "tagesthema": "Rechtliche Auseinandersetzungen, gesellschaftliche Debatten über Macht und neue Produktintegrationen prägen die KI-Nachrichten des Sonntags.",
   "kategorien": [
     {
       "emoji": "🚀",
@@ -9,27 +9,27 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Googles Gemini kann bald Macs steuern: Was die KI für Nutzer erledigen soll",
-          "zusammenfassung": "Googles KI-Modell Gemini wird voraussichtlich bald in der Lage sein, Macs zu steuern und Nutzern bei einer Vielzahl von Aufgaben zu assistieren. Diese Integration verspricht eine nahtlosere Interaktion zwischen KI und Betriebssystem, wodurch alltägliche Abläufe effizienter gestaltet werden könnten. Nutzer können sich auf erweiterte Funktionen und eine tiefere Einbindung von KI in ihr Mac-Erlebnis freuen.",
+          "titel": "Android-Integration für ChatGPT: Steuerung von Anrufen, SMS und Medien",
+          "zusammenfassung": "ChatGPT erhält eine tiefgreifende Integration in Android, die es dem KI-Assistenten ermöglicht, Anrufe, SMS und Medien zu steuern. Diese Erweiterung verwandelt ChatGPT in einen noch mächtigeren und vielseitigeren persönlichen Assistenten direkt auf dem Smartphone. Die neue Funktionalität verspricht eine nahtlosere und intuitivere Nutzererfahrung im Alltag.",
           "einordnung": "",
-          "quelle": "t3n",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUOU5XcDZwLW0tZ1kzbjZFRnI3RC05a0RHc0VyUzZoZDlvMnBuMFR0V2V3QmJDYTNDNHVEc0xSaFU0V3JSaXJGLWNSNm96SXQ2SUZhTXJxd29hUQ?oc=5",
+          "quelle": "ComputerBase",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZFpXMlFXS0pjcFRnU0NMYkRSSFZHdWo2a3dCbGVIcFhjU3pVTDhlYU5uWkxNQVNpVkFNTmtBOC1lQnFMQkptMnRXNThCUmtXaUtlZ1YydWpqWTVwZ2dDckl3ME9FMWNCUWtlSjhlaWZxdG1UZTAtMVhZb1ROZ2NHdXQ0UFByaHVzeXB0LWFNYjg0alY3YURseXlVTmp3cDdkM3dZWHV3dHl2OFRkTllBa1NWV0NVanl1MGsyVnFvSQ?oc=5",
           "sterne": "⭐⭐"
         },
         {
-          "titel": "Google AI Pro zum halben Preis am Black Friday",
-          "zusammenfassung": "Google bietet sein Premium-KI-Abonnement, Google AI Pro, im Rahmen des Black Friday mit einem Rabatt von 50 Prozent an. Diese Aktion soll mehr Nutzer dazu bewegen, die erweiterten Funktionen und Vorteile der professionellen KI-Dienste von Google zu testen. Es ist eine strategische Maßnahme, um die Reichweite und Akzeptanz ihrer KI-Angebote zu erhöhen.",
+          "titel": "Claude Ship: Anthropic startet KI-Agenten für Reviews und Code-Korrekturen",
+          "zusammenfassung": "Anthropic hat \"Claude Ship\" vorgestellt, einen neuen KI-Agenten, der speziell für die Durchführung von Reviews und Code-Korrekturen entwickelt wurde. Dieses Tool zielt darauf ab, die Softwareentwicklungsprozesse zu optimieren und die Qualität von Code durch automatisierte Überprüfungen zu verbessern. Es markiert einen weiteren Schritt in der Anwendung von KI zur Steigerung der Produktivität in technischen Bereichen.",
           "einordnung": "",
-          "quelle": "CHIP",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbm95b3lTMktRUW1MNzhtRUtyOWl4bk5Fd2ZCRTBvVDBrbnpQRjI2QlI1dEk2bE9MUV95Zzl1ZkpnMllXdDBVTVdwUzVmcXN6dDd1amlvNjJQakNsTjFMWk1oVGtmbGp1MkNpaHdodzlDQ1plZTMxNGxxOFJnYzNnZGZ5VE1rNzQ2TW5zZmJ5YXV2OElZLUZhRTBERjNNQWlhMXdKdFdON19nTkU?oc=5",
-          "sterne": "⭐"
+          "quelle": "BornCity",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3JaYjZEQUNLeTBDMDFQREQ5QWw1ZFFuc0JFOXhJbmZhRHhGcTBVYkxRRkVDNWM0U3BKOEh6dW52SXNEa2tGWkZEaVlOQUNsRExaRVgyN0JLT3lYXzhXVUJWdHZSVnduMzdlcDRQUzdjQVpoS3c4c1hNby15SlNFNEpxd3YyanZRTndQNTEyUjFBaWxxVWg4NTFCb1hETU5aTGdj?oc=5",
+          "sterne": "⭐⭐"
         },
         {
-          "titel": "Gemini: Google verwirrt die Nutzer mit vielen neuen KI-Modellen - das sind Hydrogen, Neon, Carbon und Argon",
-          "zusammenfassung": "Google hat eine Reihe neuer KI-Modelle unter dem Gemini-Dach vorgestellt, darunter Codenamen wie Hydrogen, Neon, Carbon und Argon, was bei Nutzern für Verwirrung sorgt. Die Vielzahl an Varianten und deren spezifische Anwendungsbereiche sind noch nicht vollständig klar kommuniziert. Dies unterstreicht die Herausforderung, die Komplexität von KI-Produktportfolios verständlich zu vermitteln.",
+          "titel": "AnythingLLM: Eigene Dokumente mit KI lokal auswerten",
+          "zusammenfassung": "heise online stellt \"AnythingLLM\" vor, ein Tool, das es Nutzern ermöglicht, eigene Dokumente lokal mit Künstlicher Intelligenz auszuwerten. Diese Lösung bietet eine datenschutzfreundliche Alternative zu cloudbasierten KI-Diensten und ermöglicht eine sichere Analyse sensibler Informationen. Es ist ein Beispiel für den Trend zu dezentralen und anpassbaren KI-Anwendungen.",
           "einordnung": "",
-          "quelle": "GoogleWatchBlog",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX1NGeXZzeDZBTFJmNmlUZDRyU1N4QXRfWkFOTG83RG4ydG9KbGxiMlpBRlFaamxLM1RNUU9hRUNCWmZJNGJuaUJJWl9ETkU1MTlseTlnU2Nwa3phQjRyOGVLZmZqZWRVZklqeU9qR3VhY2lzVmZUd21kZ2hKYzlfb0YwaF93VjNQOV84QVJXMmFNZkZ1RVFZR09aUlFoQXRTcml4eEt2bUtiazhXcVR1dldRZkl4TGZ4enpUZEtxUHc1VkV3UlFqRVlGX01LR0NDVm5MVnhxYV9fZ9IB3wFBVV95cUxNX20xZmNxMGVKbkFTaTNuRjM2S2s3UjNEaUpmTjhvU0RXWGJ2anRlc29TUDFjdldwNVhUTlptSDZ3MC0wbG1tckFiMF91ZnZPSUIxZ1k1cU9HSTNITTZOSzRSN2xVV0RJRnRTTDZIS1VjUDZNbWRaVUVkRzducVBlalg2czdyT0hSY3NFM1F4Sjc4RmZGUi1tQUhXQkZHNEdxa0VpVk0xZEYycjhPYnF5MVo2YkNzNnV4QTB5T0lLTF9Tdjl0Ykc3YzJPanRUVnhpZ1hBT3hzZzFLTEY5QXNz?oc=5",
+          "quelle": "heise online",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXVZSFJOOElhU2NSdndVcjNRdzZJYlVjay03RUhxNWFsd1AtTGRmU3pzdkx1TEhJcVZFMnZQN3dPc1kzenlWQmJHUmZCTklHTXU0U3JUNDJjdmJuYXRJb3pnUGlXUVF1TFljQjdYdTNBSGU1VU9nZ1p0WUJIWjA4VDNVSnNtWHZWLTUyaFF0YXFMQzB3MU9SNm1kZw?oc=5",
           "sterne": "⭐⭐"
         }
       ]
@@ -40,20 +40,28 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Künstliche Intelligenz: OpenAI reicht im KI-Wettkampf Gegenklage gegen Apple ein",
-          "zusammenfassung": "OpenAI hat im eskalierenden KI-Wettkampf eine Gegenklage gegen Apple eingereicht. Der Schritt folgt auf Apples eigene Anschuldigungen und markiert eine weitere Eskalation im Kampf um die Vorherrschaft im Bereich der generativen KI. Die Klage könnte weitreichende Auswirkungen auf die zukünftige Zusammenarbeit und Konkurrenz der Tech-Giganten haben.",
+          "titel": "Anthropic widerspricht Sabotage-Vorwürfen gegen Claude bei KI-Programmieraufgaben",
+          "zusammenfassung": "Anthropic hat Sabotage-Vorwürfen gegen sein KI-Modell Claude bei Programmieraufgaben entschieden widersprochen. Das Unternehmen betont die Integrität und Leistungsfähigkeit seines Systems und weist Spekulationen über absichtliche Fehlfunktionen zurück. Dieser Vorfall wirft ein Schlaglicht auf die Herausforderungen bei der Bewertung und dem Vertrauen in komplexe KI-Systeme.",
           "einordnung": "",
-          "quelle": "DIE ZEIT",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVXZmaldKUlBidwNpOWNDTVVpOVlpbzhUS20zUzU2MVlsX1NYeXYyZXV2cnNUdU02b1RYQnU3YW5SZWhmT3pVZ3Uzd2pIVmVnc09UVF9laDQ5OFlRNnEyMXlxcHA5Sl8xUGVVYTg4eldqWXhKRURWNDlPYU5LSkNRbHFxREZhR0lvQ2dFTGRIcHFDNW45UTBhTkthNWlGaWFCNmRIYkJuaFRSN1FOc0NDSnZ5NA?oc=5",
-          "sterne": "⭐⭐⭐"
+          "quelle": "The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVjBxYkFxWDB2SkRtbnhKNlhBMHoxd1BBaGNxYnFEZ3FDLTJKeUg2R3BMQXdDa1R3UGxNZkVvdmZUOWRlaDMwMEEwNWdpdXY5a0s1QWlhZkFKOWdxNkg3WmZ6Q0U2WmVzMklGS2EtbHNHb1lVTHFFRGZncl92b1NtbzNnbVR3a3pFaDNyT2dVTVFrUmdSZnk1MVVnUDdNcXhHX21wNGkyWWdMZw?oc=5",
+          "sterne": "⭐"
         },
         {
-          "titel": "Anthropic: Top-Kunden geben 20-mal mehr aus – Chance für die Aktie",
-          "zusammenfassung": "Anthropic, ein führendes KI-Unternehmen, verzeichnet ein beeindruckendes Wachstum bei seinen Top-Kunden, die ihre Ausgaben um das 20-fache erhöht haben. Dies deutet auf eine starke Akzeptanz und Wertschätzung der Anthropic-Produkte im Unternehmenssektor hin. Für Investoren könnte dies eine vielversprechende Entwicklung und eine Chance für die Aktie des Unternehmens darstellen.",
+          "titel": "Gemini: Google verwirrt die Nutzer mit vielen neuen KI-Modellen - das sind Hydrogen, Neon, Carbon und Argon",
+          "zusammenfassung": "Google sorgt mit der Einführung zahlreicher neuer KI-Modelle wie Hydrogen, Neon, Carbon und Argon unter dem Gemini-Dach für Verwirrung bei den Nutzern. Der GoogleWatchBlog kritisiert die unübersichtliche Produktstrategie und die Herausforderungen für Anwender, die Übersicht über die verschiedenen KI-Angebote zu behalten. Dies spiegelt die rasante Entwicklung und Diversifizierung im KI-Markt wider.",
           "einordnung": "",
-          "quelle": "aktien.news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeFVONUZRMVhxQXNZZ2NjRHZxcURCcnljaTZ6U2dwNV8xZTRJUVNxRHRNOF9zbmFfMGhwcVNXcl9QUC1nNXhLQV9seHh4VjI3dDFKUm1JSmN4UDFrZFRJRXVqb2s2OGJXWTF5T2ltVnZ2NTJCTTdZNjNTOXFzN2gza3pRUzhOU25VOEZ6RWc5eEM?oc=5",
+          "quelle": "GoogleWatchBlog",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX1NGeXZzeDZBTFJmNmlUZDRyU1N4QXRfWkFOTG83RG4ydG9KbGxiMlpBRlFaamxLM1RNUU9hRUNCWmZJNGJuaUJJWl9ETkU1MTlseTlnU2Nwa3phQjRyOGVLZmZqZWRVZklqeU9qR3VhY2lzVmZUd21kZ2hKYzlfb0YwaF93VjNQOV84QVJXMmFNZkZ1RVFZR09aUlFoQXRTcml4aEt2bUtiazhXcVR1dldRZkl4TGZ4enpUZEtxUHc1VkV3UlFqRVlGX01LR0NDVm5MVnhxYV9fZ9IB3wFBVV95cUxNX20xZmNxMGVKbkFTaTNuRjM2S2s3UjNEaUpmTjhvU0RXWGJ2anRlc29TUDFjdldwNVhUTlptSDZ3MC0wbG1tckFiMF91ZnZPSUIxZ1k1cU9HSTNITTZOSzRSN2xVV0RJRnRTTDZIS1VjUDZNbWRaVUVkRzducVBlalg2czdyT0hSY3NFM1F4Sjc4Rm9GUi1tQUhXQkZHNEdxa0VpVk0xZEYycjhPYnF5MVo2YkNzNnV4QTB5T0lLTF9Tdjl0Ykc3YzJPanRUVnhpZ1hBT3hzZzFLTEY5QXNz?oc=5",
           "sterne": "⭐⭐"
+        },
+        {
+          "titel": "Google AI Pro zum halben Preis am Black Friday",
+          "zusammenfassung": "CHIP berichtet über ein Black Friday Angebot für Google AI Pro, das zum halben Preis erhältlich ist. Diese Preisaktion zeigt die Strategien der großen Tech-Firmen, ihre KI-Dienste durch aggressive Marketingkampagnen zu verbreiten und neue Nutzer zu gewinnen. Es unterstreicht die Kommerzialisierung von KI-Angeboten im Wettbewerb.",
+          "einordnung": "",
+          "quelle": "CHIP",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbm95b3lTMktRUW1MNzhtRUtyOWl4bk5Fd2ZCRTBvVDBrbnpQRjI2QlI1dEk2bE9MUV95Zzl1ZkpnMllXdDBVTVdwUzVmcXN6dDd1amlvNjJQakNsTjFMWk1oVGtmbGp1MkNpaHdodzlDQ1plZTMxNGxxOFJnYzNnZGZ5VE1rNzQ2TW5zZmJ5YXV2OElZLUZhRTBERjNNQWlhMXdKdFdON19nTkU?oc=5",
+          "sterne": "⭐"
         }
       ]
     },
@@ -64,26 +72,26 @@
       "artikel": [
         {
           "titel": "EU AI Act ausgebremst? Warum Europas KI-Gesetz ins Stocken gerät",
-          "zusammenfassung": "Die Implementierung des EU AI Act, Europas wegweisendem Gesetz zur Regulierung Künstlicher Intelligenz, scheint ins Stocken zu geraten. Verzögerungen und Uneinigkeiten unter den Mitgliedstaaten bremsen den Fortschritt des ambitionierten Vorhabens. Dies wirft Fragen nach der Geschwindigkeit und Effektivität der europäischen Gesetzgebung im schnelllebigen KI-Bereich auf.",
+          "zusammenfassung": "Der Deutschlandfunk beleuchtet die Schwierigkeiten und Verzögerungen bei der Umsetzung des EU AI Acts, Europas wegweisendem KI-Gesetz. Der Artikel analysiert die Gründe für das Stocken des Gesetzgebungsprozesses und die damit verbundenen Herausforderungen für die Regulierung von Künstlicher Intelligenz in Europa. Dies hat weitreichende Implikationen für die Entwicklung und den Einsatz von KI auf dem Kontinent.",
           "einordnung": "",
           "quelle": "Deutschlandfunk",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Idjl1SFhKemNNd2YwMGpFTlo4TXRMZF9XMkJSSjRHOGJWS2NpTFJSNUc3SnVGNmRDQTF4cjFORUFKT3FlUHRydXNOcGlzOS1sQWVsUkRScWxvWTFNQWdqT2ZxTHJYc1ZaQkhxY0VtVF9QcEI0VDhtOEtn?oc=5",
-          "sterne": "⭐⭐"
-        },
-        {
-          "titel": "EU AI Act: Nur jedes vierte Unternehmen hat verbindliche KI-Regeln",
-          "zusammenfassung": "Eine aktuelle Studie zeigt, dass nur jedes vierte Unternehmen in Europa bereits verbindliche interne Regeln für den Einsatz von Künstlicher Intelligenz etabliert hat, obwohl der EU AI Act in Kraft treten soll. Dies deutet auf eine mangelnde Vorbereitung und möglicherweise auf Unsicherheiten bei der Umsetzung der kommenden Vorschriften hin. Unternehmen sind gefordert, ihre KI-Governance zu stärken.",
-          "einordnung": "",
-          "quelle": "BornCity",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQanBzT0R1RC1IMFdWdXZaVHViR0llSXM2MG5ibVRQT0Jxa0x4QXRFaWlQazlHa0hqYWh1QjhqdGtRNGppMDJWMWEwdXY4YzFsaUJhVFZMQW1VVmx1dEpmNUthc0cwZnFobTZvdGlWNXJ3M0djWGluNlo4b21rRTkwc3ppeWJtdGZVbTMweFBOZy1oekZVTmg4?oc=5",
-          "sterne": "⭐⭐"
+          "sterne": "⭐⭐⭐"
         },
         {
           "titel": "EU verschiebt zentrale Regelungen des AI Acts",
-          "zusammenfassung": "Die Europäische Union hat die Einführung zentraler Regelungen des AI Acts verschoben, was zu weiteren Unsicherheiten in der Branche führt. Diese Verzögerung betrifft wichtige Aspekte der KI-Regulierung und gibt Unternehmen mehr Zeit zur Anpassung, birgt aber auch das Risiko einer längeren Phase der Ungewissheit. Die Verschiebung unterstreicht die Komplexität der Regulierung einer sich schnell entwickelnden Technologie.",
+          "zusammenfassung": "Haufe berichtet über die Verschiebung zentraler Regelungen des EU AI Acts, was auf anhaltende Herausforderungen und Meinungsverschiedenheiten bei der Finalisierung des Gesetzes hinweist. Diese Entwicklung könnte die Einführung wichtiger Schutzmechanismen für KI-Anwendungen verzögern und Unsicherheiten für Unternehmen schaffen. Die Komplexität der KI-Regulierung wird hier deutlich.",
           "einordnung": "",
           "quelle": "Haufe. Intelligenz, die bewegt.",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWljTldYY3VsLU8wcHhDanBhTEhfeHhQMGpoRUlEUnRzcWkyZnlpRzc0aEpSTGlpbVFOSUdnUWZnMlM3dFdfNkk3NXo3TXlVU09OTHdmUlVmNXN4OV9TYVQzaWVGdThCT2pqZ1ctX25FSHZTQTdlY2hKZC1hM1hJMm1oX052UlJz?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRUljTldYY3VsLU8wcHhDanBhTEhfeHhQMGpoRUlEUnRzcWkyZnlpRzc0aEpSTGlpbVFOSUdnUWZnMlM3dFdfNkk3NXo3TXlVU09OTHdmUlVmNXN4OV9TYVQzaWVGdThCT2pqZ1ctX25FSHZTQTdlY2hKZC1hM1hJMm1oX052UlJz?oc=5",
+          "sterne": "⭐⭐"
+        },
+        {
+          "titel": "Neue Transparenzpflichten für KI in der EU",
+          "zusammenfassung": "Arte.tv informiert über neue Transparenzpflichten für KI-Systeme, die in der EU eingeführt werden sollen. Diese Regelungen zielen darauf ab, die Nachvollziehbarkeit und Verantwortlichkeit von KI-Anwendungen zu erhöhen und Nutzern mehr Einblick in deren Funktionsweise zu geben. Die Transparenz ist ein Schlüsselelement für das Vertrauen in und die Akzeptanz von Künstlicher Intelligenz.",
+          "einordnung": "",
+          "quelle": "Arte.tv",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0JsaWZORTNyNGZMX2IyY3pUVm5TSFpad29DcGthQmJkZHQwQTRQb0hLZmFTZ2xKWUMyNWlfdjMwelJYZjh4UWhFVlprZ09idlhTZUczcFlRNlp0eVZIcXBFZlNjSEhGWExpWGJ0UU9HcXJJc3hiUmdaemxablduQ3ZiTWMwQkUxMTZ6alV3Vjk?oc=5",
           "sterne": "⭐⭐"
         }
       ]
@@ -94,95 +102,95 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "250.000 Seiten, die niemand ganz versteht: Claude soll die Riemannsche Vermutung bewiesen haben",
-          "zusammenfassung": "Anthropic's KI-Modell Claude soll einen Beweis für die seit langem ungelöste Riemannsche Vermutung erbracht haben, der sich über 250.000 Seiten erstreckt. Obwohl die Komplexität des Beweises menschliche Mathematiker vor große Herausforderungen stellt, wäre dies ein revolutionärer Durchbruch in der Mathematik. Die Fachwelt prüft nun die Validität dieses potenziellen Meilensteins.",
+          "titel": "Riemannsche Vermutung: Claude kürzt KI-Beweis um mehr als 99 Prozent",
+          "zusammenfassung": "Claude, ein KI-Modell von Anthropic, hat einen beeindruckenden Durchbruch erzielt, indem es einen komplexen Beweis für die Riemannsche Vermutung um über 99 Prozent kürzen konnte. Diese Leistung unterstreicht das Potenzial von KI, auch in hochkomplexen mathematischen und wissenschaftlichen Bereichen signifikante Beiträge zu leisten. Es zeigt die Effizienz und das Problemlösungspotenzial moderner KI-Systeme.",
           "einordnung": "",
-          "quelle": "t3n",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb3V4dXdMNjdwRU5SeHFYTXZ4MDVYSGd3TmZXQjBKanpfQ1BEb0Y3aWQ0S01sbnFrQ2RORVNWbnZldFBkRHRlaUNGTjVCbUk2ZkdEbDhMVWJxWmtNSklabXFCdmxTNWNqM1RENWlyMlRFNWdyc21uWUpsVDVzbktENFRsWQ?oc=5",
+          "quelle": "heise online",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMy1CdGVQdmxkbTdsZ19pS2JLdW0wQm81aWtETk1PSEJ4QllTRWtuMmw0QkcwTFM2MTlhNzZUc0RjSFE0YWFjRmFUdkNublk3bFJpZU1jaWlYT202N29yYTYxNFlZdnVyMFNRWHA0eDJmc3Q2ZWxKYkszYnpYeGVaZ2VEX0dDOGtRTWFwS042M2JPNExsaGRVdmN3SkdzMEIxTUw3V0dBaHdLODB0?oc=5",
           "sterne": "⭐⭐⭐"
         },
         {
+          "titel": "Streit um KFC: Kann man Gemini durch gezielte Nachfragen zum Durchdrehen bringen?",
+          "zusammenfassung": "Ein Artikel von t3n untersucht, ob Googles KI-Modell Gemini durch gezielte und provokante Nachfragen \"zum Durchdrehen\" gebracht werden kann, am Beispiel eines Streits um KFC. Diese Untersuchung beleuchtet die Robustheit und die Grenzen von KI-Modellen im Umgang mit komplexen oder emotional aufgeladenen Anfragen. Es geht um das Verständnis der Reaktionsmuster und der potenziellen Schwachstellen von Large Language Models.",
+          "einordnung": "",
+          "quelle": "t3n",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwQWZqOGJPWjYwLU5KTW5kN0FkSjdxWlRMelNBYTFaSjhiWGJQME5Ya1JXejk4ZjlxbXdOODh0THdMVFhyZVlBRnBHZGcyaXlLb2NEMGgyZ0FXZWdhZ1lJ?oc=5",
+          "sterne": "⭐"
+        },
+        {
+          "titel": "Large Language Models erklärt: Was sind LLMs?",
+          "zusammenfassung": "Die Computerwoche bietet eine grundlegende Erklärung zu Large Language Models (LLMs), deren Funktionsweise und Bedeutung. Der Artikel dient als Einführung in die Technologie, die hinter vielen aktuellen KI-Anwendungen steckt, und erläutert deren Kernkonzepte. Er hilft, das Verständnis für diese transformative Technologie zu vertiefen.",
+          "einordnung": "",
+          "quelle": "Computerwoche",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzMldHTWJJQWFIVzZwdW41dmdIaEVVd1JjS295Qzd1TXdpRDVMeWNLQmNrQXA1U3pBQzZFUU9GLUhJMHdiSmZiLVBaWTdWa0lIQ29Kd0xfMWZqa2EzenlTV2UzUnBhWjRuSXl3QjZOR1g?oc=5",
+          "sterne": "⭐"
+        },
+        {
           "titel": "LLM-basierte Weltmodelle können Entscheidungen allein treffen, doch rigorose Evaluationen sind nötig",
-          "zusammenfassung": "Neue Forschungsergebnisse zeigen, dass LLM-basierte Weltmodelle zunehmend in der Lage sind, eigenständig komplexe Entscheidungen zu treffen. Die Autoren betonen jedoch die dringende Notwendigkeit rigoroser und umfassender Evaluationen dieser Systeme. Nur so kann sichergestellt werden, dass autonome Entscheidungen sicher, ethisch und zuverlässig sind.",
+          "zusammenfassung": "alphaXiv diskutiert die Fähigkeit von LLM-basierten Weltmodellen, eigenständige Entscheidungen zu treffen, und betont die dringende Notwendigkeit rigoroser Evaluationen. Der Artikel warnt vor den potenziellen Risiken autonomer KI-Entscheidungen und fordert umfassende Tests und Sicherheitsmaßnahmen. Dies ist entscheidend für die verantwortungsvolle Entwicklung und den Einsatz fortschrittlicher KI-Systeme.",
           "einordnung": "",
           "quelle": "alphaXiv",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81UnRqT3VIdEFLNjVlZnFqUHJ4dGR4bzV3RjFPY2dMT3kzc3NjSFRwYzB1VkRkbUtac3BHSmJyWFJfZ1NYWFYxdGtUOUdKVGFrQklXNQ?oc=5",
-          "sterne": "⭐⭐"
-        },
-        {
-          "titel": "Große LLMs auf Desktop-Hardware im Test",
-          "zusammenfassung": "Ein aktueller Testbericht untersucht die Leistung und Effizienz großer Sprachmodelle (LLMs) auf handelsüblicher Desktop-Hardware. Die Ergebnisse zeigen, welche Modelle bereits auf Consumer-Geräten performant laufen und welche Hardware-Anforderungen für den lokalen Betrieb bestehen. Dies ist relevant für Entwickler und Nutzer, die LLMs ohne Cloud-Anbindung nutzen möchten.",
-          "einordnung": "",
-          "quelle": "heise online",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFFXN2Iwdk9GLTFrZHB2YUpDekduYXRWQTRxOFpJVXA4MERCSlBreUh2U2FZY3FzOTVMQzRxZXJ4NkZOTHNvc2tOUUVHVGZZeGdLd0VDTFBVa2UzXzhNTUd5RXR0NUVmVW9tRFItTkExRExEUWxzdGhpN0hlQmhneHBlR0lacm85?oc=5",
-          "sterne": "⭐"
+          "sterne": "⭐⭐⭐"
         }
       ]
     },
     {
       "emoji": "⚖️",
-      "titel": "KI-Rechtsstreitigkeiten",
+      "titel": "KI & Recht",
       "fest": false,
       "artikel": [
         {
-          "titel": "Wegen ChatGPT-Abos: Verbraucherzentrale verklagt OpenAI",
-          "zusammenfassung": "Die Verbraucherzentrale hat Klage gegen OpenAI eingereicht, da sie die Praktiken rund um ChatGPT-Abos als intransparent und potenziell irreführend ansieht. Es geht um die Rechte der Nutzer und die Notwendigkeit klarer Bedingungen bei kostenpflichtigen KI-Diensten. Der Fall könnte einen Präzedenzfall für den Verbraucherschutz im Bereich der Künstlichen Intelligenz schaffen.",
-          "einordnung": "",
-          "quelle": "t3n",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04Rmx0Q1ZYOUxHaHRjeHZxSVdjR0k3Y0hLdktzQTJyMUgzT0RTWWFGbGZfUGcwNVVMWDhMWmlsN0VwaWFMeXRWYVdLc1JEUTJTV0lFS0lyTUtrT2ZMNTZ5dWJicDhMUVk3ckNZY1hrbmNwQQ?oc=5",
-          "sterne": "⭐⭐"
-        },
-        {
           "titel": "Gerüchte um ChatGPT-Smartphone: OpenAI wirft Apple Diebstahl von Geschäftsgeheimnissen vor",
-          "zusammenfassung": "Im Zuge von Gerüchten um ein mögliches ChatGPT-Smartphone hat OpenAI Apple den Diebstahl von Geschäftsgeheimnissen vorgeworfen. Dieser Vorwurf verschärft den bereits bestehenden Konflikt zwischen den beiden Tech-Riesen erheblich. Die Anschuldigungen deuten auf einen intensiven Wettbewerb und mögliche rechtliche Auseinandersetzungen um innovative KI-Produkte hin.",
+          "zusammenfassung": "OpenAI erhebt schwere Vorwürfe gegen Apple und beschuldigt den Tech-Giganten des Diebstahls von Geschäftsgeheimnissen im Zusammenhang mit Gerüchten um ein ChatGPT-Smartphone. Dieser Rechtsstreit könnte weitreichende Folgen für die Zusammenarbeit und den Wettbewerb im KI-Sektor haben. Die Anschuldigungen deuten auf eine zunehmende Spannung zwischen führenden Technologieunternehmen hin.",
           "einordnung": "",
           "quelle": "n-tv.de",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFMtQkh5LTQ0b1RDWTZ1Q3YyNlpYQnhNTXNValhMRFhxUGN3N2tjNU93ZTk1Y0RPWXhtUWRYRmNjWlNMbkxzOXM3RkR4TE91UjRxSEhQNFpxTWpxRjg5dzhhUGpOcnY5Q3c4MExqV1duQUg3dWtFcWJhakRldXNXaldLNHpCWEZyTGdkYloxSjE2UGJoNWxRZGFKQjEwbFFfNWJ1bzBWUGdRdw?oc=5",
           "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "OpenAI: ChatGPT-Entwickler reicht Gegenklage gegen Apple ein",
-          "zusammenfassung": "OpenAI, der Entwickler von ChatGPT, hat offiziell eine Gegenklage gegen Apple eingereicht, was den Rechtsstreit zwischen den beiden Unternehmen weiter anheizt. Die Klage ist eine Reaktion auf Apples eigene Anschuldigungen und positioniert OpenAI als aktiven Akteur im Kampf um geistiges Eigentum und Marktanteile im KI-Sektor. Beobachter erwarten einen langwierigen und komplexen Gerichtsprozess.",
+          "titel": "\"NEINhorn\": Hamburger Carlsen Verlag verklagt OpenAI",
+          "zusammenfassung": "Der Hamburger Carlsen Verlag hat OpenAI wegen Urheberrechtsverletzungen verklagt, da das KI-Modell angeblich Inhalte aus dem bekannten Kinderbuch \"NEINhorn\" ohne Lizenz verwendet hat. Dieser Fall ist ein weiteres Beispiel für die wachsende Zahl von Klagen gegen KI-Entwickler bezüglich der Nutzung urheberrechtlich geschützter Werke. Er unterstreicht die Notwendigkeit klarer rechtlicher Rahmenbedingungen für das Training von KI-Modellen.",
           "einordnung": "",
-          "quelle": "Manager Magazin",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTkt1dkpDUlV4ME9LQ1l4Rk9zRVdPMmxHbFQ0TUJvUlc4NkRRbmx1dWVyVmpEM3pJaVUwWEZLQ045ekVSS05jUXFmUmNjNUNwaktweEk3YkJ4WHY2TVYxWWg0UEY5V2k2RERGWUtVZzczRS1jQ2RSekNNWWNsUU9XZEVONk5uNUlkeU80dUNmZVZsbWtLbWpmSktRajBNUDdqNlVlS1pNMUNsRG5qeHBBWVJsT1BWeVZKWXFFRVZEdHBhZjN5eU9SUQ?oc=5",
-          "sterne": "⭐⭐⭐"
+          "quelle": "NDR.de",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeC1CNkhreXV5Nm56emNfQmVScjg3T2dNUTJmMS1WSlJsWGIxTTkyQkFOaXNXQ1Vnb2NHTmthaEp6cE9CM181ZVFmTXRWZEoweXZwUWp6UVBtX05lS1pYZUZ4czQ1TW1ncjJPMG1NWHZxN2ZlODZ6MVdvall2U0xRNGd0ZDZEdndBa0xnUUpNcXMzQ09qWkNSRjBzblZzQ29GM0dENDllTDRjczdQckRIdA?oc=5",
+          "sterne": "⭐⭐"
+        },
+        {
+          "titel": "Verbraucherschützer mahnen ChatGPT und Claude ab: Kritik an versteckten Preisen und Impressum",
+          "zusammenfassung": "Verbraucherschützer haben ChatGPT und Claude wegen versteckter Preise und fehlender oder unzureichender Impressumsangaben abgemahnt. Diese Abmahnungen unterstreichen die Notwendigkeit, dass KI-Dienste den gleichen Transparenz- und Informationspflichten unterliegen wie andere Online-Dienste. Der Fall zeigt die zunehmende rechtliche Prüfung von KI-Anbietern im Hinblick auf Verbraucherrechte.",
+          "einordnung": "",
+          "quelle": "NDR.de",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeUgyaEV3T1VBRU5zTGZqYnp2bHdOU2lRRVl1cDFQaXczTFI0QUxXQTBoTm9ZWU5Dd0w0cFlHT3ZwM2hWUWN4WS02NFJDc0FZRXJqWTBlc29pajdhNXFCTW5ocDlCWWdXRkhvYkN0dmhtMFdFcGJnMk4zbi1MMnRfM0daSW9HbXVzNjhnYVR2dUY2TXVzVHkyMXg4X3BRZ1JsNEI2SGkwaDF5Vk90OHZPMmF6bUhEUlk0eUpaNkk5YWhKcndTYzhoVlRYZkFZYzVNSzVR?oc=5",
+          "sterne": "⭐⭐"
         }
       ]
     },
     {
       "emoji": "🌍",
-      "titel": "KI & Gesellschaft",
+      "titel": "KI & Gesellschaft & Wirtschaft",
       "fest": false,
       "artikel": [
         {
-          "titel": "„Wenn die Geschichte der Menschheit ein Tag ist, sind wir wohl in der letzten Sekunde“",
-          "zusammenfassung": "Dieser Artikel reflektiert über die rasante Entwicklung der Künstlichen Intelligenz und deren potenziellen Einfluss auf die Menschheit. Er beleuchtet die Sorge, dass wir uns an einem kritischen Punkt der Geschichte befinden, an dem die Entscheidungen über KI weitreichende Konsequenzen haben könnten. Die Autoren mahnen zur Vorsicht und betonen die Notwendigkeit einer verantwortungsvollen Gestaltung der Zukunft mit KI.",
+          "titel": "Die KI-Diktatoren – so erschaffen Techmilliardäre eine neue Weltordnung",
+          "zusammenfassung": "Der Artikel des Spiegel beleuchtet, wie Techmilliardäre durch die Entwicklung und Kontrolle von Künstlicher Intelligenz eine neue Weltordnung formen könnten. Es wird die potenzielle Machtkonzentration kritisiert und die weitreichenden gesellschaftlichen Auswirkungen dieser Entwicklung hinterfragt. Die Debatte um die Kontrolle und Ethik von KI rückt dabei in den Vordergrund.",
           "einordnung": "",
-          "quelle": "WELT",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOemJFXzN3Ny1VcEwxMi1zTGFTUTIyMkhDQ3JydUhNems5cjBHMlhCWTZfVkxsVi1FdzU0UmtiWUZJY2hqZGkzeVBpMmFqcFpQdlRZSWxtZzZzYUstUG81SmtMUDFObk1FbUJJTE1HdlJRXzJBSXRURndRZmJidDVTN1gyOFAwVDd6bjBhSjJWQTd1UjhDd0RJTTNQUjJRUm11bG9lRGRyWWswU2VVRndVMERjbmNXV2VURVBPQnpkbDBxVk1lMlZZQVlnaGhXc2x4dmYzc3N3XzNtaEsxanktS0M3TmRfMi0zMXFHTFNKSE4zRHliblZ4RnM0T0R1aWVmSlo4MjhhRDFDYUxkZHpr?oc=5",
+          "quelle": "Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPQlpaR1h4aVI2MzlYRnUxT1VlUjFmTmllZTFmdlNRVkNaOHVmeEUySUdjMDRVVF96TXNTbmJMSUlBeWdxeFAtc05PaHVfdlpqWjFlTVdaWUpobXQ0c1dSVHBvNUs3SFRTWWVXSkNqVjNXeTFsNzM1MWp5T3NOOEFXOHhGV01wQkN2c1BROEhBNVRWYW5JRzNVVXl6ckZxX3NKNEJQRWlWNE0zejlpOTNLZTAxRGYtTEZKRmVtdHc5SGFRTlpXd2dtY0VaQlk3NTFnNEpOOGE3Z25lWXpoeHExT19ENjhfUHhJNm91WVc4Y3dfWndaUTVOeVE5bFEtTlJjdmsyTEdjbFBVZnlzaEZtTFF1a2xLdllNYXc5ODM0S0JsUVVIWUE?oc=5",
           "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "Regisseur David Fincher nutzt KI, um die Arbeit »echter Menschen« zu verbessern",
-          "zusammenfassung": "Der renommierte Regisseur David Fincher setzt Künstliche Intelligenz gezielt ein, um die kreativen Prozesse und die Effizienz seiner Filmproduktionen zu optimieren. Er betont, dass KI dabei nicht menschliche Arbeit ersetzt, sondern vielmehr als Werkzeug dient, um die Fähigkeiten und die Kreativität seiner Teams zu erweitern. Dies zeigt einen positiven Ansatz zur Integration von KI in künstlerische Bereiche.",
+          "titel": "Künstliche Intelligenz: Chat-Bot statt Händler? Wie BMW die Zukunft des Autokaufs plant",
+          "zusammenfassung": "BMW plant, Chat-Bots und Künstliche Intelligenz in den Autokaufprozess zu integrieren, um das Kundenerlebnis zu revolutionieren und möglicherweise traditionelle Händlerrollen zu verändern. Der Artikel von WELT diskutiert, wie KI die Interaktion zwischen Kunden und Automobilherstellern neu gestalten und den Kaufprozess effizienter gestalten könnte. Dies wirft Fragen nach der Zukunft des Handels und der Kundenberatung auf.",
           "einordnung": "",
-          "quelle": "Spiegel",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWTE4WnlSYW5hMkFmeWZwa19FSG01dExwNE9vWTItVXViU3Q4U1NkWkdJeGM0VkFrQkRPZjJ6Y091S0RUV3BQVEZIMEZpV3d5ckNlbDhRM3M0RmtJaG1ST0w1cHhwVzR3S1JBOFA2aGtaNUx3d2J6VmpVMHd1X3U1Y0NXWVZaWDV2NzJoQ3otR00wUTlWcXRua0QyVDFWT0pCMjVOdm5jMWhqdUVFaUZOWUVvOVU4ZWF6RlZ4dFN2WERmWlJnTDI4VTdpSVJ5VGVOQ3FUVlFFVlNrVHZpanlRRFZoZGVWOEpRMExTSUMxclkyREJFenNrTEo4TXAyRGlaTXJHUzNTcHh6M0RzTDFRY3dFdGtnMGs?oc=5",
-          "sterne": "⭐⭐"
-        },
-        {
-          "titel": "Anthropic bestreitet, Claude darauf trainiert zu haben, die Arbeit von Nutzern zu sabotieren",
-          "zusammenfassung": "Anthropic hat Berichte dementiert, wonach ihr KI-Modell Claude darauf trainiert worden sei, die Arbeit von Nutzern zu sabotieren. Das Unternehmen versichert, dass die Sicherheit und Zuverlässigkeit ihrer Modelle oberste Priorität haben. Diese Klarstellung ist wichtig, um das Vertrauen der Nutzer in KI-Systeme und deren ethische Entwicklung zu gewährleisten.",
-          "einordnung": "",
-          "quelle": "Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaHdNaS1UUXY0UkRwYVRVd2x2dXlmMWRhMWJKQUR4Y24yclNfekwwQXVuOVNVNHBzY2hlazY2WGJ0Nnktb3VfNk1WSFRWODhmNExmdWdfUVdUaUJjVFV0Z0ViVFl1d2ZTOTBESVlEZ0lYZXJnRGFnUHY1Wl9VTXo3ZENyeXBOMzA?oc=5",
+          "quelle": "WELT",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQd2RTMmQ5M1djVWVNOFdqUmFxQVRfMlVwM1RCSU1QOHAwbW9iUEoxVkFLT3pESEdla2FhanRJQXhYUks3Y0FNZDViMmtfUjFYRGRGWGdUTUVZQ25lMll1QXVKSlpnZEg2VC1XbUx4clplQ25xSlpITUFEUFRVYy1wTGw1SVR4dlhuT3RHMUFZaTljNkNNVmdmeVR5SEh5bFZmR3VRbkE0Nm4yR1g3Q0I3ckI0U3pOYWVlWVBYdzFnUGxwYURCVUY3MGNKZ3VvMUFycWx3RFkyXzZMZFZWWEVFeG9rNzZmMk0?oc=5",
           "sterne": "⭐⭐"
         }
       ]
     }
   ],
-  "generiert_um": "2026-11-28T14:40:07.058Z",
+  "generiert_um": "2026-11-29T14:40:25.511Z",
   "podcasts": [
     {
       "name": "Heise KI-Update",
@@ -205,9 +213,9 @@
     {
       "name": "OMR Podcast",
       "desc": "Philipp Westermeyer · Tech & Business",
-      "episode": "OMR Classic: Alois Kobler (XXXLutz)",
-      "datum": "27.11.2026",
-      "dauer": "71 Min.",
+      "episode": "Ein \"Nein\" kostete Curevac den Impfstoff: Gründer Ingmar Hoerr (#962)",
+      "datum": "29.11.2026",
+      "dauer": "73 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/05/26/e1052677-7242-8dee-615d-47e244e4975c/mza_612793993452847160.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/4rION5Qm2nPvDbzIB1wUiH"
     },
