@@ -1,7 +1,87 @@
 {
-  "aktualisiert": "2026-11-29T16:07:28.422152+00:00",
+  "aktualisiert": "2026-11-30T20:05:28.307663+00:00",
   "zeitraum_tage": 7,
   "videos": [
+    {
+      "kanal": "Christoph Magnussen",
+      "titel": "So gut ist ANTIGRAVITY: Orchestrator, Neon und Swarm im Test!",
+      "link": "https://www.youtube.com/watch?v=9vNKp10ER9Y",
+      "video_id": "9vNKp10ER9Y",
+      "thumbnail": "https://img.youtube.com/vi/9vNKp10ER9Y/mqdefault.jpg",
+      "datum": "2026-11-30T16:00:03+00:00",
+      "datum_de": "30.11.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "AI Ticker",
+      "titel": "Was passiert, wenn 1000 KI-Agenten in Minecraft aufeinandertreffen?",
+      "link": "https://www.youtube.com/watch?v=UhWwMWDru8A",
+      "video_id": "UhWwMWDru8A",
+      "thumbnail": "https://img.youtube.com/vi/UhWwMWDru8A/mqdefault.jpg",
+      "datum": "2026-11-30T09:00:02Z",
+      "datum_de": "30.11.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "LOGIN Radio",
+      "titel": "KI-Agenten außer Kontrolle: OpenAI-Vorfall, Claude-Streit, Apple-Klage (30.11.2026)",
+      "link": "https://www.youtube.com/watch?v=Y7FWW8p1Od4",
+      "video_id": "Y7FWW8p1Od4",
+      "thumbnail": "https://img.youtube.com/vi/Y7FWW8p1Od4/mqdefault.jpg",
+      "datum": "2026-11-30T06:34:33Z",
+      "datum_de": "30.11.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "ToolVibes",
+      "titel": "Ein KI-Agent programmiert mit - Folge 16 - Von null auf Docker und KI",
+      "link": "https://www.youtube.com/watch?v=9ZrdlRIdJMc",
+      "video_id": "9ZrdlRIdJMc",
+      "thumbnail": "https://img.youtube.com/vi/9ZrdlRIdJMc/mqdefault.jpg",
+      "datum": "2026-11-30T04:00:36Z",
+      "datum_de": "30.11.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Klartext mit Ki",
+      "titel": "LM Studio Bionic: Lokaler KI-Agent Schritt für Schritt",
+      "link": "https://www.youtube.com/watch?v=83KiNdE2l3c",
+      "video_id": "83KiNdE2l3c",
+      "thumbnail": "https://img.youtube.com/vi/83KiNdE2l3c/mqdefault.jpg",
+      "datum": "2026-11-29T17:00:17Z",
+      "datum_de": "29.11.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "KI Agenten Insider | GrokBot & Automation DE",
+      "titel": "Projekt dauert Tage? So macht dein KI-Agent mit Projekt-Logbuch jeden Morgen genau dort weiter",
+      "link": "https://www.youtube.com/watch?v=139DKXQ-xHs",
+      "video_id": "139DKXQ-xHs",
+      "thumbnail": "https://img.youtube.com/vi/139DKXQ-xHs/mqdefault.jpg",
+      "datum": "2026-11-29T17:00:14Z",
+      "datum_de": "29.11.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Julian Ivanov | KI-Automatisierung",
+      "titel": "Anthropics Ingenieure bauen keine KI-Agenten mehr (das machen sie stattdessen)",
+      "link": "https://www.youtube.com/watch?v=_PW0U0V4FF8",
+      "video_id": "_PW0U0V4FF8",
+      "thumbnail": "https://img.youtube.com/vi/_PW0U0V4FF8/mqdefault.jpg",
+      "datum": "2026-11-29T16:23:18Z",
+      "datum_de": "29.11.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Sascha Taschan",
+      "titel": "Ollama Grundkurs: Alles was du wissen musst in 15 Minuten",
+      "link": "https://www.youtube.com/watch?v=iXdCn4JmxsA",
+      "video_id": "iXdCn4JmxsA",
+      "thumbnail": "https://img.youtube.com/vi/iXdCn4JmxsA/mqdefault.jpg",
+      "datum": "2026-11-29T16:15:20+00:00",
+      "datum_de": "29.11.2026",
+      "quelle": "kanal"
+    },
     {
       "kanal": "Christoph Magnussen",
       "titel": "3 KI-Agents shippen deinen Code 🚢",
@@ -19,6 +99,16 @@
       "video_id": "WYjihtsKrN8",
       "thumbnail": "https://img.youtube.com/vi/WYjihtsKrN8/mqdefault.jpg",
       "datum": "2026-11-29T15:39:53Z",
+      "datum_de": "29.11.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Sele‘s KI-Studio",
+      "titel": "Make - KOSTENLOS automatisieren: Funktionen &amp; Limits - KI-Tool 04",
+      "link": "https://www.youtube.com/watch?v=1IxKUcQqeWI",
+      "video_id": "1IxKUcQqeWI",
+      "thumbnail": "https://img.youtube.com/vi/1IxKUcQqeWI/mqdefault.jpg",
+      "datum": "2026-11-29T13:26:18Z",
       "datum_de": "29.11.2026",
       "quelle": "suche"
     },
@@ -54,102 +144,12 @@
     },
     {
       "kanal": "Sele‘s KI-Studio",
-      "titel": "Perplexity - Was kann die KI kostenlos? - KI-Tool 03",
+      "titel": "Perplexity - KOSTENLOS nutzen: Funktionen &amp; Limits - KI-Tool 03",
       "link": "https://www.youtube.com/watch?v=FrMVaxha6ZQ",
       "video_id": "FrMVaxha6ZQ",
       "thumbnail": "https://img.youtube.com/vi/FrMVaxha6ZQ/mqdefault.jpg",
       "datum": "2026-11-28T10:33:12Z",
       "datum_de": "28.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Sele‘s KI-Studio",
-      "titel": "Claude - Was kann die KI kostenlos? - KI-Tool 02",
-      "link": "https://www.youtube.com/watch?v=oBaA2q-qqsk",
-      "video_id": "oBaA2q-qqsk",
-      "thumbnail": "https://img.youtube.com/vi/oBaA2q-qqsk/mqdefault.jpg",
-      "datum": "2026-11-28T01:06:18Z",
-      "datum_de": "28.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Metics Media | Deutsch",
-      "titel": "Claude AI: Deine Website in 5 Minuten Hochladen und Hosten (Website Veröffentlichen)",
-      "link": "https://www.youtube.com/watch?v=iIaTRixvPAM",
-      "video_id": "iIaTRixvPAM",
-      "thumbnail": "https://img.youtube.com/vi/iIaTRixvPAM/mqdefault.jpg",
-      "datum": "2026-11-27T16:30:25Z",
-      "datum_de": "27.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Archivalis AI Deutsch",
-      "titel": "Einstellungen 1: KI wählen und Gemini-Schlüssel einrichten – Anleitung | Archivalis AI",
-      "link": "https://www.youtube.com/watch?v=bKAa0h5T4ww",
-      "video_id": "bKAa0h5T4ww",
-      "thumbnail": "https://img.youtube.com/vi/bKAa0h5T4ww/mqdefault.jpg",
-      "datum": "2026-11-27T16:21:19Z",
-      "datum_de": "27.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Akademie4KI",
-      "titel": "Das beste kostenlose KI-Tool: So nutzt du Gemini Notebook richtig!",
-      "link": "https://www.youtube.com/watch?v=ENC31BYGwCQ",
-      "video_id": "ENC31BYGwCQ",
-      "thumbnail": "https://img.youtube.com/vi/ENC31BYGwCQ/mqdefault.jpg",
-      "datum": "2026-11-27T13:00:29+00:00",
-      "datum_de": "27.11.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "Julian Ivanov | KI-Automatisierung",
-      "titel": "Claude baut jetzt Programme für deinen Computer (Claude Apps)",
-      "link": "https://www.youtube.com/watch?v=BaU3xBi1K18",
-      "video_id": "BaU3xBi1K18",
-      "thumbnail": "https://img.youtube.com/vi/BaU3xBi1K18/mqdefault.jpg",
-      "datum": "2026-11-27T12:58:49Z",
-      "datum_de": "27.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Karo Edu",
-      "titel": "No Formulas – Excel Calendar with Holidays in 5 Steps (Claude AI)",
-      "link": "https://www.youtube.com/watch?v=DiRqAmdqwWQ",
-      "video_id": "DiRqAmdqwWQ",
-      "thumbnail": "https://img.youtube.com/vi/DiRqAmdqwWQ/mqdefault.jpg",
-      "datum": "2026-11-27T11:01:19Z",
-      "datum_de": "27.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "KI Agenten Insider | GrokBot & Automation DE",
-      "titel": "Meeting vorbei, und jetzt? Dein KI-Agent macht aus Notizen Protokoll, Aufgaben &amp; Mail-Entwürfe",
-      "link": "https://www.youtube.com/watch?v=NAFb-GePDyg",
-      "video_id": "NAFb-GePDyg",
-      "thumbnail": "https://img.youtube.com/vi/NAFb-GePDyg/mqdefault.jpg",
-      "datum": "2026-11-27T08:51:30Z",
-      "datum_de": "27.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "KIwi – KI einfach erklärt",
-      "titel": "Codex Tutorial Deutsch: Codex CLI installieren &amp; richtig nutzen (GPT-6.2 Sol)",
-      "link": "https://www.youtube.com/watch?v=17RiujmAYX0",
-      "video_id": "17RiujmAYX0",
-      "thumbnail": "https://img.youtube.com/vi/17RiujmAYX0/mqdefault.jpg",
-      "datum": "2026-11-26T20:20:24Z",
-      "datum_de": "26.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Artience",
-      "titel": "Kostenlose KI-Tools: 10, die du kennen musst – Nr. 1 nutze ich täglich",
-      "link": "https://www.youtube.com/watch?v=-kIstKM5VYc",
-      "video_id": "-kIstKM5VYc",
-      "thumbnail": "https://img.youtube.com/vi/-kIstKM5VYc/mqdefault.jpg",
-      "datum": "2026-11-26T19:37:12Z",
-      "datum_de": "26.11.2026",
       "quelle": "suche"
     }
   ]
