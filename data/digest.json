@@ -1,7 +1,7 @@
 {
-  "datum": "Mittwoch, 2. Dezember 2026",
-  "datumISO": "2026-12-02",
-  "tagesthema": "Der heutige Tag wird von Anthropic's Modellverzögerungen aus Sicherheitsgründen und dem Inkrafttreten wichtiger Verbote des EU-KI-Gesetzes geprägt, während Google neue KI-Produkte vorstellt und OpenAI ambitionierte Umsatzziele verfolgt.",
+  "datum": "Donnerstag, 3. Dezember 2026",
+  "datumISO": "2026-12-03",
+  "tagesthema": "Proaktive KI-Agenten und neue Hardware-Integrationen prägen den Markt, während Sicherheitsbedenken und EU-Regulierung das Tempo drosseln.",
   "kategorien": [
     {
       "emoji": "🚀",
@@ -9,27 +9,27 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Google Gemini 4 profitiert von rekursiver Selbstverbesserung",
-          "zusammenfassung": "Google Gemini 4 soll von einer rekursiven Selbstverbesserung profitieren, was eine neue Ära der KI-Entwicklung einläuten könnte. Diese Fähigkeit ermöglicht es dem Modell, aus eigenen Fehlern zu lernen und sich kontinuierlich zu optimieren. Es verspricht eine signifikante Steigerung der Leistungsfähigkeit und Autonomie von KI-Systemen.",
-          "einordnung": "Technologischer Fortschritt",
-          "quelle": "Golem",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWnFoOWxmczNNd1FvUVpNY0w1YTNaUU91VENFb1NKY2JWMUdVWHNiUUlZaVVRaUwyYWxQcW5YVy1NX1BpRFFicmdwV3FLcjMzTWNscERuR2QxblR2Yk1uRGg2UXB6NnRYTFpLemYxaTBxOHdZZ3E1LXgzQVhUUzUtaURIZ0lkMmxHazd6OTNZRnBZNlFnTFNrSFJGTnpzT29CdHc?oc=5",
-          "sterne": "⭐⭐"
+          "titel": "ChatGPT Dots: OpenAI weitet proaktive KI-Agenten auf Europa aus",
+          "zusammenfassung": "OpenAI macht seine proaktiven KI-Agenten ('dots') für eine breitere Nutzerschaft in Deutschland und Europa verfügbar. Die neuen Funktionen erlauben eigenständigere Interaktionen und erweiterte Alltagsunterstützung direkt in ChatGPT.",
+          "einordnung": "",
+          "quelle": "Golem.de",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOalZ2Z0poZ2dNZjdvU25RcDM4bjFJcDB4TkNCTGNTNmRzM1FUMDdoVm94N2NfbmxwNDlwQm9SQTFwTEtYb2VKM25KVlkyOXZ0V3JFdklIZHZyRlNRV1kxMWpZNnhzVHk1dzJ1NzBOdjRqZVhheFBidDhxR0tYUmFWcWJDYUpDdzZWUXlhRktMMWhIcUhVUWU3am0wbWpnM2Q5THJ2RXFBbWo?oc=5",
+          "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "Android XR: Googles erste KI-Smart Glasses mit Gemini starten - das kann die neue 'Intelligent Eyewear'...",
-          "zusammenfassung": "Google bringt seine ersten KI-Smart Glasses unter dem Namen Android XR auf den Markt, ausgestattet mit dem Gemini-Modell. Diese \"Intelligent Eyewear\" verspricht eine neue Dimension der Interaktion mit digitalen Informationen im Alltag. Die Brille integriert KI direkt in die visuelle Wahrnehmung der Nutzer.",
-          "einordnung": "Produktinnovation",
-          "quelle": "GoogleWatchBlog",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTDByX2tVbE9zaHU4QUF2STV4a0JXR1k0eTJ3WHo2b3JEODlWUzNvdTEwaTA5am5MZUs0R0RDVmNROGF3eV90cHFnSThmTm9OUjNLeWpoN3BoRm1Md1BCcS1MdGRfQkdqLWI5anVZaXRuQndDbHZsV0ZMOC01dVY2RGc5VWQ5ZDE3ZGR1czVEMVpzd1dWNktyUDk0ZV9ydjRXMFJUMzd1QkttS2RNYXI1RkM3SHB2Ymd3MjFQZlJhQkNiSkhzLTJJRUI3ZV9LeWpwMkR3T3VVSWxlTm0zeTM00gHkAUFVX3lxTE55bW50QXNkbUtwcEVKSW1MYnFkU3FDX1RrbUdZUUNHamgxMVR3Q2tUS2JsaHNuNUxKMjZwdTY0UXRSN01IUWNYZ3UyVXNwRTIzQVNPWVR2WFdIWjlhWVJETVFRQURIMW5FTnJ2VjctOWZMVnA0YTB1SEh4SEliak5lc2d0bkhKR0FES1JuMlduRjR4TW5wdXRYNDAzb3NXOHoyRFBobVFuUW1CR0l3TnkydHRoR1p2NXp3UF9LU1YzbXRVSGVtM1l0c1FtT3RTWjZGZTNOdmg3cFo5VHlIMWNmc2RPZA?oc=5",
-          "sterne": "⭐⭐"
+          "titel": "Google verkürzt Reaktionszeit der KI-Sprachausgabe deutlich mit Gemini 4 Live",
+          "zusammenfassung": "Google hat Gemini 4 Live vorgestellt und dabei die Latenz der Sprachausgabe drastisch verkürzt. Nutzer profitieren von nahezu verzögerungsfreien, flüssigen Gesprächen mit dem KI-Assistenten.",
+          "einordnung": "",
+          "quelle": "heise online",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXNDTUhmLWFkOU0wanJmWU9idHRMM18zSUpBZlJoaC0tZ2g3VjFELVJNTFlLYmJrOHoxOExLZHp6ZzBoc0lIbXlGSGpoTE1JWk15alA0ZWRFS1FVWVNaLWRIeDJQNmptT204ZWRWMjRVM0hpRTFfTFVFZ3JNR0RQZmgxd1IwZllaTXVxRDV6eEJYS09FQy1iVUpKdktsbURIUGFxaHg3UmJVX25vNVBjMjRzOUxXTEQ0REE?oc=5",
+          "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "ChatGPT vorinstalliert auf Lenovo-PCs: OpenAI verspricht 100 Dollar für die Nutzung",
-          "zusammenfassung": "Lenovo wird ChatGPT auf seinen PCs vorinstallieren, und OpenAI bietet Nutzern einen Bonus von 100 Dollar für die Aktivierung an. Diese Partnerschaft zielt darauf ab, die Verbreitung von ChatGPT im Endverbrauchermarkt zu beschleunigen. Es ist ein strategischer Schritt, um KI-Anwendungen direkt in den Alltag der Nutzer zu integrieren.",
-          "einordnung": "Produktintegration",
-          "quelle": "PC Games Hardware",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb0lVVTlNcHNoQXFtX0gzVWxqSmh3YmNXZ3NjdGsxb3BGMHhvN3UxdFR0Z1VFRG5YVGMxWndjbnBjNXFwTHVDQ0t3QS1acFd4NTJhTUU1RVZaQzQzMzJnSmlXZVdSbDdwRFZfVFBUZ2hRM2VsSFJSREh2b2xvcUlHWTFLdEVlWm5XNTNPcG5lOFE3TjFBbjhQQWNvcnhMNll5NXlYUXBONUxvRlA1SjhjMjdIQWI4VVZKeWtVQUR3WGdhcXVZaFhfZ0NXUW5qQ0J1RVJvNUlVd1BrZTZReExoTFhaNVUyN1o5dHZtTmpGUDlGekpLTDV4N2FKYldDUG8?oc=5",
+          "titel": "Auch für Gratis-Nutzer: KI-App Claude läuft auf der Apple Watch",
+          "zusammenfassung": "Anthropic bringt seine KI-Anwendung Claude direkt auf die Apple Watch. Damit können ab sofort auch kostenlose Nutzer Sprach- und Textanfragen unkompliziert am Handgelenk abwickeln.",
+          "einordnung": "",
+          "quelle": "Handelsblatt",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ1ZWMVVDdUZpLXJBTjMtTk1lMDd4Z0F0UVJUaDVGeXp6aWVieTMxd0tveUpSRENRQl9OOXo1ckxSM25zTUFXOS1zZm9FMk9OSjRURngtVFRWWXNKQ1ZCVllNa2VrRVk5R3AwQnNlRm50VV9nUUhsdTlRZFlwR3V4eWQ1bEtUeWNYUjAwRkVEN0djZnFyQ01hZmF0S3pvRWN3ajhFd19XQ1RGay1CYWRNVFBJQTZUTVVDclVETWpiRzU2NmhsUHdj?oc=5",
           "sterne": "⭐⭐"
         }
       ]
@@ -40,20 +40,28 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Claude-Sabotage? Anthropic widerspricht, räumt aber Fehler ein",
-          "zusammenfassung": "Anthropic hat Berichte über eine angebliche \"Sabotage\" des Claude-Modells dementiert, räumte jedoch Fehler in internen Prozessen ein. Das Unternehmen versichert, dass die Sicherheit und Integrität seiner KI-Systeme oberste Priorität haben. Dieser Vorfall wirft Fragen zur internen Governance und Transparenz bei KI-Entwicklern auf.",
-          "einordnung": "Unternehmenskommunikation",
-          "quelle": "t3n",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yOFUta1BRMUdoa1hvNDVKUnNMd0lYM3d5UVk3ZGg1YmZtNFE2S3RHVjR4NXFsTDVMclRydHV5VjNFSFNUUEtqMlZ3VmpLbmItdWl1cjl0TVZsdFl3TlR2R09KRllCd2I5RzZKRGdR?oc=5",
+          "titel": "Künstliche Intelligenz: Anthropic verzögert neues KI-Modell wegen Sicherheitsbedenken",
+          "zusammenfassung": "Anthropic schiebt die Veröffentlichung eines neuen KI-Modells auf. Grund dafür sind interne Sicherheitsbedenken und zusätzliche Prüfprozesse, um unbeabsichtigte Risiken zu minimieren.",
+          "einordnung": "",
+          "quelle": "DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXU1MWVFaExQZnNTOEdjR2F5VEJCTEFjVldwU1g1bUg0SFRXT0JyVENDMWR2aHNaWFptUE41bE45a01tbktkdGZIRmNMRXBLdVZBR19hdlJtQkFVTmJDZlpyTjZtZFhNMzJQdVdHamkzQVlMYnE5cTlZS2tJTUo4Z3I0SXRFbmFWTXdIcnprS2p6TlgzMFRIOU5Lb0Y2cDVNRTdQUlh3?oc=5",
+          "sterne": "⭐⭐⭐"
+        },
+        {
+          "titel": "Künstliche Intelligenz: Amazons plötzliche Attacke auf alle",
+          "zusammenfassung": "Amazon startet eine massive Offensive im KI-Sektor und attackiert etablierte Marktführer mit neuen Angeboten. Der Konzern will seine Marktposition im Cloud- und Enterprise-Segment spürbar ausbauen.",
+          "einordnung": "",
+          "quelle": "WELT",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSlYzYVZ4YXNNZEVCQ2l2ME5BYmVmY3hvTFFCd1FhaVhGVTJfQjh3aDdILXl0UVJ6elpIUUNGNnNtOG5GLTBzVEI3SF9JWkVMclo0MGJxaG5HYzZpOFRfTEtCWktLRlhDWVZGMmVNZDE3c29zVERrN2tCQVpBWklsX2lxMm1WNDlGMmNDZUlmbGpzZElZaGpPRllJQVhDNlh3ZVEzdFUyaTFVUW9hSDk3eV9DX3NxY3QyUTJOc29ENWIxdzg?oc=5",
           "sterne": "⭐⭐"
         },
         {
-          "titel": "Google nimmt Abstand von umstrittener Richtlinie zum KI-Training",
-          "zusammenfassung": "Google hat eine umstrittene Richtlinie aufgegeben, die das Training seiner KI-Modelle mit öffentlich zugänglichen Daten ohne explizite Zustimmung erlaubte. Dieser Schritt folgt auf breite Kritik und zeigt Googles Reaktion auf Bedenken hinsichtlich Datenschutz und Urheberrecht. Das Unternehmen signalisiert damit eine Anpassung seiner Datenstrategie.",
-          "einordnung": "Datenschutzstrategie",
-          "quelle": "heise online",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVWJPMDRxcDJ1ZlIxZEJEdDZHOVNRdFdqZXVZcnA2czNLZ1FKMnpIVlVwenN4X0V1dUFnWDFTWXp1NnR0RXB2bXVqUnZNcFY3UEdOSkNvS3FaODJlVHBUY2hqSl9rYmRBb1owemJsdXE4QVctNUItVnRwN2pDZ1doNHhvdE51T1hsUmtadHRhYTN6Q18tTldST2g4RXppLTVhY3E2enFtOVA?oc=5",
-          "sterne": "⭐⭐"
+          "titel": "Claude-Sabotage? Anthropic widerspricht, räumt aber Fehler ein",
+          "zusammenfassung": "Nach Berichten über angebliche Sabotage-Vorgänge rund um Claude hat Anthropic klärend eingegriffen. Man widerspricht dem Verdacht, räumt gleichzeitig jedoch technische Fehler bei Updates ein.",
+          "einordnung": "",
+          "quelle": "t3n",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yOFUta1BRMUdoa1hvNDVKUnNMd0lYM3d5UVk3ZGg1YmZtNFE2S3RHVjR4NXFsTDVMclRydHV5VjNFSFNUUEtqMlZ3VmpLbmItdWl1cjl0TVZsdFl3TlR2R09KRllCd2I5RzZKRGdR?oc=5",
+          "sterne": "⭐"
         }
       ]
     },
@@ -63,25 +71,17 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "EU-KI-Gesetz: Verbot sexualisierter Deepfakes gilt ab 2. Dezember",
-          "zusammenfassung": "Ab dem 2. Dezember 2026 tritt das Verbot von sexualisierten Deepfakes im Rahmen des EU-KI-Gesetzes in Kraft. Diese Regelung zielt darauf ab, Missbrauch von KI-Technologien zu bekämpfen und den Schutz von Personen zu stärken. Es ist ein wichtiger Schritt zur Regulierung ethisch bedenklicher KI-Anwendungen.",
-          "einordnung": "Gesetzesinkrafttreten",
-          "quelle": "BornCity",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNalhxclJpNDJNTjNkNkoza1BibDBzenM4WXB1QzVVUl9KVk82dTQ5LW9KZjZ0cDZMN2FQNXZRQ3RqUnJvd0kySHB4dExiNVBkR1BabEU5MENETFdnM242V2JXNXppalppeXVzOC1SVUhzZHAzRWk5cmFpMUY5eUUza2ZvZWE4MDB4enZkbUh0cXhiaWRV?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
           "titel": "EU-KI-Verordnung: Verbote ab 2. Dezember 2026",
-          "zusammenfassung": "Die EU-KI-Verordnung führt ab dem 2. Dezember 2026 eine Reihe von Verboten für bestimmte KI-Anwendungen ein. Dazu gehören Systeme, die ein hohes Risiko für Grundrechte darstellen, wie etwa soziale Scoring-Systeme oder manipulative KI. Dies markiert einen entscheidenden Tag für die europäische KI-Regulierung.",
-          "einordnung": "Gesetzesinkrafttreten",
+          "zusammenfassung": "Mit dem heutigen Tag treten wichtige Verbote der europäischen KI-Verordnung in Kraft. Unternehmen müssen strengere Regeln und Compliance-Vorgaben für bestimmte Hochrisiko-Anwendungen einhalten.",
+          "einordnung": "",
           "quelle": "NeoTeo",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Pd0dnSmFiUlUyU1BCdERyUWxfVG5wZy1DbVdkeElMamFMR2xrSVNnWDREbkg4WkVwNGpwQWF3QmRldlBNMmdoZU40ZWV3U240Z1dPSHlCQlFTelpWdDVua3gwekl4c3YxOC15eEpXSGxIb2lsQm53ZTZmdGdybFE?oc=5",
           "sterne": "⭐⭐⭐"
         },
         {
           "titel": "EU AI Act ausgebremst? Warum Europas KI-Gesetz ins Stocken gerät",
-          "zusammenfassung": "Trotz des Inkrafttretens einiger Teile des EU AI Act gibt es Berichte, dass die Umsetzung des Gesetzes ins Stocken gerät. Bürokratische Hürden und Uneinigkeiten zwischen den Mitgliedstaaten verzögern die vollständige Implementierung. Dies könnte die Wirksamkeit der Regulierung beeinträchtigen und den europäischen KI-Markt verunsichern.",
-          "einordnung": "Gesetzesumsetzung",
+          "zusammenfassung": "Hinter den Kulissen gibt es Diskussionen um die praktische Umsetzung des EU AI Act. Kritiker und Branchenvertreter bemängeln unklare Leitlinien und Verzögerungen bei der Implementierung.",
+          "einordnung": "",
           "quelle": "Deutschlandfunk",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Idjl1SFhKemNNd2YwMGpFTlo4TXRMZF9XMkJSSjRHOGJWS2NpTFJSNUc3SnVGNmRDQTF4cjFORUFKT3FlUHRydXNOcGlzOS1sQWVsUkRScWxvWTFNQWdqT2ZxTHJYc1ZaQkhxY0VtVF9QcEI0VDhtOEtn?oc=5",
           "sterne": "⭐⭐"
@@ -94,102 +94,70 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Large Language Models erklärt: Was sind LLMs?",
-          "zusammenfassung": "Dieser Artikel erklärt grundlegend, was Large Language Models (LLMs) sind und wie sie funktionieren. Er beleuchtet die Architektur und die Trainingsprinzipien dieser mächtigen KI-Systeme. Es dient als Einführung für ein breiteres Publikum, um die Technologie hinter ChatGPT und ähnlichen Modellen zu verstehen.",
-          "einordnung": "Grundlagenwissen",
-          "quelle": "Computerwoche",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzMldHTWJJQWFIVzZwdW41dmdIaEVVd1JjS295Qzd1TXdpRDVMeWNLQmNrQXA1U3pBQzZFUU9GLUhJMHdiSmZiLVBaWTdWa0lIQ29Kd0xfMWZqa2EzenlTV2UzUnBhWjRuSXl3QjZOR1g?oc=5",
-          "sterne": "⭐"
+          "titel": "Google Gemini 4 profitiert von rekursiver Selbstverbesserung",
+          "zusammenfassung": "Neueste Einblicke in Googles Gemini 4 zeigen den Einsatz von rekursiver Selbstverbesserung. Das Modell optimiert seine eigenen Trainingsdaten und Algorithmen schrittweise autonom.",
+          "einordnung": "",
+          "quelle": "Golem.de",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWnFoOWxmczNNd1FvUVpNY0w1YTNaUU91VENFb1NKY2JWMUdVWHNiUUlZaVVRaUwyYWxQcW5YVy1NX1BpRFFicmdwV3FLcjMzTWNscERuR2QxblR2Yk1uRGg2UXB6NnRYTFpLemYxaTBxOHdZZ3E1LXgzQVhUUzUtaURIZ0lkMmxHazd6OTNZRnBZNlFnTFNrSFJGTnpzT29CdHc?oc=5",
+          "sterne": "⭐⭐⭐"
         },
+        {
+          "titel": "Analytica: Weiches propositionales Schlussfolgern für robuste und skalierbare LLM-gestützte Analysen",
+          "zusammenfassung": "Ein neues wissenschaftliches Paper stellt 'Analytica' vor, einen Ansatz für robusteres und skalierbareres logisches Schließen in großen Sprachmodellen.",
+          "einordnung": "",
+          "quelle": "alphaXiv",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUSjV3Zms5QU1ZYUJyVmFUYi14MWJXQWhMcWxTZUVhVWd1cUtsUUZpMmFXRUxqNFE5U2dhX0J5TU5XbU1keXZjbzAwWUprMUVrT3YweQ?oc=5",
+          "sterne": "⭐⭐"
+        }
+      ]
+    },
+    {
+      "emoji": "🏛️",
+      "titel": "KI & Politik",
+      "fest": false,
+      "artikel": [
+        {
+          "titel": "Grundsatzprogramm: SPD lässt Drittel der Thesen von KI schreiben",
+          "zusammenfassung": "Die SPD sorgt mit einem unkonventionellen Schritt für Aufsehen: Ein Drittel der Thesen für ihr neues Grundsatzprogramm wurde von Künstlicher Intelligenz verfasst.",
+          "einordnung": "",
+          "quelle": "FAZ",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2U1akY3dW9wblRBeHdRX05WMkduLUpfWG1WYUl3TmJKeGNzVFRiLTdnLVNwbnRoVy1ERGo2QnNqcUZGU1lYc2lMaWMxUTAtR2JvV3NFNGxveXlOcjQ0Z1RDWGpqUkphamNUSWtQbXZZWk9VdVB6YnkzRU45cXd4UDlZdVNscjN6akhFM01GZzdXb3h4eTV4WkVHdF9WR1lILXU1b0Z4dmRZbWRhSUktYlFxNWU5NXlvX2hscUk4X0RWNGZ3X1E?oc=5",
+          "sterne": "⭐⭐⭐"
+        },
+        {
+          "titel": "Künstliche Demokratie und die EU-KI-Verordnung",
+          "zusammenfassung": "Die Einbindung von KI in politische Prozesse und Parteiarbeit wirft neue Fragen im Kontext der EU-KI-Verordnung und demokratischer Transparenz auf.",
+          "einordnung": "",
+          "quelle": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTZfbTd2X19IMUxXUUVCTVNqMWs4QmdUUV9Ma3hjWVdPYWk5bXl5c1J3V1k2a2JBeTJRb1JIR3VMeXJTQ1YybjhsWlVVZ3BiZG1VWDcyQUs5MGVESXRIRGdDX3haWkFuaWlwWHIyR05ZSkI5QVNVeWIyQ2dLNnVTcUF6VTlTaVdRQ1FmQQ?oc=5",
+          "sterne": "⭐⭐"
+        }
+      ]
+    },
+    {
+      "emoji": "💻",
+      "titel": "Lokale KI & Hardware",
+      "fest": false,
+      "artikel": [
         {
           "titel": "Große LLMs auf Desktop-Hardware im Test",
-          "zusammenfassung": "Ein Testbericht untersucht die Leistungsfähigkeit großer Sprachmodelle (LLMs) auf handelsüblicher Desktop-Hardware. Die Ergebnisse zeigen, welche Modelle bereits effizient lokal ausgeführt werden können und welche Hardwareanforderungen bestehen. Dies ist relevant für Entwickler und Nutzer, die LLMs offline nutzen möchten.",
-          "einordnung": "Praxistest",
+          "zusammenfassung": "Ein ausführlicher Test zeigt, wie gut aktuelle Large Language Models mittlerweile direkt auf lokaler Desktop-Hardware ohne Cloud-Anbindung laufen.",
+          "einordnung": "",
           "quelle": "heise online",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFFXN2Iwdk9GLTFrZHB2YUpDekduYXRWQTRxOFpJVXA4MERCSlBreUh2U2FZY3FzOTVMQzRxZXJ4NkZOTHNvc2tOUUVHVGZZeGdLd0VDTFBVa2UzXzhNTUd5RXR0NUVmVW9tRFItTkExRExEUWxzdGhpN0hlQmhneHBlR0lacm85?oc=5",
-          "sterne": "⭐⭐"
-        },
-        {
-          "titel": "Open-Source-LLMs als Wettbewerbsvorteil: Kontrolle, Compliance und Kosten im Griff?",
-          "zusammenfassung": "Der Artikel analysiert, inwiefern Open-Source-LLMs einen Wettbewerbsvorteil bieten können, insbesondere hinsichtlich Kontrolle, Compliance und Kosten. Unternehmen können durch den Einsatz offener Modelle mehr Transparenz und Anpassungsfähigkeit gewinnen. Es werden die Vor- und Nachteile dieser Strategie im Unternehmenskontext beleuchtet.",
-          "einordnung": "Technologieanalyse",
-          "quelle": "Golem",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTzBuU3pMRnloSlZzaU5nczlCYXU1aUprOXRjZHBaTW1LR2haQWdJVWZiWGdRV3k1RzVFWVZnanBCR0dGTFdLb0hDRUNaanhPMXdJUWYyMmc4a3pfLUl0ZEtTU0JIajRRVkdhYWhteDJERHQtV1dfYzlpb004eU1Ba0hnUVFpdFZJd1A0WDNYUU5PQ25WUnJOTjdYUkJGc3U3bFhRMmUwRTctRloxMW5jckdINGVudHhoR29BRWc1bEo?oc=5",
-          "sterne": "⭐⭐"
-        }
-      ]
-    },
-    {
-      "emoji": "🛡️",
-      "titel": "KI-Sicherheit & Entwicklungspausen",
-      "fest": false,
-      "artikel": [
-        {
-          "titel": "Künstliche Intelligenz: Anthropic verzögert neues KI-Modell wegen Sicherheitsbedenken",
-          "zusammenfassung": "Anthropic hat die Veröffentlichung seines nächsten großen KI-Modells aufgrund von Sicherheitsbedenken verschoben. Das Unternehmen möchte sicherstellen, dass das Modell umfassend getestet wird, um potenzielle Risiken zu minimieren. Diese Verzögerung unterstreicht den wachsenden Fokus auf verantwortungsvolle KI-Entwicklung.",
-          "einordnung": "Sicherheitsbedenken",
-          "quelle": "DIE ZEIT",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXU1MWVFaExQZnNTOEdjR2F5VEJCTEFjVldwU1g1bUg0SFRXT0JyVENDMWR2aHNaWFptUE41bE45a01tbktkdGZIRmNMRXBLdVZBR19hdlJtQkFVTmJDZlpyTjZtZFhNMzJQdVdHamkzQVlMYnE5cTlZS2tJTUo4Z3I0SXRFbmFWTXdIcnByS2p6TlgzMFRIOU5Lb0Y2cDVNRTdQUlh3?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "KI-Sicherheit: Anthropic verzögert nächstes Pre-Training",
-          "zusammenfassung": "Anthropic hat das Pre-Training seines neuen KI-Modells aus Sicherheitsgründen auf unbestimmte Zeit verschoben. Das Unternehmen betont die Notwendigkeit gründlicher Sicherheitsüberprüfungen, bevor das Modell weiterentwickelt oder veröffentlicht wird. Dies zeigt eine Priorisierung der KI-Sicherheit über schnelle Markteinführung.",
-          "einordnung": "Entwicklungsverzögerung",
-          "quelle": "heise online",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS09fcS1RMEpmVFBtSkFJVjNLeVZNVGxNa2FZZTZPTmJ6V1FyenJpbHc0Sm9GUnVUcmg0bVNwa2FpWDNDSlRmYUdBbm56cERmWDVaN1k4VnhsVG9kUHJlb2N5WlhXVGlETllWY2Jub1ktd3U1SHNJNVNOVHpaSXp5SGRZTnk5QWxQRUtGU20tVjZyZlRrck05Q24zbEh0QQ?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "Künstliche Intelligenz: Anthropic verzögert KI-Modell um „mindestens sechs Wochen“",
-          "zusammenfassung": "Anthropic verschiebt die Einführung seines kommenden KI-Modells um mindestens sechs Wochen, um zusätzliche Sicherheitsprüfungen durchzuführen. Diese Entscheidung folgt auf interne Bedenken hinsichtlich potenzieller Risiken des Modells. Die Verzögerung verdeutlicht die Ernsthaftigkeit, mit der das Unternehmen Sicherheitsaspekte behandelt.",
-          "einordnung": "Sicherheitsprüfung",
-          "quelle": "Handelsblatt",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUnI1a240emNZV1NZSldtTVgtS2xUTWhnY0Z0aFpoLWttOFpKSmxQNmZKMkpuajZzR21uOGRucjQxOGFqSXIyOGI5UF83ZVpvTDZ5enRERUNKRUNHVlV1QlMxdHdtRTVzVjJ1Z01yZHZramRmTVB0V0hMZVlzTFppS2ZfN0RwX2VGX3c5ZWdrNk53UXhOWXB3Rm5fTFQyVWpOb3ZQT09PMmlpOW12eTRTcHFzU2pjMjdRX2VqR3Q1VnRhRG55dVVKbUVNOEJxNDNvelJkMDduTzRsUmtOV1E?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "Darum gibt es vorerst keine neuen Claude-Spitzenmodelle",
-          "zusammenfassung": "Anthropic wird vorerst keine neuen Spitzenmodelle seiner Claude-Reihe veröffentlichen, was auf anhaltende Sicherheitsbedenken und die Notwendigkeit weiterer Tests hindeutet. Diese Entscheidung beeinflusst die Erwartungen an zukünftige KI-Innovationen des Unternehmens. Der Fokus liegt klar auf Stabilität und Sicherheit vor neuen Features.",
-          "einordnung": "Produktstrategie",
-          "quelle": "OnlineMarketing.de",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb21rUGNVUVJoX2Mwb0ZmVzhWelhBaWw5bjNGeDZZdlZ4T0lERFB5VlpWQ1dpS0hoYm1HY1B1RS1oc2QwQzJkTjJTWmliLWMwaFB6VFE5MjE0b2NBdHBrVFBQeWJxX0I5bFhDS1J4dmItUHBwZlFLYTlic1lqZW5SUU5WbmcxQ2hvMkxXNDF4dl9HSDg?oc=5",
-          "sterne": "⭐⭐"
-        }
-      ]
-    },
-    {
-      "emoji": "📈",
-      "titel": "KI im Praxiseinsatz & Geschäftswert",
-      "fest": false,
-      "artikel": [
-        {
-          "titel": "OpenAI-Aktie: Umsatz von über 100 Milliarden Dollar im Visier",
-          "zusammenfassung": "OpenAI strebt einen Jahresumsatz von über 100 Milliarden Dollar an, was das enorme Wachstumspotenzial des Unternehmens im KI-Sektor unterstreicht. Diese ambitionierte Prognose deutet auf eine starke Marktposition und aggressive Expansionspläne hin. Der Fokus liegt auf der Monetarisierung ihrer führenden KI-Technologien.",
-          "einordnung": "Finanzielle Ziele",
-          "quelle": "Finanzen.net",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWGxpOTg5bDZRMEVpOWhDN2lhdTloUExDYVBYM05jcjh6NWktTzR2cXZxbHpPRUVBLVctYS1IWUt6R0k4M0ZqZi14RWFreGdDeHJDTVFCWHFDU0VyNGNYeW5vZ0lSc3BrUFM5aW52Qlo4aklVZm5tbHJSd0lfVHBBakNlQkhRYlJiZDE4T3RuaEZ1X19lNUNmV19zZC1vaDhUdloyTkt0LWg3YVV3TWFLd3YydzZ4NFREeVRzYkJhaXE1UEtRQ0xwVm1NYS1ZMktVbEhHZVJXREo1SnB5cDZRTA?oc=5",
-          "sterne": "⭐⭐"
-        },
-        {
-          "titel": "Leopold Aschenbrenner: Claude macht Analysten seines Hedgefonds zwei- bis dreimal schneller",
-          "zusammenfassung": "Leopold Aschenbrenner berichtet, dass Anthropic's Claude-Modell die Effizienz seiner Hedgefonds-Analysten um das Zwei- bis Dreifache steigert. Die KI unterstützt bei der Datenanalyse und Entscheidungsfindung, was zu erheblichen Produktivitätsgewinnen führt. Dies demonstriert den konkreten Geschäftswert von fortschrittlichen LLMs in der Finanzbranche.",
-          "einordnung": "Produktivitätssteigerung",
-          "quelle": "Business Insider Deutschland",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMHYxcXNuNWhDczdQX2p2M2ZUUmtuVHlDS0J1Wld3SnhxaWRfN3hWRVFNXzBUUmdmNWpVVkk1QzdtejNYdzJKNjZENzZYbGhZSkwwOXhhenBNRFR3LUhxaEQxM3EyWEdqLUxnd2FxWi1MTUlmVWRzNEZiQUxnVG5mU3dPTXhDd2RYVFduZFNSVzh2LUhnRVJaRjJKTXhxa2stb3VQTVE3NGhTb196OXRzVldEMzBhYW9GaUFoVThTTjV3aDRhaW9Ic2lSbjdQOXpvUHc4?oc=5",
           "sterne": "⭐⭐"
         }
       ]
     }
   ],
-  "generiert_um": "2026-12-02T00:35:58.003Z",
+  "generiert_um": "2026-12-03T05:46:56.660Z",
   "podcasts": [
     {
       "name": "Heise KI-Update",
       "desc": "Mo, Mi, Fr · mit The Decoder",
-      "episode": "KI-Update kompakt: Verbraucherschutz, Humanity's First Exam, Siri-Werbung, Gaming",
-      "datum": "30.11.2026",
-      "dauer": "17 Min.",
+      "episode": "KI-Update kompakt: Kryptografie, Kanada, Siri AI, europäische KI-Chips",
+      "datum": "2.12.2026",
+      "dauer": "16 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/f1/22/9bf12286-42a8-2765-8a9d-91a07df6b535/mza_1407979254960059607.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/1rm6gMybQWnHePvY2eCpzp"
     },
@@ -205,9 +173,9 @@
     {
       "name": "OMR Podcast",
       "desc": "Philipp Westermeyer · Tech & Business",
-      "episode": "Ein \"Nein\" kostete Curevac den Impfstoff: Gründer Ingmar Hoerr (#962)",
-      "datum": "29.11.2026",
-      "dauer": "73 Min.",
+      "episode": "Philipp Plein: KI hat mein Designteam ersetzt (#963)",
+      "datum": "2.12.2026",
+      "dauer": "80 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/05/26/e1052677-7242-8dee-615d-47e244e4975c/mza_612793993452847160.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/4rION5Qm2nPvDbzIB1wUiH"
     },
@@ -241,9 +209,9 @@
     {
       "name": "F.A.Z. Künstliche Intelligenz",
       "desc": "KI in Wirtschaft & Unternehmen",
-      "episode": "„KI wird die Welt der Juristen verändern\"",
-      "datum": "4.11.2026",
-      "dauer": "36 Min.",
+      "episode": "„KI-Steuer? Ich kann mir diese Bürokratie gar nicht vorstellen“",
+      "datum": "2.12.2026",
+      "dauer": "33 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/69/b5/30/69b53074-fdfa-310b-ad86-92d3200bee7f/mza_3137522662091385225.png/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/2e0ib9yPTdELNdzzKojhKO"
     }
