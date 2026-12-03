@@ -1,7 +1,87 @@
 {
-  "aktualisiert": "2026-12-02T04:13:19.376983+00:00",
+  "aktualisiert": "2026-12-03T08:51:54.357210+00:00",
   "zeitraum_tage": 7,
   "videos": [
+    {
+      "kanal": "KI ohne Kopfweh",
+      "titel": "NotebookLM Tutorial Deutsch: Aus PDF wird Podcast! (Googles kostenloser KI-Geheimtipp)",
+      "link": "https://www.youtube.com/watch?v=Shd8YEIzBUU",
+      "video_id": "Shd8YEIzBUU",
+      "thumbnail": "https://img.youtube.com/vi/Shd8YEIzBUU/mqdefault.jpg",
+      "datum": "2026-12-03T07:12:18Z",
+      "datum_de": "03.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "HardReset_info Deutsch",
+      "titel": "TCL NxtPaper 70 Pro – Google Gemini einrichten",
+      "link": "https://www.youtube.com/watch?v=_uSO-ruGNsA",
+      "video_id": "_uSO-ruGNsA",
+      "thumbnail": "https://img.youtube.com/vi/_uSO-ruGNsA/mqdefault.jpg",
+      "datum": "2026-12-03T06:08:19Z",
+      "datum_de": "03.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "HardReset_info Deutsch",
+      "titel": "Gemini – So stoppen Sie Gemini von der Nutzung Ihrer persönlichen Daten",
+      "link": "https://www.youtube.com/watch?v=jWfONob3C14",
+      "video_id": "jWfONob3C14",
+      "thumbnail": "https://img.youtube.com/vi/jWfONob3C14/mqdefault.jpg",
+      "datum": "2026-12-03T06:07:30Z",
+      "datum_de": "03.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Johannes Kliesch & Friends",
+      "titel": "ChatGPT Dots einfach erklärt: Alles, was du wissen musst!",
+      "link": "https://www.youtube.com/watch?v=JCDvVJ4brvo",
+      "video_id": "JCDvVJ4brvo",
+      "thumbnail": "https://img.youtube.com/vi/JCDvVJ4brvo/mqdefault.jpg",
+      "datum": "2026-12-02T20:00:31Z",
+      "datum_de": "02.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Christoph Magnussen",
+      "titel": "KI-Deepdive mit Christoph Magnussen (Dezember 2026) | LIVE-Aufzeichnung",
+      "link": "https://www.youtube.com/watch?v=VlYT5XaBxj8",
+      "video_id": "VlYT5XaBxj8",
+      "thumbnail": "https://img.youtube.com/vi/VlYT5XaBxj8/mqdefault.jpg",
+      "datum": "2026-12-02T18:37:56+00:00",
+      "datum_de": "02.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "Sascha Taschan",
+      "titel": "Claude Apps sind endlich da: Das BESTE Claude Update",
+      "link": "https://www.youtube.com/watch?v=uGMw-8sZHjU",
+      "video_id": "uGMw-8sZHjU",
+      "thumbnail": "https://img.youtube.com/vi/uGMw-8sZHjU/mqdefault.jpg",
+      "datum": "2026-12-02T16:15:30+00:00",
+      "datum_de": "02.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "CodeWacht",
+      "titel": "In 7 Minuten zum eigenen KI-Agenten mit Claude Code",
+      "link": "https://www.youtube.com/watch?v=74wG73peB1Q",
+      "video_id": "74wG73peB1Q",
+      "thumbnail": "https://img.youtube.com/vi/74wG73peB1Q/mqdefault.jpg",
+      "datum": "2026-12-02T16:00:17Z",
+      "datum_de": "02.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Unfairer Vorteil | KI",
+      "titel": "Anthropic sagt: KI-Agenten sind tot. (Was wirklich stimmt)",
+      "link": "https://www.youtube.com/watch?v=56kFUZ3-7gk",
+      "video_id": "56kFUZ3-7gk",
+      "thumbnail": "https://img.youtube.com/vi/56kFUZ3-7gk/mqdefault.jpg",
+      "datum": "2026-12-02T13:04:39Z",
+      "datum_de": "02.12.2026",
+      "quelle": "suche"
+    },
     {
       "kanal": "Filedesign | Deutsch",
       "titel": "Seedance 2.0 vs Gemini Omni 1.2 Flash: Objekte aus Videos entfernen mit KI, 8 Clips im Test",
@@ -63,16 +143,6 @@
       "quelle": "kanal"
     },
     {
-      "kanal": "systemplus",
-      "titel": "Dein ERSTER KI-Agent mit Claude (in 5½ Minuten)",
-      "link": "https://www.youtube.com/watch?v=xZSgw-O1WhM",
-      "video_id": "xZSgw-O1WhM",
-      "thumbnail": "https://img.youtube.com/vi/xZSgw-O1WhM/mqdefault.jpg",
-      "datum": "2026-12-01T05:11:34Z",
-      "datum_de": "01.12.2026",
-      "quelle": "suche"
-    },
-    {
       "kanal": "Local AI, measured | Lokale KI",
       "titel": "Lokales LLM auf Deutsch: 31 % mehr Tokens als Englisch",
       "link": "https://www.youtube.com/watch?v=w5hN1RDehCM",
@@ -81,76 +151,6 @@
       "datum": "2026-11-30T16:01:01Z",
       "datum_de": "30.11.2026",
       "quelle": "suche"
-    },
-    {
-      "kanal": "Christoph Magnussen",
-      "titel": "So gut ist ANTIGRAVITY: Orchestrator, Neon und Swarm im Test!",
-      "link": "https://www.youtube.com/watch?v=9vNKp10ER9Y",
-      "video_id": "9vNKp10ER9Y",
-      "thumbnail": "https://img.youtube.com/vi/9vNKp10ER9Y/mqdefault.jpg",
-      "datum": "2026-11-30T16:00:03+00:00",
-      "datum_de": "30.11.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "AI Ticker",
-      "titel": "Was passiert, wenn 1000 KI-Agenten in Minecraft aufeinandertreffen?",
-      "link": "https://www.youtube.com/watch?v=UhWwMWDru8A",
-      "video_id": "UhWwMWDru8A",
-      "thumbnail": "https://img.youtube.com/vi/UhWwMWDru8A/mqdefault.jpg",
-      "datum": "2026-11-30T09:00:02Z",
-      "datum_de": "30.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "LOGIN Radio",
-      "titel": "KI-Agenten außer Kontrolle: OpenAI-Vorfall, Claude-Streit, Apple-Klage (30.11.2026)",
-      "link": "https://www.youtube.com/watch?v=Y7FWW8p1Od4",
-      "video_id": "Y7FWW8p1Od4",
-      "thumbnail": "https://img.youtube.com/vi/Y7FWW8p1Od4/mqdefault.jpg",
-      "datum": "2026-11-30T06:34:33Z",
-      "datum_de": "30.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "ToolVibes",
-      "titel": "Ein KI-Agent programmiert mit - Folge 16 - Von null auf Docker und KI",
-      "link": "https://www.youtube.com/watch?v=9ZrdlRIdJMc",
-      "video_id": "9ZrdlRIdJMc",
-      "thumbnail": "https://img.youtube.com/vi/9ZrdlRIdJMc/mqdefault.jpg",
-      "datum": "2026-11-30T04:00:36Z",
-      "datum_de": "30.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Jonas Keil",
-      "titel": "Claude kann jetzt perfekte Videos schneiden! (so geht’s)",
-      "link": "https://www.youtube.com/watch?v=0fp7pWc7pC0",
-      "video_id": "0fp7pWc7pC0",
-      "thumbnail": "https://img.youtube.com/vi/0fp7pWc7pC0/mqdefault.jpg",
-      "datum": "2026-11-29T20:22:52Z",
-      "datum_de": "29.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Julian Ivanov | KI-Automatisierung",
-      "titel": "Anthropics Ingenieure bauen keine KI-Agenten mehr (das machen sie stattdessen)",
-      "link": "https://www.youtube.com/watch?v=_PW0U0V4FF8",
-      "video_id": "_PW0U0V4FF8",
-      "thumbnail": "https://img.youtube.com/vi/_PW0U0V4FF8/mqdefault.jpg",
-      "datum": "2026-11-29T16:23:18Z",
-      "datum_de": "29.11.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Sascha Taschan",
-      "titel": "Ollama: So bekommst du jede Lokale KI auf deinen Rechner",
-      "link": "https://www.youtube.com/watch?v=iXdCn4JmxsA",
-      "video_id": "iXdCn4JmxsA",
-      "thumbnail": "https://img.youtube.com/vi/iXdCn4JmxsA/mqdefault.jpg",
-      "datum": "2026-11-29T16:15:20+00:00",
-      "datum_de": "29.11.2026",
-      "quelle": "kanal"
     }
   ]
 }
