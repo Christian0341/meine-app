@@ -1,7 +1,97 @@
 {
-  "aktualisiert": "2026-12-03T08:51:54.357210+00:00",
+  "aktualisiert": "2026-12-04T15:46:45.367898+00:00",
   "zeitraum_tage": 7,
   "videos": [
+    {
+      "kanal": "CodeWacht",
+      "titel": "Anthropic: Warum du nicht für jede Aufgabe einen KI-Agenten brauchst",
+      "link": "https://www.youtube.com/watch?v=6QMLV1K2C1o",
+      "video_id": "6QMLV1K2C1o",
+      "thumbnail": "https://img.youtube.com/vi/6QMLV1K2C1o/mqdefault.jpg",
+      "datum": "2026-12-04T13:01:25Z",
+      "datum_de": "04.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Akademie4KI",
+      "titel": "Diese 7 ChatGPT-Funktionen musst du kennen!",
+      "link": "https://www.youtube.com/watch?v=DCoBuAeaI8g",
+      "video_id": "DCoBuAeaI8g",
+      "thumbnail": "https://img.youtube.com/vi/DCoBuAeaI8g/mqdefault.jpg",
+      "datum": "2026-12-04T13:00:28+00:00",
+      "datum_de": "04.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "Bit Erklärt",
+      "titel": "So würde ich mit Claude 10.000 € im Monat auf Etsy verdienen (Für Anfänger / Ohne Gesicht)",
+      "link": "https://www.youtube.com/watch?v=RzelQ-ROz3Y",
+      "video_id": "RzelQ-ROz3Y",
+      "thumbnail": "https://img.youtube.com/vi/RzelQ-ROz3Y/mqdefault.jpg",
+      "datum": "2026-12-04T12:02:40Z",
+      "datum_de": "04.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Christoph Magnussen",
+      "titel": "„KI ist für mich die einzige Aufgabe der Geschäftsführung“ | Henning Fehrmann",
+      "link": "https://www.youtube.com/watch?v=RBUfP4P_oBQ",
+      "video_id": "RBUfP4P_oBQ",
+      "thumbnail": "https://img.youtube.com/vi/RBUfP4P_oBQ/mqdefault.jpg",
+      "datum": "2026-12-04T11:00:26+00:00",
+      "datum_de": "04.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "Webseiten Machen",
+      "titel": "ChatGPT Dots für Anfänger: Alles, was du wissen musst (Deutsch)",
+      "link": "https://www.youtube.com/watch?v=YFkPIRG-9W8",
+      "video_id": "YFkPIRG-9W8",
+      "thumbnail": "https://img.youtube.com/vi/YFkPIRG-9W8/mqdefault.jpg",
+      "datum": "2026-12-04T05:04:15Z",
+      "datum_de": "04.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Everlast AI",
+      "titel": "Was bis 2036 kommt, wird mir niemand glauben! Roboter-Städte, KI-Staaten & Weltraumkolonien",
+      "link": "https://www.youtube.com/watch?v=Hbi1jcRsUXg",
+      "video_id": "Hbi1jcRsUXg",
+      "thumbnail": "https://img.youtube.com/vi/Hbi1jcRsUXg/mqdefault.jpg",
+      "datum": "2026-12-03T16:15:14+00:00",
+      "datum_de": "03.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "Morpheus Tutorials",
+      "titel": "Ich habe ein LLM gemoddet",
+      "link": "https://www.youtube.com/watch?v=XE8OaP2s6Dc",
+      "video_id": "XE8OaP2s6Dc",
+      "thumbnail": "https://img.youtube.com/vi/XE8OaP2s6Dc/mqdefault.jpg",
+      "datum": "2026-12-03T15:56:14+00:00",
+      "datum_de": "03.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "Alexander Führen",
+      "titel": "ChatGPT Dots ENDLICH auch in Deutschland!",
+      "link": "https://www.youtube.com/watch?v=65woDpkL2L8",
+      "video_id": "65woDpkL2L8",
+      "thumbnail": "https://img.youtube.com/vi/65woDpkL2L8/mqdefault.jpg",
+      "datum": "2026-12-03T15:55:50Z",
+      "datum_de": "03.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "KlassenFlow",
+      "titel": "Claude Pro für Lehrer: Weihnachtsarbeitsblätter für Klasse 1–9 (fertig zum Ausdrucken)",
+      "link": "https://www.youtube.com/watch?v=kjNVI1HCWHc",
+      "video_id": "kjNVI1HCWHc",
+      "thumbnail": "https://img.youtube.com/vi/kjNVI1HCWHc/mqdefault.jpg",
+      "datum": "2026-12-03T14:30:14Z",
+      "datum_de": "03.12.2026",
+      "quelle": "suche"
+    },
     {
       "kanal": "KI ohne Kopfweh",
       "titel": "NotebookLM Tutorial Deutsch: Aus PDF wird Podcast! (Googles kostenloser KI-Geheimtipp)",
@@ -54,103 +144,13 @@
     },
     {
       "kanal": "Sascha Taschan",
-      "titel": "Claude Apps sind endlich da: Das BESTE Claude Update",
+      "titel": "Endlich Claude Apps sind da: Das BESTE Update 2026",
       "link": "https://www.youtube.com/watch?v=uGMw-8sZHjU",
       "video_id": "uGMw-8sZHjU",
       "thumbnail": "https://img.youtube.com/vi/uGMw-8sZHjU/mqdefault.jpg",
       "datum": "2026-12-02T16:15:30+00:00",
       "datum_de": "02.12.2026",
       "quelle": "kanal"
-    },
-    {
-      "kanal": "CodeWacht",
-      "titel": "In 7 Minuten zum eigenen KI-Agenten mit Claude Code",
-      "link": "https://www.youtube.com/watch?v=74wG73peB1Q",
-      "video_id": "74wG73peB1Q",
-      "thumbnail": "https://img.youtube.com/vi/74wG73peB1Q/mqdefault.jpg",
-      "datum": "2026-12-02T16:00:17Z",
-      "datum_de": "02.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Unfairer Vorteil | KI",
-      "titel": "Anthropic sagt: KI-Agenten sind tot. (Was wirklich stimmt)",
-      "link": "https://www.youtube.com/watch?v=56kFUZ3-7gk",
-      "video_id": "56kFUZ3-7gk",
-      "thumbnail": "https://img.youtube.com/vi/56kFUZ3-7gk/mqdefault.jpg",
-      "datum": "2026-12-02T13:04:39Z",
-      "datum_de": "02.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Filedesign | Deutsch",
-      "titel": "Seedance 2.0 vs Gemini Omni 1.2 Flash: Objekte aus Videos entfernen mit KI, 8 Clips im Test",
-      "link": "https://www.youtube.com/watch?v=3QGZ26FQpKI",
-      "video_id": "3QGZ26FQpKI",
-      "thumbnail": "https://img.youtube.com/vi/3QGZ26FQpKI/mqdefault.jpg",
-      "datum": "2026-12-02T02:11:23Z",
-      "datum_de": "02.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "KIwi – KI einfach erklärt",
-      "titel": "Claude Code Subagents vs Agent Teams erklärt (Deutsch)",
-      "link": "https://www.youtube.com/watch?v=J6c9_6aWMM4",
-      "video_id": "J6c9_6aWMM4",
-      "thumbnail": "https://img.youtube.com/vi/J6c9_6aWMM4/mqdefault.jpg",
-      "datum": "2026-12-01T18:37:49Z",
-      "datum_de": "01.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Shakeela ZQ",
-      "titel": "Anthropic sagt: Hör auf, KI Agenten zu bauen (mach lieber das hier)",
-      "link": "https://www.youtube.com/watch?v=boFFBFEXf2g",
-      "video_id": "boFFBFEXf2g",
-      "thumbnail": "https://img.youtube.com/vi/boFFBFEXf2g/mqdefault.jpg",
-      "datum": "2026-12-01T17:00:16Z",
-      "datum_de": "01.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Everlast AI",
-      "titel": "„Die Welt merkt NICHT, was gerade passiert!“ KI löst Millenium-Problem, NVIDIA-Skandal & Starmind",
-      "link": "https://www.youtube.com/watch?v=j6EFdcJpcSU",
-      "video_id": "j6EFdcJpcSU",
-      "thumbnail": "https://img.youtube.com/vi/j6EFdcJpcSU/mqdefault.jpg",
-      "datum": "2026-12-01T16:15:12+00:00",
-      "datum_de": "01.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "ToolVibes",
-      "titel": "n8n Agent per API ansprechen: Token, curl und Freigabe | n8n Tutorial Deutsch",
-      "link": "https://www.youtube.com/watch?v=ZXRXUOQAZ7Y",
-      "video_id": "ZXRXUOQAZ7Y",
-      "thumbnail": "https://img.youtube.com/vi/ZXRXUOQAZ7Y/mqdefault.jpg",
-      "datum": "2026-12-01T09:01:19Z",
-      "datum_de": "01.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Morpheus Tutorials",
-      "titel": "Der große Hardware-Test für lokale KI",
-      "link": "https://www.youtube.com/watch?v=ARPPxVUG8VM",
-      "video_id": "ARPPxVUG8VM",
-      "thumbnail": "https://img.youtube.com/vi/ARPPxVUG8VM/mqdefault.jpg",
-      "datum": "2026-12-01T09:00:10+00:00",
-      "datum_de": "01.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "Local AI, measured | Lokale KI",
-      "titel": "Lokales LLM auf Deutsch: 31 % mehr Tokens als Englisch",
-      "link": "https://www.youtube.com/watch?v=w5hN1RDehCM",
-      "video_id": "w5hN1RDehCM",
-      "thumbnail": "https://img.youtube.com/vi/w5hN1RDehCM/mqdefault.jpg",
-      "datum": "2026-11-30T16:01:01Z",
-      "datum_de": "30.11.2026",
-      "quelle": "suche"
     }
   ]
 }
