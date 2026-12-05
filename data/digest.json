@@ -1,7 +1,7 @@
 {
-  "datum": "Freitag, 4. Dezember 2026",
-  "datumISO": "2026-12-04",
-  "tagesthema": "Zwischen rasanten Produktlaunches, Sicherheitsbedenken bei Verschlüsselung und verschärfter EU-Regulierung bewegt sich die KI-Welt im Spannungsfeld von Innovation und Kontrolle.",
+  "datum": "Samstag, 5. Dezember 2026",
+  "datumISO": "2026-12-05",
+  "tagesthema": "Zwischen neuen KI-Agenten, strengeren EU-Regeln und Infrastrukturfragen prägen Produkt-Releases und rechtliche Hürden das Tagesgeschehen.",
   "kategorien": [
     {
       "emoji": "🚀",
@@ -9,27 +9,27 @@
       "fest": true,
       "artikel": [
         {
+          "titel": "Google verkürzt Reaktionszeit der KI-Sprachausgabe deutlich mit Gemini 4 Live",
+          "zusammenfassung": "Google hat Gemini 4 Live vorgestellt und verspricht damit eine drastische Verkürzung der Reaktionszeiten bei der KI-Sprachausgabe. Die flüssigere Interaktion soll die Nutzung in Echtzeit spürbar verbessern.",
+          "einordnung": "",
+          "quelle": "heise online",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXNDTUhmLWFkOU0wanJmWU9idHRMM18zSUpBZlJoaC0tZ2g3VjFELVJNTFlLYmJrOHoxOExLZHp6ZzBoc0lIbXlGSGpoTE1JWk15alA0ZWRFS1FVWVNaLWRIeDJQNmptT204ZWRWMjRVM0hpRTFfTFVFZ3JNR0RQZmgxd1IwZllaTXVxRDV6eEJYS09FQy1iVUpKdktsbURIUGFxaHg3UmJVX25vNVBjMjRzOUxXTEQ0REE?oc=5",
+          "sterne": "⭐⭐⭐"
+        },
+        {
           "titel": "ChatGPT: Persönliche KI-Agenten starten in Deutschland",
-          "zusammenfassung": "OpenAI bringt seine persönlichen KI-Assistenten und 'dots' nun auch offiziell nach Deutschland und macht sie für mehr Nutzer verfügbar. Die neuen Agenten sollen den Nutzern im Alltag noch gezielter und nahtloser zur Seite stehen.",
+          "zusammenfassung": "OpenAI bringt seine persönlichen KI-Agenten offiziell nach Deutschland. Nutzer können nun auf erweiterte Automatisierungsfunktionen im Alltag zugreifen.",
           "einordnung": "",
           "quelle": "heise online",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExJcU8ycnQ1cEttclMtU3FjNDJpTU16b1loRFlYakVOOUlIbDYweUg1Yk9LX2RNbk53ZXNKMldjU3FQbkZNM2xQVEpqNWpheDctdzlHak1mOFpwZE1nQnN6OUp3UkUyX3hlVHJWbEZzUERuOTA5U2tzRFdZVHVjR29kaE1ab29xVlota1hxWkduRDhvMUdGUEhn?oc=5",
           "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "Gemini 4 Live und Live Translate: Google beschleunigt KI",
-          "zusammenfassung": "Google verpasst seiner Gemini-Modellreihe ein massives Audio-Upgrade und beschleunigt die Sprachfunktionen durch Live-Übersetzung und Echtzeit-Modi. Damit reagiert der Tech-Riese auf die steigende Nachfrage nach flüssiger, gesprochener KI-Interaktion.",
+          "titel": "KI-News: Claude jetzt auch auf der Apple Watch +++ Google Gemini mit Computer Use auf Macs",
+          "zusammenfassung": "Anthropic bringt Claude auf die Apple Watch, während Google Gemini um eine Computer-Use-Funktion für Macs erweitert wird. Damit drängen smarte Assistenten noch tiefer in bestehende Betriebssysteme vor.",
           "einordnung": "",
-          "quelle": "Golem.de",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXpmdmdyTmsybDF6WUpmazNMRVp0cUQzSDl5UVR1SUwySGhfNk9WSVJrOFRCUHFjQVhidnZLcW9EU1BrTVJ2NkY3N3pJeFhwSXZnQ08wZ2JMMmVmLVZ1RTdQR2MyZHEzdW1EY0dndWZVS1pqd1NPcVJZRzFwOXNUVDduVVpNajJHMm9PRWZIdW5URFhFZ0Itag?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "Claude für Apple Watch: Anthropic startet Sprach-App für sechs Tarife",
-          "zusammenfassung": "Anthropic erweitert die Verfügbarkeit seines KI-Assistenten Claude auf die Apple Watch und bietet eine dedizierte Sprach-App für verschiedene Tarife an. Nutzer können somit direkt am Handgelenk unkompliziert mit der KI kommunizieren.",
-          "einordnung": "",
-          "quelle": "BornCity",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX2Nma1VUUEt1aVRqMElTbWtsbU5Da0dCVFJVaTV5VEZaVERoU2IwbzZId05Ud1hNSWNCYlViZWN0OXo2UHVrZE1jZGZyb1F4VjJxVmdnbjVwRElKb3NPQU9IeXBvSnRnUThBYjMxVzI5aUxzdFQ4WDlVWmczdGdPY3ZFS21aaDhjRkw1dm40dzQ5cm9ZU1J6dVlYd1VUdw?oc=5",
+          "quelle": "MacTechNews",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdFNqTXRQQm1fck02bmhYam95cGJSX3BsU1VXZ1U4SElYTEZvXzBPTE9lRkpDWUpxTTJXNi1WY2ZFczFTYWxBdFNUdHA5NGY1UmE5bEhVMGNweXlYM2hYQXpMN2NaMXh2ZlZVM1dRTHFNN293bldjS3hreko1a3lLc0Fqc2xzeTluWHJuMzdhdGNSdFJHa0otMHFENndIMVlfRW1rMHotekU3d2Y5dnJTMEV5TGkxakdBbEtMeURZVkYyVzUyckxILUFLTWdzWFNQX0VN?oc=5",
           "sterne": "⭐⭐"
         }
       ]
@@ -40,19 +40,19 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Künstliche Intelligenz: Anthropic verzögert neues KI-Modell wegen Sicherheitsbedenken",
-          "zusammenfassung": "Anthropic hat den Release eines neuen KI-Modells vorerst verschoben, um zusätzliche Sicherheitsprüfungen durchzuführen. Grund dafür sind neu entdeckte theoretische Schwachstellen, die vor einer Veröffentlichung genauer analysiert werden müssen.",
+          "titel": "ChatGPT-Entwickler: US-Berufungsgericht lässt Klage von Nachrichtenportalen gegen OpenAI wieder zu",
+          "zusammenfassung": "Ein US-Berufungsgericht hat eine zuvor abgewiesene Klage von Nachrichtenportalen gegen OpenAI zugelassen. Damit muss sich das KI-Unternehmen erneut rechtlichen Vorwürfen wegen Urheberrechtsverletzungen stellen.",
           "einordnung": "",
-          "quelle": "DIE ZEIT",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXU1MWVFaExQZnNTOEdjR2F5VEJCTEFjVldwU1g1bUg0SFRXT0JyVENDMWR2aHNaWFptUE41bE45a01tbktkdGZIRmNMRXBLdVZBR19hdlJtQkFVTmJDZlpyTjZtZFhNMzJQdVdHamkzQVlMYnE5cTlZS2tJTUo4Z3I0SXRFbmFWTXdIcnByS2p6TlgzMFRIOU5Lb0Y2cDVNRTdQUlh3?oc=5",
+          "quelle": "WirtschaftsWoche",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSmpiNDZvUjl4MzBZSkR4Z2pvMFJ2SGVIWHYxajN6NThvS0lEV2FWZUlYeC1jYXlBSW0xanRjMzNXeDNXcEkyY0ExOEptclhueFBzVHNkMXpKRWNSSW5oV05zWEIzQzdDa3ZEejVVaWZXQnJWNEd6VjgxbElBS0x6amU5Sl9LY3ROLWNhTG5mM0EtS0NuOWRmVGVhTnlwMlQyVGlOVF9FYkdScWFMNFFNMFV0OGlSeDdNMlB4NjFHSjdSZl9TRmprNm1VTWp1V1lPTTRFNk0yTU1xQldKQzYzNmt3?oc=5",
           "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "Googles KI baute mir in fünf Minuten eine App – einen Tag später entdeckte ich den Haken",
-          "zusammenfassung": "Ein Selbstversuch mit Googles neuen App-Generator-Tools zeigt, wie schnell heutzutage Software per Prompt entsteht. Im Alltag offenbaren sich jedoch schnell Tücken und versteckte Haken bei der langfristigen Wartung und Sicherheit.",
+          "titel": "Anthropic Aktie: 37 Prozent in fünf Tagen – die Rekordwoche des Claude-Entwicklers und die Stolperfalle am 15. Dezember",
+          "zusammenfassung": "Anthropic verzeichnet eine beeindruckende Börsenwoche mit Kursgewinnen von 37 Prozent in fünf Tagen. Investoren blicken nun gespannt auf den 15. Dezember, der als möglicher Stolperstein gilt.",
           "einordnung": "",
-          "quelle": "Business Insider Deutschland",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNXzRVTUxvQVNwbDdHM3RWWVJKWG9yMHdwS2p3MXVPVjlVaUl6czdKT2ZTYVJfMUQ3WVlIY0ZwNHJiQWduZERPQ0F1eGdZcm9QTEhpRWtoal9wdUwtWkE1bWRxNGd6T1FqUG12aDhwYldGX0JULVIyRkc5LWhfWmdGSXdjTlhoTENubGxhQWVvRUVkQm9xYTZaeEcxMWpTb1lfbG1Hd05WaWhaTTRwZlZRMWxvcjYxYnA0WF9hdXVKV2xFNVRTQ0owT0pDTElQU3pzb1BTdTdwLXlsU1ZfeENIVVdObnlEbXVOOUZCS1RILS0?oc=5",
+          "quelle": "AktienCheck.de",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcDdDMnU2aGpVRjVKYTNxbHUwNzMzZG14clUtS2lFWUlQTUI4VDRmNDRqMk94LU93Vy0zSzEyWVd1OXRtSElCa0hxMENYbFVqcGpWaThkWVh3NVJxdS1ZZDIwV1NROXdsSUp1QWs0a0FobGc3cnBWdDk2dXhickl4MlZ0bkZ0SVR5cGZUQlcxMHpJZW5RYzIzY1RMOERRcmVOUUE?oc=5",
           "sterne": "⭐⭐"
         }
       ]
@@ -63,20 +63,20 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "EU AI Act ausgebremst? Warum Europas KI-Gesetz ins Stocken gerät",
-          "zusammenfassung": "Die Umsetzung und Durchsetzung des ambitionierten EU AI Acts verliert zunehmend an Tempo. Kritiker und Experten diskutieren über bürokratische Hürden und die Herausforderungen bei der praktischen Anwendung des Regelwerks.",
+          "titel": "EU-KI-Gesetz: Verbot sexualisierter Deepfakes gilt ab 2. Dezember",
+          "zusammenfassung": "Im Rahmen des EU-KI-Gesetzes ist am 2. Dezember ein striktes Verbot sexualisierter Deepfakes in Kraft getreten. Verstöße gegen diese neue Bestimmung ziehen harte Sanktionen nach sich.",
           "einordnung": "",
-          "quelle": "Deutschlandfunk",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Idjl1SFhKemNNd2YwMGpFTlo4TXRMZF9XMkJSSjRHOGJWS2NpTFJSNUc3SnVGNmRDQTF4cjFORUFKT3FlUHRydXNOcGlzOS1sQWVsUkRScWxvWTFNQWdqT2ZxTHJYc1ZaQkhxY0VtVF9QcEI0VDhtOEtn?oc=5",
-          "sterne": "⭐⭐"
+          "quelle": "BornCity",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNalhxclJpNDJNTjNkNkoza1BibDBzenM4WXB1QzVVUl9KVk82dTQ5LW9KZjZ0cDZMN2FQNXZRQ3RqUnJvd0kySHB4dExiNVBkR1BabEU5MENETFdnM242V2JXNXppalppeXVzOC1SVUhzZHAzRWk5cmFpMUY5eUUza2ZvZWE4MDB4enZkbUh0cXhiaWRV?oc=5",
+          "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "KI-Finanzaufsicht: EU-Aufseher wollen KI-Firmen direkt kontrollieren – wird die Microsoft Aktie zum Regulierungsfall?",
-          "zusammenfassung": "Europäische Aufsichtsbehörden drängen darauf, große KI-Konzerne und deren Verflechtungen mit Cloud-Anbietern direkter zu kontrollieren. Im Fokus stehen dabei auch die strategischen Partnerschaften von Tech-Giganten wie Microsoft.",
+          "titel": "EU-KI-Verordnung: Verbote ab 2. Dezember 2026",
+          "zusammenfassung": "Weitere zentrale Verbote und Auflagen der EU-KI-Verordnung greifen seit Anfang Dezember. Unternehmen müssen ihre Compliance-Prozesse nun zügig an die neuen Vorgaben anpassen.",
           "einordnung": "",
-          "quelle": "AktienCheck.de",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMDZCVXNlS2dQbEgzNllMUkNPeDdqRHZ0N0lmUS1sZ1lGSmEtbGI5YWVfS3NmMnVsQlVfbmRjYVlBS0FLYzlRSG4zdTN4Z2hiV2h6VFFrZmJ0NGZLbG5MOEZGUnRwdTVEN1ZGY1d2ZHV2SEk1U25UQVp0TUNPeHpCSXFIamJYV2dGTkNRTzg5LW5ZY3RET0VRaS1ydnpNYVVnMEs2aTZXa0REcG8?oc=5",
-          "sterne": "⭐⭐⭐"
+          "quelle": "NeoTeo",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Pd0dnSmFiUlUyU1BCdERyUWxfVG5wZy1DbVdkeElMamFMR2xrSVNnWDREbkg4WkVwNGpwQWF3QmRldlBNMmdoZU40ZWV3U240Z1dPSHlCQlFTelpWdDVua3gwekl4c3YxOC15eEpXSGxIb2lsQm53ZTZmdGdybFE?oc=5",
+          "sterne": "⭐⭐"
         }
       ]
     },
@@ -86,19 +86,26 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Anthropic entdeckt Schwachstelle in Internet-Verschlüsselung",
-          "zusammenfassung": "Forschende von Anthropic haben eine besorgniserregende Sicherheitslücke in gängigen Internet-Verschlüsselungsprotokollen aufgedeckt. Die Entdeckung zeigt, wie KI-Systeme zunehmend dabei helfen, komplexe systemische Schwachstellen im Netz zu analysieren.",
+          "titel": "Large Language Models erklärt: Was sind LLMs?",
+          "zusammenfassung": "Eine grundlegende Betrachtung beleuchtet die Funktionsweise von Large Language Models (LLMs). Der Artikel erklärt, wie neuronale Netze trainiert werden und welche Mechanismen hinter der Textgenerierung stecken.",
           "einordnung": "",
-          "quelle": "ZDFheute",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzM0ZjFYRkx5TkJteGZrQ1I3ODdKV2pvQmhUZnB6bUJUREZ6Z2U1NjdqamFIaXQyaXhZR2FBTW9jS3ozblJxcXROLWVSaTdqZVI3U2VfdzVUX1hGeEFXVHBiUkJyQy15c1VRV3hiOHFnM3ZOY3VfRXFRMWxyVnM1dFpDcTJmVUdpenUtTGJEWkRrekJRX01JTzhhVTVKTERSVnVCNHQzaktDbmdlV1pVN294cENEa3ZVZDM2SW9n?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
+          "quelle": "Computerwoche",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzMldHTWJJQWFIVzZwdW41dmdIaEVVd1JjS295Qzd1TXdpRDVMeWNLQmNrQXA1U3pBQzZFUU9GLUhJMHdiSmZiLVBaWTdWa0lIQ29Kd0xfMWZqa2EzenlTV2UzUnBhWjRuSXl3QjZOR1g?oc=5",
+          "sterne": "⭐"
+        }
+      ]
+    },
+    {
+      "emoji": "⚡",
+      "titel": "KI & Infrastruktur",
+      "fest": false,
+      "artikel": [
         {
-          "titel": "Anthropic: neue Claude-Methode attackiert Post-Quanten-Verschlüsselung theoretisch",
-          "zusammenfassung": "In einer neuen Untersuchung zeigt Anthropic auf, wie moderne LLM-Methoden theoretisch auch zukünftige Post-Quanten-Verschlüsselungsverfahren angreifen könnten. Die Arbeit unterstreicht die Notwendigkeit robusterer kryptografischer Standards im Zeitalter starker KI.",
+          "titel": "Künstliche Intelligenz: Wo die riesigen Datenzentren für die KI stehen sollen? Genau hier",
+          "zusammenfassung": "DIE ZEIT beleuchtet die geografischen und energetischen Herausforderungen beim Bau gigantischer KI-Rechenzentren. Dabei stehen Regionen im Fokus, die aufgrund ihrer Infrastruktur besonders attraktiv für Tech-Konzerne sind.",
           "einordnung": "",
-          "quelle": "Euronews.com",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNUJoc0xHUkF3X1hlLUlrU3JSbk4wX1kzUE1WX2xoTUR4amxBLVdUVU9YaXBPdHdKRG9mVll5Y2V3N0NKbExob3dmaU1oZGFzdi1YaHlkZ0dTeGVSbEstZGFmTjZmSFM5TmlyMUh4eEc0bGNoTm5USlFrc1hKdWxKWkYtbXZDWHF0ZEtib2U0UlpSV3ZQX0hKQ0djSnJac3dpQmtPTFVkUDZGSENLY0V1QlNMUjVXSjQ?oc=5",
+          "quelle": "DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2U2Q0Q1UE81bGcwcVFtcGQ3WTlJZkwxblROSHFOYVlCb1htVHRLLWRnaGZLRFZCR05rT0JpR1dlcWZ5emZTTF9wNnVpR3pXQzZ1UHQ5bFkxMkhXWjJ5SV8wUzllV0lNYkZabHVUZXpNTnoyT05vZEs2WDRsUUdZdTFaZHR5LTJ4QnBTNW52Y2VpZnA1MmVZ?oc=5",
           "sterne": "⭐⭐⭐"
         }
       ]
@@ -109,56 +116,41 @@
       "fest": false,
       "artikel": [
         {
-          "titel": "Künstliche Intelligenz: Aufs Netz rast eine neue KI-Bedrohung zu",
-          "zusammenfassung": "Sicherheitsexperten warnen vor einer Welle neuer, automatisierter Cyber-Bedrohungen, die durch fortschrittliche KI-Modelle begünstigt werden. Kriminelle nutzen generative Tools zunehmend für hochentwickelte Angriffe im großen Stil.",
+          "titel": "Anthropic entdeckt Schwachstelle in Internet-Verschlüsselung",
+          "zusammenfassung": "Sicherheitsexperten von Anthropic haben eine kritische Schwachstelle in der Internet-Verschlüsselung aufgedeckt. Der Fund zeigt, dass KI zunehmend auch zur Entdeckung komplexer Sicherheitsrisiken beiträgt.",
           "einordnung": "",
-          "quelle": "Spiegel",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQUVZbUZrZzV5UVB4SDM4LV9fOE9mckJLMmYxRVNGSk1nM01HV0F5UEFxWHJpam84US11ZWZMWGJPcVN5Q3JfdTYyNlROXzl3cnNXamhDcHo3V3VKSFdadm1BNnc5cmY1OU1oX2VBWmw1a0xnbHlIYlJ1NTBTbjdtdmVXSFBvX3pJc25TSVJvU2ZiVHpwQUtwd2RCc3RSbVhKNjdWNlhTcUJkUHJjQWdKUUNBR25ybjc4MFFQbGZ6UExuclBXRTN1YVYwdU9LZVdGS2JOeDJ3?oc=5",
+          "quelle": "ZDFheute",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzM0ZjFYRkx5TkJteGZrQ1I3ODdKV2pvQmhUZnB6bUJUREZ6Z2U1NjdqamFIaXQyaXhZR2FBTW9jS3ozblJxcXROLWVSaTdqZVI3U2VfdzVUX1hGeEFXVHBiUkJyQy15c1VRV3hiOHFnM3ZOY3VfRXFRMWxyVnM1dFpDcTJmVUdpenUtTGJEWkRrekJRX01JTzhhVTVKTERSVnVCNHQzaktDbmdlV1pVN294cENEa3ZVZDM2SW9n?oc=5",
           "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "AnythingLLM: Eigene Dokumente mit KI lokal auswerten",
-          "zusammenfassung": "Das Tool AnythingLLM bietet eine datenschutzfreundliche Möglichkeit, eigene Dokumente lokal mithilfe von Open-Source-LLMs zu durchsuchen und auszuwerten. Dies minimiert Sicherheitsrisiken, da sensible Daten nicht an externe Cloud-Anbieter übertragen werden.",
+          "titel": "Anthropic ergänzt Claude Enterprise um Dateiüberprüfungen vor der Speicherung",
+          "zusammenfassung": "Mit neuen Sicherheitsfeatures in Claude Enterprise will Anthropic verhindern, dass sensible Unternehmensdaten ungesichert an KI-Systeme übermittelt werden. Vor der Speicherung findet künftig eine automatische Prüfung statt.",
           "einordnung": "",
-          "quelle": "heise online",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXVZSFJOOElhU2NSdndVcjNRdzZJYlVjay03RUhxNWFsd1AtTGRmU3pzdkx1TEhJcVZFMnZQN3dPc1kzenlWQmJHUmZCTklHTXU0U3JUNDJjdmJuYXRJb3pnUGlXUVF1TFljQjdYdTNBSGU1VU9nZ1p0WUJIWjA4VDNVSnNtWHZWLTUyaFF0YXFMQzB3MU9SNm1kZw?oc=5",
+          "quelle": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDByaHNlYmpLaFdkb1l0RVlONUVMSHZwRzVYTkdXdWNuSlVrUHhZSGNTTTI1czJOYk1hVU1TaUxNTjhOR0pYM0dyVEljVmFtUlkyZEtQejA5ME9NOW81aW0wYVM3WU44S3k5TmpjMEI3ZWoxLWdqMkd0amFMMDNBQldiY2JGSmVpd1NvTw?oc=5",
           "sterne": "⭐⭐"
-        }
-      ]
-    },
-    {
-      "emoji": "💼",
-      "titel": "KI & Arbeit",
-      "fest": false,
-      "artikel": [
-        {
-          "titel": "Künstliche Intelligenz: Warum die KI-Jobapokalypse laut WEF ausbleiben könnte",
-          "zusammenfassung": "Entgegen düsterer Prognosen geht das Weltwirtschaftsforum (WEF) in einer neuen Einschätzung davon aus, dass die befürchtete Massenarbeitslosigkeit durch KI ausbleiben könnte. Stattdessen stehe vielmehr die Transformation von Arbeitsrollen und die Kooperation zwischen Mensch und Maschine im Vordergrund.",
-          "einordnung": "",
-          "quelle": "Manager Magazin",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOY0JiWGNWVURFMlNvOWJoX1VabEs3VGxVRE9FNEZDNDBsaEF1MXN4dmpYa0Fkd3NuTXVleUM4Q2ZEd2dmM1FKeUwyRTBfc0ZZTTFMNUQ5Vjc3UUFqbEZ0YjNIdGVXMVVQcjlDX1hVT0JaLU1lblRpUE40bnd2TGF5bTk2dDRySGQ5TGpnaEFKX2lHbzl0enV1c1BCYXAzWW9uRzNkamJOQ2ozLXBMdUk2MHkzcHdaRFZVYUl0eHd4LWVaenV0WGZVNDYzWlh6a0xLTWNkenFkUHNrcUpjaDRLWTVEZHNkUDFCejZCQWxLOV8yQQ?oc=5",
-          "sterne": "⭐⭐⭐"
         }
       ]
     }
   ],
-  "generiert_um": "2026-12-04T06:29:00.937Z",
+  "generiert_um": "2026-12-05T14:49:34.682Z",
   "podcasts": [
     {
       "name": "Heise KI-Update",
       "desc": "Mo, Mi, Fr · mit The Decoder",
-      "episode": "KI-Update kompakt: Kryptografie, Kanada, Siri AI, europäische KI-Chips",
-      "datum": "2.12.2026",
-      "dauer": "16 Min.",
+      "episode": "KI-Update Deep-Dive: Lokale KI-Modelle selbst betreiben",
+      "datum": "4.12.2026",
+      "dauer": "42 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/f1/22/9bf12286-42a8-2765-8a9d-91a07df6b535/mza_1407979254960059607.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/1rm6gMybQWnHePvY2eCpzp"
     },
     {
       "name": "Doppelgänger Tech Talk",
       "desc": "Glöckler & Klöckner · 2x pro Woche",
-      "episode": "Kauft Apple OpenAI? Google überholt Anthropic auf OpenRouter & Tempolimit an der Frontier #619",
-      "datum": "1.12.2026",
-      "dauer": "106 Min.",
+      "episode": "Läuft der nächste 100-Mrd.-GPU-Schmuggel schon? | KI knackt Verschlüsselung #620",
+      "datum": "5.12.2026",
+      "dauer": "119 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/96/12/e1/9612e1f9-9bc2-a1d2-8b29-36d414b0f85e/mza_14362010053483303385.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/3vBAacJIGDEb7hBHgdYlw3"
     },
