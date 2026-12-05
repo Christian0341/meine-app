@@ -1,7 +1,47 @@
 {
-  "aktualisiert": "2026-12-04T15:46:45.367898+00:00",
+  "aktualisiert": "2026-12-05T16:14:37.043223+00:00",
   "zeitraum_tage": 7,
   "videos": [
+    {
+      "kanal": "MettLabor",
+      "titel": "Schafft ChatGPT Terra ein Spieltutorial alleine? | Gold Gold Adventure Gold",
+      "link": "https://www.youtube.com/watch?v=2s3CJzFWaUU",
+      "video_id": "2s3CJzFWaUU",
+      "thumbnail": "https://img.youtube.com/vi/2s3CJzFWaUU/mqdefault.jpg",
+      "datum": "2026-12-05T16:00:19Z",
+      "datum_de": "05.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "KiRundblick",
+      "titel": "ChatGPT Dots einrichten: Was dein KI-Agent darf und was er sich merkt",
+      "link": "https://www.youtube.com/watch?v=2jeyFJxhoU4",
+      "video_id": "2jeyFJxhoU4",
+      "thumbnail": "https://img.youtube.com/vi/2jeyFJxhoU4/mqdefault.jpg",
+      "datum": "2026-12-05T12:41:14Z",
+      "datum_de": "05.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "RoboTalk AI",
+      "titel": "Google Gemini von Grund auf einrichten (2026): 3 Pflicht-Einstellungen am ersten Tag!",
+      "link": "https://www.youtube.com/watch?v=nLsj3GIsaAk",
+      "video_id": "nLsj3GIsaAk",
+      "thumbnail": "https://img.youtube.com/vi/nLsj3GIsaAk/mqdefault.jpg",
+      "datum": "2026-12-04T18:58:35Z",
+      "datum_de": "04.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Synaptik",
+      "titel": "Chatbot vs. KI-Agent: Warum du den Unterschied kennen musst!",
+      "link": "https://www.youtube.com/watch?v=FMiaE6MlFi8",
+      "video_id": "FMiaE6MlFi8",
+      "thumbnail": "https://img.youtube.com/vi/FMiaE6MlFi8/mqdefault.jpg",
+      "datum": "2026-12-04T17:51:04Z",
+      "datum_de": "04.12.2026",
+      "quelle": "suche"
+    },
     {
       "kanal": "CodeWacht",
       "titel": "Anthropic: Warum du nicht für jede Aufgabe einen KI-Agenten brauchst",
@@ -21,6 +61,16 @@
       "datum": "2026-12-04T13:00:28+00:00",
       "datum_de": "04.12.2026",
       "quelle": "kanal"
+    },
+    {
+      "kanal": "ZeldoReacts",
+      "titel": "Qwen 4 ist da: Lokale KI-Agenten 11x besser auf einer GPU!",
+      "link": "https://www.youtube.com/watch?v=yi5fk0hOucY",
+      "video_id": "yi5fk0hOucY",
+      "thumbnail": "https://img.youtube.com/vi/yi5fk0hOucY/mqdefault.jpg",
+      "datum": "2026-12-04T12:11:19Z",
+      "datum_de": "04.12.2026",
+      "quelle": "suche"
     },
     {
       "kanal": "Bit Erklärt",
@@ -101,56 +151,6 @@
       "datum": "2026-12-03T07:12:18Z",
       "datum_de": "03.12.2026",
       "quelle": "suche"
-    },
-    {
-      "kanal": "HardReset_info Deutsch",
-      "titel": "TCL NxtPaper 70 Pro – Google Gemini einrichten",
-      "link": "https://www.youtube.com/watch?v=_uSO-ruGNsA",
-      "video_id": "_uSO-ruGNsA",
-      "thumbnail": "https://img.youtube.com/vi/_uSO-ruGNsA/mqdefault.jpg",
-      "datum": "2026-12-03T06:08:19Z",
-      "datum_de": "03.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "HardReset_info Deutsch",
-      "titel": "Gemini – So stoppen Sie Gemini von der Nutzung Ihrer persönlichen Daten",
-      "link": "https://www.youtube.com/watch?v=jWfONob3C14",
-      "video_id": "jWfONob3C14",
-      "thumbnail": "https://img.youtube.com/vi/jWfONob3C14/mqdefault.jpg",
-      "datum": "2026-12-03T06:07:30Z",
-      "datum_de": "03.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Johannes Kliesch & Friends",
-      "titel": "ChatGPT Dots einfach erklärt: Alles, was du wissen musst!",
-      "link": "https://www.youtube.com/watch?v=JCDvVJ4brvo",
-      "video_id": "JCDvVJ4brvo",
-      "thumbnail": "https://img.youtube.com/vi/JCDvVJ4brvo/mqdefault.jpg",
-      "datum": "2026-12-02T20:00:31Z",
-      "datum_de": "02.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Christoph Magnussen",
-      "titel": "KI-Deepdive mit Christoph Magnussen (Dezember 2026) | LIVE-Aufzeichnung",
-      "link": "https://www.youtube.com/watch?v=VlYT5XaBxj8",
-      "video_id": "VlYT5XaBxj8",
-      "thumbnail": "https://img.youtube.com/vi/VlYT5XaBxj8/mqdefault.jpg",
-      "datum": "2026-12-02T18:37:56+00:00",
-      "datum_de": "02.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "Sascha Taschan",
-      "titel": "Endlich Claude Apps sind da: Das BESTE Update 2026",
-      "link": "https://www.youtube.com/watch?v=uGMw-8sZHjU",
-      "video_id": "uGMw-8sZHjU",
-      "thumbnail": "https://img.youtube.com/vi/uGMw-8sZHjU/mqdefault.jpg",
-      "datum": "2026-12-02T16:15:30+00:00",
-      "datum_de": "02.12.2026",
-      "quelle": "kanal"
     }
   ]
 }
