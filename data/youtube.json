@@ -1,7 +1,77 @@
 {
-  "aktualisiert": "2026-12-05T16:14:37.043223+00:00",
+  "aktualisiert": "2026-12-06T16:15:53.815192+00:00",
   "zeitraum_tage": 7,
   "videos": [
+    {
+      "kanal": "Benne | KI auf Deutsch",
+      "titel": "KI für absolute Anfänger: Dein erster Tag mit ChatGPT und Claude (Schritt für Schritt)",
+      "link": "https://www.youtube.com/watch?v=b6pGPYhqyqA",
+      "video_id": "b6pGPYhqyqA",
+      "thumbnail": "https://img.youtube.com/vi/b6pGPYhqyqA/mqdefault.jpg",
+      "datum": "2026-12-06T16:00:01Z",
+      "datum_de": "06.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "die KI Steffi",
+      "titel": "Claude KI Tutorial für Anfänger (Dezember 2026) – In 10 Minuten loslegen!",
+      "link": "https://www.youtube.com/watch?v=rO4dQ8s5rGM",
+      "video_id": "rO4dQ8s5rGM",
+      "thumbnail": "https://img.youtube.com/vi/rO4dQ8s5rGM/mqdefault.jpg",
+      "datum": "2026-12-06T11:25:30Z",
+      "datum_de": "06.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Everlast AI",
+      "titel": "KI knackt die Verschlüsselung des Internets: Das steckt wirklich dahinter | KI-NEWS",
+      "link": "https://www.youtube.com/watch?v=adANx5zfVtI",
+      "video_id": "adANx5zfVtI",
+      "thumbnail": "https://img.youtube.com/vi/adANx5zfVtI/mqdefault.jpg",
+      "datum": "2026-12-06T09:22:55+00:00",
+      "datum_de": "06.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "Shakeela ZQ",
+      "titel": "Claude Code kann jetzt seine eigenen Features bauen: Die 9 besten Mods (Deutsch)",
+      "link": "https://www.youtube.com/watch?v=2pdc4Weyo8g",
+      "video_id": "2pdc4Weyo8g",
+      "thumbnail": "https://img.youtube.com/vi/2pdc4Weyo8g/mqdefault.jpg",
+      "datum": "2026-12-06T09:00:20Z",
+      "datum_de": "06.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Novoads",
+      "titel": "Claude Code Tutorial Deutsch für Anfänger: KI-Werbung von Grund auf",
+      "link": "https://www.youtube.com/watch?v=Sy1bfRLiHFg",
+      "video_id": "Sy1bfRLiHFg",
+      "thumbnail": "https://img.youtube.com/vi/Sy1bfRLiHFg/mqdefault.jpg",
+      "datum": "2026-12-05T19:06:33Z",
+      "datum_de": "05.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Max Welhöner",
+      "titel": "KI-Organisation / Grundlagen, Anwendungen, Bausteine, Sicherheit und Betrieb von KI-Agenten",
+      "link": "https://www.youtube.com/watch?v=ZNy3fWZrGHI",
+      "video_id": "ZNy3fWZrGHI",
+      "thumbnail": "https://img.youtube.com/vi/ZNy3fWZrGHI/mqdefault.jpg",
+      "datum": "2026-12-05T18:39:56Z",
+      "datum_de": "05.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Dev with Darwish – AI, Cloud, ML Simplified",
+      "titel": "OpenAI Client + Responses API بالعربي | أول AI Function #05 الحلقة",
+      "link": "https://www.youtube.com/watch?v=uxyvrywT-bQ",
+      "video_id": "uxyvrywT-bQ",
+      "thumbnail": "https://img.youtube.com/vi/uxyvrywT-bQ/mqdefault.jpg",
+      "datum": "2026-12-05T18:30:18Z",
+      "datum_de": "05.12.2026",
+      "quelle": "suche"
+    },
     {
       "kanal": "MettLabor",
       "titel": "Schafft ChatGPT Terra ein Spieltutorial alleine? | Gold Gold Adventure Gold",
@@ -9,6 +79,16 @@
       "video_id": "2s3CJzFWaUU",
       "thumbnail": "https://img.youtube.com/vi/2s3CJzFWaUU/mqdefault.jpg",
       "datum": "2026-12-05T16:00:19Z",
+      "datum_de": "05.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Begriffe einfach erklärt",
+      "titel": "KI-Agent einfach erklärt: Wenn die KI selbst Dinge erledigt",
+      "link": "https://www.youtube.com/watch?v=2ppTJFsyuLE",
+      "video_id": "2ppTJFsyuLE",
+      "thumbnail": "https://img.youtube.com/vi/2ppTJFsyuLE/mqdefault.jpg",
+      "datum": "2026-12-05T15:00:14Z",
       "datum_de": "05.12.2026",
       "quelle": "suche"
     },
@@ -44,7 +124,7 @@
     },
     {
       "kanal": "CodeWacht",
-      "titel": "Anthropic: Warum du nicht für jede Aufgabe einen KI-Agenten brauchst",
+      "titel": "Hör auf, für jede Aufgabe einen neuen KI-Agenten zu bauen",
       "link": "https://www.youtube.com/watch?v=6QMLV1K2C1o",
       "video_id": "6QMLV1K2C1o",
       "thumbnail": "https://img.youtube.com/vi/6QMLV1K2C1o/mqdefault.jpg",
@@ -70,86 +150,6 @@
       "thumbnail": "https://img.youtube.com/vi/yi5fk0hOucY/mqdefault.jpg",
       "datum": "2026-12-04T12:11:19Z",
       "datum_de": "04.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Bit Erklärt",
-      "titel": "So würde ich mit Claude 10.000 € im Monat auf Etsy verdienen (Für Anfänger / Ohne Gesicht)",
-      "link": "https://www.youtube.com/watch?v=RzelQ-ROz3Y",
-      "video_id": "RzelQ-ROz3Y",
-      "thumbnail": "https://img.youtube.com/vi/RzelQ-ROz3Y/mqdefault.jpg",
-      "datum": "2026-12-04T12:02:40Z",
-      "datum_de": "04.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Christoph Magnussen",
-      "titel": "„KI ist für mich die einzige Aufgabe der Geschäftsführung“ | Henning Fehrmann",
-      "link": "https://www.youtube.com/watch?v=RBUfP4P_oBQ",
-      "video_id": "RBUfP4P_oBQ",
-      "thumbnail": "https://img.youtube.com/vi/RBUfP4P_oBQ/mqdefault.jpg",
-      "datum": "2026-12-04T11:00:26+00:00",
-      "datum_de": "04.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "Webseiten Machen",
-      "titel": "ChatGPT Dots für Anfänger: Alles, was du wissen musst (Deutsch)",
-      "link": "https://www.youtube.com/watch?v=YFkPIRG-9W8",
-      "video_id": "YFkPIRG-9W8",
-      "thumbnail": "https://img.youtube.com/vi/YFkPIRG-9W8/mqdefault.jpg",
-      "datum": "2026-12-04T05:04:15Z",
-      "datum_de": "04.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Everlast AI",
-      "titel": "Was bis 2036 kommt, wird mir niemand glauben! Roboter-Städte, KI-Staaten & Weltraumkolonien",
-      "link": "https://www.youtube.com/watch?v=Hbi1jcRsUXg",
-      "video_id": "Hbi1jcRsUXg",
-      "thumbnail": "https://img.youtube.com/vi/Hbi1jcRsUXg/mqdefault.jpg",
-      "datum": "2026-12-03T16:15:14+00:00",
-      "datum_de": "03.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "Morpheus Tutorials",
-      "titel": "Ich habe ein LLM gemoddet",
-      "link": "https://www.youtube.com/watch?v=XE8OaP2s6Dc",
-      "video_id": "XE8OaP2s6Dc",
-      "thumbnail": "https://img.youtube.com/vi/XE8OaP2s6Dc/mqdefault.jpg",
-      "datum": "2026-12-03T15:56:14+00:00",
-      "datum_de": "03.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "Alexander Führen",
-      "titel": "ChatGPT Dots ENDLICH auch in Deutschland!",
-      "link": "https://www.youtube.com/watch?v=65woDpkL2L8",
-      "video_id": "65woDpkL2L8",
-      "thumbnail": "https://img.youtube.com/vi/65woDpkL2L8/mqdefault.jpg",
-      "datum": "2026-12-03T15:55:50Z",
-      "datum_de": "03.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "KlassenFlow",
-      "titel": "Claude Pro für Lehrer: Weihnachtsarbeitsblätter für Klasse 1–9 (fertig zum Ausdrucken)",
-      "link": "https://www.youtube.com/watch?v=kjNVI1HCWHc",
-      "video_id": "kjNVI1HCWHc",
-      "thumbnail": "https://img.youtube.com/vi/kjNVI1HCWHc/mqdefault.jpg",
-      "datum": "2026-12-03T14:30:14Z",
-      "datum_de": "03.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "KI ohne Kopfweh",
-      "titel": "NotebookLM Tutorial Deutsch: Aus PDF wird Podcast! (Googles kostenloser KI-Geheimtipp)",
-      "link": "https://www.youtube.com/watch?v=Shd8YEIzBUU",
-      "video_id": "Shd8YEIzBUU",
-      "thumbnail": "https://img.youtube.com/vi/Shd8YEIzBUU/mqdefault.jpg",
-      "datum": "2026-12-03T07:12:18Z",
-      "datum_de": "03.12.2026",
       "quelle": "suche"
     }
   ]
