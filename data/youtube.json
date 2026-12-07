@@ -1,14 +1,124 @@
 {
-  "aktualisiert": "2026-12-06T16:15:53.815192+00:00",
+  "aktualisiert": "2026-12-07T20:39:55.625513+00:00",
   "zeitraum_tage": 7,
   "videos": [
     {
+      "kanal": "KIwi – KI einfach erklärt",
+      "titel": "Claude Code kostenlos mit Ollama: Qwen 4 lokal einrichten (Deutsch)",
+      "link": "https://www.youtube.com/watch?v=YX26T_5pHII",
+      "video_id": "YX26T_5pHII",
+      "thumbnail": "https://img.youtube.com/vi/YX26T_5pHII/mqdefault.jpg",
+      "datum": "2026-12-07T20:12:31Z",
+      "datum_de": "07.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Red-Cap Survives",
+      "titel": "Claude verstehen: Alles, was diese KI kann (Teil 1)",
+      "link": "https://www.youtube.com/watch?v=rH5YI-CDkYQ",
+      "video_id": "rH5YI-CDkYQ",
+      "thumbnail": "https://img.youtube.com/vi/rH5YI-CDkYQ/mqdefault.jpg",
+      "datum": "2026-12-07T19:03:36Z",
+      "datum_de": "07.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "NANCY | KI-Workflows im Büro",
+      "titel": "Deine Firma zahlt Gemini: 9 Funktionen die du nicht nutzt",
+      "link": "https://www.youtube.com/watch?v=lHeb9EIP9ig",
+      "video_id": "lHeb9EIP9ig",
+      "thumbnail": "https://img.youtube.com/vi/lHeb9EIP9ig/mqdefault.jpg",
+      "datum": "2026-12-07T17:06:53Z",
+      "datum_de": "07.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Business Kickstart mit Natascha",
+      "titel": "KI Agent für YouTube: So erledigt Tobi meinen ganzen Upload",
+      "link": "https://www.youtube.com/watch?v=fGq4CncZzK8",
+      "video_id": "fGq4CncZzK8",
+      "thumbnail": "https://img.youtube.com/vi/fGq4CncZzK8/mqdefault.jpg",
+      "datum": "2026-12-07T17:00:25Z",
+      "datum_de": "07.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "RelationFlow",
+      "titel": "KI Agent erstellen: Schritt für Schritt Tutorial auf Deutsch",
+      "link": "https://www.youtube.com/watch?v=TROwXa27Bpw",
+      "video_id": "TROwXa27Bpw",
+      "thumbnail": "https://img.youtube.com/vi/TROwXa27Bpw/mqdefault.jpg",
+      "datum": "2026-12-07T16:00:04Z",
+      "datum_de": "07.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Morpheus Tutorials",
+      "titel": "Diese Malware fälscht eure GitHub-Commits",
+      "link": "https://www.youtube.com/watch?v=eoSspZaFt_g",
+      "video_id": "eoSspZaFt_g",
+      "thumbnail": "https://img.youtube.com/vi/eoSspZaFt_g/mqdefault.jpg",
+      "datum": "2026-12-07T14:00:19+00:00",
+      "datum_de": "07.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "SARTECH LABS AI Academy",
+      "titel": "Gemini 4 Neon മലയാളം Tutorial | Script മുതൽ Video വരെ നിർമ്മിക്കാം! AI Documentary tutorial",
+      "link": "https://www.youtube.com/watch?v=GaUfa-behMU",
+      "video_id": "GaUfa-behMU",
+      "thumbnail": "https://img.youtube.com/vi/GaUfa-behMU/mqdefault.jpg",
+      "datum": "2026-12-07T12:49:05Z",
+      "datum_de": "07.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Tool-Kompass",
+      "titel": "ElevenLabs Voice Changer Deutsch: Stimme mit KI verändern – so geht’s",
+      "link": "https://www.youtube.com/watch?v=8vLxoI2RoP4",
+      "video_id": "8vLxoI2RoP4",
+      "thumbnail": "https://img.youtube.com/vi/8vLxoI2RoP4/mqdefault.jpg",
+      "datum": "2026-12-07T05:00:07Z",
+      "datum_de": "07.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "KI einfach erklärt",
+      "titel": "Diese KI sucht Jobs und schreibt deine Bewerbungen (Claude Projekt Anleitung)",
+      "link": "https://www.youtube.com/watch?v=JQNAVe3YLNU",
+      "video_id": "JQNAVe3YLNU",
+      "thumbnail": "https://img.youtube.com/vi/JQNAVe3YLNU/mqdefault.jpg",
+      "datum": "2026-12-06T17:00:02Z",
+      "datum_de": "06.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Sascha Taschan",
+      "titel": "Virale Reels mit KI schneiden: Der neue Weg",
+      "link": "https://www.youtube.com/watch?v=GW9NFN42Xec",
+      "video_id": "GW9NFN42Xec",
+      "thumbnail": "https://img.youtube.com/vi/GW9NFN42Xec/mqdefault.jpg",
+      "datum": "2026-12-06T16:15:34+00:00",
+      "datum_de": "06.12.2026",
+      "quelle": "kanal"
+    },
+    {
       "kanal": "Benne | KI auf Deutsch",
-      "titel": "KI für absolute Anfänger: Dein erster Tag mit ChatGPT und Claude (Schritt für Schritt)",
+      "titel": "ChatGPT &amp; Claude für absolute Anfänger: Dein erster Tag (2027)",
       "link": "https://www.youtube.com/watch?v=b6pGPYhqyqA",
       "video_id": "b6pGPYhqyqA",
       "thumbnail": "https://img.youtube.com/vi/b6pGPYhqyqA/mqdefault.jpg",
       "datum": "2026-12-06T16:00:01Z",
+      "datum_de": "06.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Windows Handy KI Tipps",
+      "titel": "KI Videos erstellen mit ChatGPT Codex &amp; CapCut Plugin",
+      "link": "https://www.youtube.com/watch?v=TG34InX7P8c",
+      "video_id": "TG34InX7P8c",
+      "thumbnail": "https://img.youtube.com/vi/TG34InX7P8c/mqdefault.jpg",
+      "datum": "2026-12-06T15:42:17Z",
       "datum_de": "06.12.2026",
       "quelle": "suche"
     },
@@ -40,116 +150,6 @@
       "thumbnail": "https://img.youtube.com/vi/2pdc4Weyo8g/mqdefault.jpg",
       "datum": "2026-12-06T09:00:20Z",
       "datum_de": "06.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Novoads",
-      "titel": "Claude Code Tutorial Deutsch für Anfänger: KI-Werbung von Grund auf",
-      "link": "https://www.youtube.com/watch?v=Sy1bfRLiHFg",
-      "video_id": "Sy1bfRLiHFg",
-      "thumbnail": "https://img.youtube.com/vi/Sy1bfRLiHFg/mqdefault.jpg",
-      "datum": "2026-12-05T19:06:33Z",
-      "datum_de": "05.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Max Welhöner",
-      "titel": "KI-Organisation / Grundlagen, Anwendungen, Bausteine, Sicherheit und Betrieb von KI-Agenten",
-      "link": "https://www.youtube.com/watch?v=ZNy3fWZrGHI",
-      "video_id": "ZNy3fWZrGHI",
-      "thumbnail": "https://img.youtube.com/vi/ZNy3fWZrGHI/mqdefault.jpg",
-      "datum": "2026-12-05T18:39:56Z",
-      "datum_de": "05.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Dev with Darwish – AI, Cloud, ML Simplified",
-      "titel": "OpenAI Client + Responses API بالعربي | أول AI Function #05 الحلقة",
-      "link": "https://www.youtube.com/watch?v=uxyvrywT-bQ",
-      "video_id": "uxyvrywT-bQ",
-      "thumbnail": "https://img.youtube.com/vi/uxyvrywT-bQ/mqdefault.jpg",
-      "datum": "2026-12-05T18:30:18Z",
-      "datum_de": "05.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "MettLabor",
-      "titel": "Schafft ChatGPT Terra ein Spieltutorial alleine? | Gold Gold Adventure Gold",
-      "link": "https://www.youtube.com/watch?v=2s3CJzFWaUU",
-      "video_id": "2s3CJzFWaUU",
-      "thumbnail": "https://img.youtube.com/vi/2s3CJzFWaUU/mqdefault.jpg",
-      "datum": "2026-12-05T16:00:19Z",
-      "datum_de": "05.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Begriffe einfach erklärt",
-      "titel": "KI-Agent einfach erklärt: Wenn die KI selbst Dinge erledigt",
-      "link": "https://www.youtube.com/watch?v=2ppTJFsyuLE",
-      "video_id": "2ppTJFsyuLE",
-      "thumbnail": "https://img.youtube.com/vi/2ppTJFsyuLE/mqdefault.jpg",
-      "datum": "2026-12-05T15:00:14Z",
-      "datum_de": "05.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "KiRundblick",
-      "titel": "ChatGPT Dots einrichten: Was dein KI-Agent darf und was er sich merkt",
-      "link": "https://www.youtube.com/watch?v=2jeyFJxhoU4",
-      "video_id": "2jeyFJxhoU4",
-      "thumbnail": "https://img.youtube.com/vi/2jeyFJxhoU4/mqdefault.jpg",
-      "datum": "2026-12-05T12:41:14Z",
-      "datum_de": "05.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "RoboTalk AI",
-      "titel": "Google Gemini von Grund auf einrichten (2026): 3 Pflicht-Einstellungen am ersten Tag!",
-      "link": "https://www.youtube.com/watch?v=nLsj3GIsaAk",
-      "video_id": "nLsj3GIsaAk",
-      "thumbnail": "https://img.youtube.com/vi/nLsj3GIsaAk/mqdefault.jpg",
-      "datum": "2026-12-04T18:58:35Z",
-      "datum_de": "04.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Synaptik",
-      "titel": "Chatbot vs. KI-Agent: Warum du den Unterschied kennen musst!",
-      "link": "https://www.youtube.com/watch?v=FMiaE6MlFi8",
-      "video_id": "FMiaE6MlFi8",
-      "thumbnail": "https://img.youtube.com/vi/FMiaE6MlFi8/mqdefault.jpg",
-      "datum": "2026-12-04T17:51:04Z",
-      "datum_de": "04.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "CodeWacht",
-      "titel": "Hör auf, für jede Aufgabe einen neuen KI-Agenten zu bauen",
-      "link": "https://www.youtube.com/watch?v=6QMLV1K2C1o",
-      "video_id": "6QMLV1K2C1o",
-      "thumbnail": "https://img.youtube.com/vi/6QMLV1K2C1o/mqdefault.jpg",
-      "datum": "2026-12-04T13:01:25Z",
-      "datum_de": "04.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Akademie4KI",
-      "titel": "Diese 7 ChatGPT-Funktionen musst du kennen!",
-      "link": "https://www.youtube.com/watch?v=DCoBuAeaI8g",
-      "video_id": "DCoBuAeaI8g",
-      "thumbnail": "https://img.youtube.com/vi/DCoBuAeaI8g/mqdefault.jpg",
-      "datum": "2026-12-04T13:00:28+00:00",
-      "datum_de": "04.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "ZeldoReacts",
-      "titel": "Qwen 4 ist da: Lokale KI-Agenten 11x besser auf einer GPU!",
-      "link": "https://www.youtube.com/watch?v=yi5fk0hOucY",
-      "video_id": "yi5fk0hOucY",
-      "thumbnail": "https://img.youtube.com/vi/yi5fk0hOucY/mqdefault.jpg",
-      "datum": "2026-12-04T12:11:19Z",
-      "datum_de": "04.12.2026",
       "quelle": "suche"
     }
   ]
