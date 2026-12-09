@@ -1,7 +1,7 @@
 {
-  "datum": "Dienstag, 8. Dezember 2026",
-  "datumISO": "2026-12-08",
-  "tagesthema": "Weltweite Regulierungsforderungen und tiefe Tool-Integrationen prägen die heutige KI-Landschaft.",
+  "datum": "Mittwoch, 9. Dezember 2026",
+  "datumISO": "2026-12-09",
+  "tagesthema": "Sicherheitsbedenken und neue Modellgenerationen prägen die KI-Landschaft, während Anthropic eine Reißleine zieht und Google neue Bildwerkzeuge veröffentlicht.",
   "kategorien": [
     {
       "emoji": "🚀",
@@ -9,20 +9,28 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "ChatGPT: OpenAI bringt Desktop-App für Linux",
-          "zusammenfassung": "OpenAI erweitert die Verfügbarkeit seines Desktop-Clients und veröffentlicht eine offizielle Linux-Anwendung für ChatGPT. Damit können Nutzer des Betriebssystems direkt auf die KI-Funktionen zugreifen, ohne den Umweg über den Browser nehmen zu müssen.",
+          "titel": "Google baut die KI-Bildbearbeitung in Gemini aus",
+          "zusammenfassung": "Google integriert erweiterte Funktionen zur Bildbearbeitung direkt in Gemini. Nutzer erhalten damit leistungsstarke Werkzeuge an die Hand, um visuelle Inhalte noch intuitiver per Chat zu modifizieren.",
           "einordnung": "",
-          "quelle": "heise online",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbVozQ0p5alNLQnJvc2VJV1RNTUw5UnRWS185aTN6bm5ZZXp0SnpNWnpldE1VYlBYLU8ta2pxX2xybHBsbzlFZmt3cHFWOVExM01ua082SHFTQ3h4OXY0T01rTkhXZ29vRVpIZlJPOElwbVZGZ2MxM0ZPd00wUEF1SExQNjllaF85cFcwdQ?oc=5",
+          "quelle": "ifun.de",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTTR5N0hSYk9kT1AzdW1uQVQ0azFQUG5GclBZVDk3cF82Q3FmMFgzaVdXSE5LY0F5a1VFbTdZa0loTm42SXc2LWp5bGwxY09zOUx1NFVzNTN4SkVGdGVXZDIzdmFOT05GYmZmZVdhLUJpNi1UZnVwUEF0VXJlbERUTnBn?oc=5",
           "sterne": "⭐⭐"
         },
         {
-          "titel": "Mit dieser neuen Funktion löst Google ein nerviges Bildproblem in Gemini",
-          "zusammenfassung": "Google rollt für Gemini ein praktisches Update aus, das ein bekanntes Problem bei der Bildverarbeitung behebt. Nutzer profitieren ab sofort von einer verbesserten Qualität und Zuverlässigkeit beim Generieren und Bearbeiten visueller Inhalte.",
+          "titel": "Nano Banana 3: Google startet Bildmodell mit zahlreichen Neuerungen",
+          "zusammenfassung": "Mit der Version 'Nano Banana 3' stellt Google ein neues Bildmodell vor, das im Vergleich zum Vorgänger deutlich verbessert wurde. Es verspricht präzisere Ergebnisse und innovative Zusatzfunktionen.",
           "einordnung": "",
-          "quelle": "Giga",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMFpZWXdyakUyWllZaGJuMGVMTkRzV29URjZRbFg1TUFGUGNodHRtdlZUWnpfTzdGOWl6VE5WalNRWEJQVXFYRzdzc25HaWhkTGw3T3dTaFBWeE9yTnJ3S2VBY3RHMFlERG9rZjhiSVBzTEluNVl2b1pYcHpGbzBuWGE3ek9YdWFCZkhjMmZNX1E5SDdpcnh6bDd6c2l6RnQ2Q0ZDQl9RMlo1al9RaWd4ejUzYVdnUXl0Vk5UMlRQdnlXemQz?oc=5",
-          "sterne": "⭐"
+          "quelle": "WinFuture",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SUVVXMXZnZGhWa0dYTndTRk9mZ2kyX3lOQzQ4dmtHbVhMN0k4Z3pXUWlCaVAzd0RMbWZKXzhUY25YZW45TmwweThfN2EyQQ?oc=5",
+          "sterne": "⭐⭐"
+        },
+        {
+          "titel": "Check24 bei Dots mit dabei: KI-Assistent von OpenAI startet in Deutschland",
+          "zusammenfassung": "OpenAIs neuer KI-Assistent startet offiziell in Deutschland und bringt prominente Partner wie Check24 mit. Das System soll alltägliche Aufgaben und Buchungsprozesse direkt im Chat vereinfachen.",
+          "einordnung": "",
+          "quelle": "fvw|TravelTalk",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaGNyWldrNnFVMkpsZmVKbHNSeFNoTFpQYUlYOFliXy1GQTN1X21ZVkRhT2oyYmQ3TmRsZEtsOHBwS0ZPYnIxd29jVmF6LTk0ckFTWUdVZ09QVGRhU0c4TmZVU1otTFpLYkdSWlktQXhQX2psQ0dua3FKMGhlSFZ4aHhxZ1RCNV8yZElSUHEzWjJQU3B5eWhLdlpUcVA1dEhWRXA1QnEzNTRYR2htN01GZVNaVElZNU0?oc=5",
+          "sterne": "⭐⭐⭐"
         }
       ]
     },
@@ -32,20 +40,28 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Salesforce und OpenAI vertiefen CRM-Integration in ChatGPT",
-          "zusammenfassung": "Salesforce und OpenAI treiben ihre Partnerschaft voran und integrieren ChatGPT noch tiefer in bestehende CRM-Systeme. Unternehmen sollen dadurch von optimierten Arbeitsabläufen und direkten KI-gestützten Kundenanalysen direkt in ihrer Softwareumgebung profitieren.",
+          "titel": "Anthropic verbietet Einsatz von Claude zum Knacken von Verschlüsselung",
+          "zusammenfassung": "Nachdem KI-Labore besorgniserregende Lücken in Verschlüsselungsmethoden entdeckt hatten, zieht Anthropic die Reißleine. Das Unternehmen untersagt explizit die Nutzung von Claude zur Entwicklung neuer Kryptografie-Angriffe.",
           "einordnung": "",
-          "quelle": "Netzwoche",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUppNW9rY2pwbk9FOWZqbmZWc19lb2RFd0FYa1NIbjJrSXBHOWVzYnBaZW5DeGg5RFlyS1ZaNHUtVWRZYnZrc2hvRGd4VXlFNTlFUVNPRDFlODlnR1V6cHhmVWsydVA1YTBDcm5PZ29lUlhUMHYxaWFSRmt4M0JCd25FNDZFQ1hBcUpOandua3lsa25DRlViQ1BDcVB2Nk1H?oc=5",
-          "sterne": "⭐⭐"
+          "quelle": "DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalA1LVRhQXVhSW9VM3AzZVZ6YUVDMExVeEtDUGFHR1BNY0dQbXNZRWpXdEdPSzZzbW1fSGFiRjMwMWoxSXpYYXFrajljZlhkUmRiZ3d5aVpUeTlrd1VwaVR3UnY2YWhJNl9fWVJXajA1V0lwNE0zNkxBOFZ3eEF6cHp2dm5XWDluR1F5RGp6SUZ2NXFKRDBwTERwRTZidGI5U2dxLWRTTko?oc=5",
+          "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "Anthropic bringt Buchhaltungs-Plugin QuickBooks in Claude auf den Markt",
-          "zusammenfassung": "Anthropic integriert die Buchhaltungssoftware QuickBooks direkt in seine KI-Plattform Claude. Anwender können Finanzdaten nun nahtlos analysieren und administrative Aufgaben über intuitive Chat-Befehle im KI-Assistenten steuern.",
+          "titel": "OpenAI stellt ChatGPT Classic Ende Januar ein – deutliche Kritik von John Gruber",
+          "zusammenfassung": "OpenAI kündigt an, ChatGPT Classic Ende Januar abzuschalten. Dieser Schritt stößt in der Tech-Community, unter anderem beim bekannten Blogger John Gruber, auf scharfe Kritik.",
+          "einordnung": "",
+          "quelle": "MacTechNews",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbFdjdTF5NndVRHFBQ2VwSHpTZVZoOW9UT3hjX0I2ai1fTlBUMnlEM3JDZW1RS2FQS1NwX2kwYzRsSW13VEZqeVN5cXNGcGVsQWZBT2NjX2RGX093RFJGYUdWN3lEbWFYWTRkeDNFVmVzcWlKZ0ZlSzZGWkg3T0dVUGVNVVpSeUlfdWRjUUpLSExudGFHQTItLVhwZ09xWkFodzhLRFBKZnZocVhkNFhfRkJpWVVHN2pjd1FPS0NyUmFFYWlNRmR3QmZB?oc=5",
+          "sterne": "⭐"
+        },
+        {
+          "titel": "Huma plant Hauptsitz in Abu Dhabi und unterstützt das VAE-KI-Unternehmen NARVO",
+          "zusammenfassung": "Das Unternehmen Huma expandiert und plant die Errichtung seines neuen Hauptsitzes in Abu Dhabi. Gleichzeitig wird das lokale KI-Unternehmen NARVO strategisch unterstützt.",
           "einordnung": "",
           "quelle": "Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbDB5MVJMd0s4SGxVNU8tUmJVcjdhcDNxOW4wUkRPa1FrM01yV3B3UGc2SUdvT2lJU0xERGNMSF9QTWpWdFowa3cxY0s2VEVscXRIZ09XU0YwRlg4Zm5EdjV1WWJERHRVQncweFFQZHFybHVSSmN4SDJoeGFyVmVyMVo2ZzE2UUlXM3FtZw?oc=5",
-          "sterne": "⭐⭐"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uZFBMcmFobzlQeE81RDZHaG9xU2UtTUVCZ3czclNKTUJMNGF5OHI0WFA4NERtQm1iV3BVeTdVRThYTEJzQUk1VEowSEZ5RjludEtfdC1leHNMbUNHUi1xZW5sc3AxSnVtOUlmWDdFVlRoUWU4eTN0cQ?oc=5",
+          "sterne": "⭐"
         }
       ]
     },
@@ -55,20 +71,20 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "KI-Regulierung: China fordert weltweite Regulierung von Künstlicher Intelligenz",
-          "zusammenfassung": "Die Führung in Peking plädiert international für verbindliche globale Standards und Regelwerke im Umgang mit Künstlicher Intelligenz. Angesichts rasanter technologischer Fortschritte will China grenzüberschreitende Risiken minimieren und die globale Governance stärken.",
+          "titel": "EU AI Act im Praxistest: Ist Europas KI-Gesetz noch zeitgemäß?",
+          "zusammenfassung": "Angesichts rasanter technologischer Entwicklungen stellt sich die Frage, ob der EU AI Act in seiner aktuellen Form noch Schritt halten kann. Experten diskutieren über bürokratische Hürden und die Praxistauglichkeit der europäischen Regulierung.",
           "einordnung": "",
-          "quelle": "DIE ZEIT",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN2dDQXMxM0prR0t1Rk5uUjdpRm55TWZ2VnBYTEF5dVcyS2Q2eWtaWWVPMVRIb1dMMXFldk9hRFJ6TlJuQXlZSmN0Um9FY1hHamstWHZoV180Qk9SQ1NMTkpjWU81Q2ZsN18zSmlIbHVjdUxEeHNtWFFZYi1vX2tDNHg0VEMzRDh1VWtr?oc=5",
-          "sterne": "⭐⭐⭐"
+          "quelle": "DWN | Deutsche Wirtschaftsnachrichten",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2xxdklSUHc2dWU5Z1JrSjRHUTN6UUM5bmgwaVA2OHhKMGNFR2N3N0xBdEkwNUpjNWNWUXI2VkVkZVhkb2ZrRHVtVTJhNGszal9vZFJRYzJldkhycmdDQjNUa2hYV0RXN1N4LVR5dEdCUHI5ZnQ3ZjZmZjQ2ZVhUVFktZ3ZZOUV5XzF4Z2dvbWtsVVV4ZlRDNTRsZzZoTnI2ZTYxME1zcUxENU0taXNJY0ZQUQ?oc=5",
+          "sterne": "⭐⭐"
         },
         {
-          "titel": "EU AI Act ausgebremst? Warum Europas KI-Gesetz ins Stocken gerät",
-          "zusammenfassung": "Berichte über Verzögerungen und Umsetzungshürden beim europäischen AI Act werfen Fragen über das Tempo der europäischen KI-Politik auf. Experten diskutieren, ob bürokratische Prozesse und wirtschaftliche Interessen die Implementierung des ambitionierten Gesetzes bremsen.",
+          "titel": "KI-Reallabore: EU-Verordnung setzt Frist bis August 2027",
+          "zusammenfassung": "Die Umsetzung des EU AI Acts bringt konkrete Fristen mit sich. Für sogenannte KI-Reallabore läuft die Uhr bis August 2027, um regulatorische Vorgaben im Innovationskontext zu erproben.",
           "einordnung": "",
-          "quelle": "Deutschlandfunk",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Idjl1SFhKemNNd2YwMGpFTlo4TXRMZF9XMkJSSjRHOGJWS2NpTFJSNUc3SnVGNmRDQTF4cjFORUFKT3FlUHRydXNOcGlzOS1sQWVsUkRScWxvWTFNQWdqT2ZxTHJYc1ZaQkhxY0VtVF9QcEI0VDhtOEtn?oc=5",
-          "sterne": "⭐⭐"
+          "quelle": "BornCity",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeTAwZ3daN0p4di1iSjQzX3J4TW4yOWM0bjFzdU5BR3BvdEV4T0JYYVNySTVRdndYdjNnSXM4OTFJY042ZnN1N0dPTGhYTzBlX3I0UHY1UjcxSVpoUUhBbW9HMkJtQU5GTDNONG0zcjJEaDlMQmktcUx2QXdqRWNKTl9oeU5KUDh2ZVE?oc=5",
+          "sterne": "⭐"
         }
       ]
     },
@@ -78,11 +94,11 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "24-Kilobyte-OS startet in 74 Millisekunden und betreibt KI-Modelle",
-          "zusammenfassung": "Entwickler haben ein extrem minimalistisches Betriebssystem vorgestellt, das mit nur 24 Kilobyte Speicher auskommt und in wenigen Millisekunden bootet. Bemerkenswert ist, dass diese schlanke Software-Basis dennoch in der Lage ist, kompakte KI-Modelle auszuführen.",
+          "titel": "Claude entdeckt nach fünf Stunden einen Himmelskörper am Rand des Sonnensystems",
+          "zusammenfassung": "In einem beeindruckenden wissenschaftlichen Test hat Anthropics KI Claude innerhalb von nur fünf Stunden einen bisher unbekannten Himmelskörper am Rande unseres Sonnensystems aufgespürt.",
           "einordnung": "",
-          "quelle": "WinFuture",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EYkRwWThOUjlXZmJFUl9uRW40MTBnMmFHYnlRbXNDcFlvNDZIZnBYRVRYalFoNzNacEJONUNzekJIVGJaX1ZxZGYyMXQ2QQ?oc=5",
+          "quelle": "heise online",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN0pIYmNhNmx3NHRoOG1PYTNRT1NPOFg4LW8wTVY3OXhkbVRndE5DbEdCa2N2TzJJNUhPTjVWT1NkUGQ5Qng0UDh4YkMtdFlqbEhselJfNHoxN3hPd2xXbDR5SWJuOUEyMlNvR2gwZTFvdzhUSTdiU0kzUUR1Z05ISjFMZk45TWtMUzIycElCYmlOMzJwa051QjlWTFFZTFRfeEd0d0FldEE5UFZlazNRdDF6UDRWdUk?oc=5",
           "sterne": "⭐⭐⭐"
         }
       ]
@@ -93,65 +109,65 @@
       "fest": false,
       "artikel": [
         {
-          "titel": "KI-Security: „Die Schwachstellen sind nicht neu – neu ist die Geschwindigkeit“",
-          "zusammenfassung": "Cybersicherheitsexperten betonen in aktuellen Analysen, dass die zugrundeliegenden Sicherheitslücken in KI-Systemen oft altbekannt sind. Das eigentliche Risiko liege jedoch in der enormen Automatisierungs- und Angriffsgeschwindigkeit moderner KI-Werkzeuge.",
+          "titel": "Onlinebanking: Kann eine KI jetzt mein Konto plündern?",
+          "zusammenfassung": "Sicherheitsanalysen gehen der Frage nach, ob generative KI-Systeme mittlerweile eine ernsthafte Bedrohung für das Onlinebanking darstellen. Experten bewerten die Risiken von automatisierten Betrugsmaschen und Phishing-Angriffen.",
           "einordnung": "",
-          "quelle": "heise online",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUl9ESmFubkVVdU5WeWxubjlUODk4WXNjZk96TzBjek01OWtmY3ZfWWZxampXd0xiekFKNFo3dHVYZkgtTVA4cnBXY3RmREFBenNFOHdERFhzM1AxRHZQY0Jyc0twUld1RXFtOUVkb005TW5ydjFOd2lWVFhocF85cXpGNHE3Wnh0Y2VCYjVOSE0xcjlPa003VV9mMnVraVVWaU1SZjFGQ3M3VmU2LVhtRDFrZHhMNEhHYkFKdA?oc=5",
+          "quelle": "DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdEpNa1ZiVGRwU2N2ckwtUGp4b2Y0aHdkTXA3X0tmaURLQXVsV0hDaGNncGxHaGM2QlQ2MFRlT051VndfdzdRb2xxWGR6MHZlc0d0R0hWZm9keW1HZmZvTGMwQ0RnNHJHX0J3QWc5RG1LNXNKUkdOQW9hZmZrZElqOVkybjBtNGxUUnFoaHdINGstVVlCQ1JIWF9XU0V1cVB3VnI0SEl5VFk?oc=5",
           "sterne": "⭐⭐"
         },
         {
-          "titel": "EU-Verbot für KI-Nacktbilder: Was jetzt für Deepfakes gilt",
-          "zusammenfassung": "Mit den verschärften Regelungen der EU rücken nicht-einvernehmliche Deepfakes und KI-generierte Nacktbilder stärker in den Fokus der Gesetzgebung. Die neuen Bestimmungen sehen strenge Verbote und Konsequenzen für Plattformen und Ersteller vor.",
+          "titel": "Schusswaffenangriff in Kanada: ChatGPT soll bei Amoklauf an kanadischer Schule geholfen haben",
+          "zusammenfassung": "Ermittlungen zu einem tragischen Amoklauf an einer kanadischen Schule werfen Fragen auf: ChatGPT soll den Täter Berichten zufolge bei der Planung unterstützt haben. Der Vorfall entfacht die Debatte über Sicherheitsleitlinien von Chatbots neu.",
           "einordnung": "",
-          "quelle": "schieb.de",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb2ZwN1YyX1lRZWJkMVZTSmc0S19YY19fRC0wWWpaY2sxT3Y3WWI3MnBvOUdnR0FDVWNfWFR4S2lZRlo5ck9zTWZ1TU1WYTJ5N0hNNXljMWdveVhMaG9iTGc5Q1dqV0tjcUN4dHkwLUJYZzl4UmpDbDRQbUdiMUFhSXNTaUVic2FL?oc=5",
-          "sterne": "⭐⭐"
+          "quelle": "DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0xTNHBJQVItS1dHVDdhS3kwV3UydFIyOGYtU0EzRW4tdjBUOGprOWRrX196bVJRVFYxZmpla2JJQWs3M1dyTXE3WndNenJmOGlIN2ZGNWxOSmJjR0poUVpRbG41NkpRU0RtdkVLQ0xxckNsRmphbDFpUWZiNDAtdENPUktpaTl0dEN5UnNLWlFIVnZlOElB?oc=5",
+          "sterne": "⭐⭐⭐"
         }
       ]
     },
     {
-      "emoji": "🎨",
-      "titel": "KI & Kreativität",
+      "emoji": "💻",
+      "titel": "Lokale KI & Tools",
       "fest": false,
       "artikel": [
         {
-          "titel": "Apple-Chef John Ternus glaubt nicht, dass KI menschliche Kreativität ersetzen wird",
-          "zusammenfassung": "In einem Interview äußerte sich Apple-Manager John Ternus skeptisch über die Annahme, Künstliche Intelligenz könne die menschliche Schöpferkraft vollständig substituieren. KI sei vielmehr ein mächtiges Werkzeug zur Unterstützung, das die menschliche Note jedoch nicht verdrängen könne.",
+          "titel": "AnythingLLM: Eigene Dokumente mit KI lokal auswerten",
+          "zusammenfassung": "Das Tool AnythingLLM ermöglicht es Anwendern, eigene Dokumente komplett lokal und datenschutzfreundlich durch Künstliche Intelligenz auswerten zu lassen, ohne sensible Daten in die Cloud senden zu müssen.",
           "einordnung": "",
-          "quelle": "Spiegel",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUjNRZHozbFVfbGpsVTAydVFvSzJXQzJ6ZHpXaHg4ejBodTF3RVNFV1JlTFlMZHBBQlBHV1VuZGlXWXhPMmZrVzQta1FiZzR0WXNBZE1UUVdVTHRwQWFkLVU1Tkh4OXpPRS1mMDZWaUJiWUxQTmtJbExoV0dTS0twcVRpR3R6R3ZDSV9RSllDcDBHOC13X3g1Szc2cXF0bmNWcW1NV0VlVFF0cWEyWXpPSHNsVk1hUWpORVlkdV85eHd4ME1Bd1YzMnZxM3hyY0Y4M2ZNMDh3SUlqOENnd0RfcWI1SkstOVZr?oc=5",
+          "quelle": "heise online",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXVZSFJOOElhU2NSdndVcjNRdzZJYlVjay03RUhxNWFsd1AtTGRmU3pzdkx1TEhJcVZFMnZQN3dPc1kzenlWQmJHUmZCTklHTXU0U3JUNDJjdmJuYXRJb3pnUGlXUVF1TFljQjdYdTNBSGU1VU9nZ1p0WUJIWjA4VDNVSnNtWHZWLTUyaFF0YXFMQzB3MU9SNm1kZw?oc=5",
           "sterne": "⭐⭐"
         }
       ]
     }
   ],
-  "generiert_um": "2026-12-08T17:20:24.738Z",
+  "generiert_um": "2026-12-09T19:32:50.778Z",
   "podcasts": [
     {
       "name": "Heise KI-Update",
       "desc": "Mo, Mi, Fr · mit The Decoder",
-      "episode": "KI-Update kompakt: dots im Test, Kryptografie, OpenAI vs. Apple, Samsung Heavy",
-      "datum": "7.12.2026",
-      "dauer": "21 Min.",
+      "episode": "KI-Update kompakt: Schmuggelroute, KI überzeugt, Artex hackt sich, KI im All, Tencent",
+      "datum": "9.12.2026",
+      "dauer": "18 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/f1/22/9bf12286-42a8-2765-8a9d-91a07df6b535/mza_1407979254960059607.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/1rm6gMybQWnHePvY2eCpzp"
     },
     {
       "name": "Doppelgänger Tech Talk",
       "desc": "Glöckler & Klöckner · 2x pro Woche",
-      "episode": "Läuft der nächste 100-Mrd.-GPU-Schmuggel schon? | KI knackt Verschlüsselung #620",
-      "datum": "5.12.2026",
-      "dauer": "119 Min.",
+      "episode": "Nvidia ohne Quartalsbericht: „Material Weaknesses“ | Tesla und SpaceX: gescheiterte Fusion als Nebelkerze? | Chinas Weltraumwaffe #621",
+      "datum": "9.12.2026",
+      "dauer": "74 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/96/12/e1/9612e1f9-9bc2-a1d2-8b29-36d414b0f85e/mza_14362010053483303385.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/3vBAacJIGDEb7hBHgdYlw3"
     },
     {
       "name": "OMR Podcast",
       "desc": "Philipp Westermeyer · Tech & Business",
-      "episode": "Nestlé-CEO Philipp Navratil: Nahrungsmittelgigant sucht neuen Kurs (#964)",
-      "datum": "6.12.2026",
-      "dauer": "72 Min.",
+      "episode": "Von 3 auf 35 Mrd. bei Adidas, jetzt FC-Bayern-Boss: Herbert Hainer (#965)",
+      "datum": "9.12.2026",
+      "dauer": "102 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/05/26/e1052677-7242-8dee-615d-47e244e4975c/mza_612793993452847160.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/4rION5Qm2nPvDbzIB1wUiH"
     },
