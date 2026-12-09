@@ -1,24 +1,23 @@
 {
-  "aktualisiert": "2026-12-08T05:54:55.419036+00:00",
+  "aktualisiert": "2026-12-09T03:02:19.536278+00:00",
   "aktien": [
     {
       "wkn": "A1J84E",
       "name": "AbbVie",
       "ticker": "ABBV",
       "currency": "EUR",
-      "price": 266.19,
-      "change_1d_pct": -0.06,
-      "change_1w_pct": -0.59,
-      "change_1m_pct": 0.39,
-      "change_1y_pct": 33.57,
+      "price": 267.61,
+      "change_1d_pct": 0.53,
+      "change_1w_pct": 2.13,
+      "change_1m_pct": -0.14,
+      "change_1y_pct": 34.36,
       "week52_high": 278.71,
       "week52_low": 175.47,
       "div_yield": null,
       "div_rate": 6.37,
-      "market_cap": "511.5B",
-      "pe_ratio": 49.72,
+      "market_cap": "514.2B",
+      "pe_ratio": 49.98,
       "sparkline": [
-        263.7721,
         263.4502,
         263.0822,
         267.4977,
@@ -47,39 +46,40 @@
         263.2754,
         262.7234,
         266.357,
-        266.1915
+        266.1915,
+        267.6081
       ],
       "analyst_rating": "Kaufen",
-      "analyst_target": 291.74,
+      "analyst_target": 293.11,
       "analyst_count": 27,
       "news": [
         {
-          "titel": "Warum British American Tobacco auf der Liste der Top-Dividendenaktien von Milliardär Ray Dalio steht",
-          "einordnung": "Für Anleger, die auf verlässliche und hohe Dividendenzahlungen setzen, bietet dieser Titel eine Bestätigung der fundamentalen Attraktivität des Unternehmens.",
-          "url": "https://www.wsj.com/business/health-care-roundup-market-talk-6d4eca81?siteid=yhoof2&yptr=yahoo",
-          "quelle": "The Wall Street Journal",
-          "datum": "07.12.2026"
-        },
-        {
-          "titel": "Diese 3 hochverzinslichen Standardaktien könnten Roth-IRA-Investoren jährlich 5.130 US-Dollar an Steuern sparen",
-          "einordnung": "Steuerbewusste Aktionäre mit entsprechenden US-Konten erfahren hier, wie ertragsstarke Dividendenwerte die Steuerlast optimieren können.",
-          "url": "https://finance.yahoo.com/healthcare/articles/abbvie-stocks-rise-despite-fda-185214091.html",
-          "quelle": "GuruFocus.com",
-          "datum": "07.12.2026"
-        },
-        {
-          "titel": "Citi kürt Carlsberg, Diageo und BAT zu den besten Getränke- und Tabakaktien für 2027",
-          "einordnung": "Diese optimistische Analystenbewertung bietet langfristig orientierten Investoren einen positiven Ausblick auf die Branchenführer.",
-          "url": "https://www.fool.com/investing/2026/12/07/could-abbvie-become-a-giant-in-the-weight-loss-drug-market/",
-          "quelle": "Motley Fool",
-          "datum": "07.12.2026"
-        },
-        {
-          "titel": "FTSE 100 heute: Aktien schließen auf Rekordhoch dank starker Defensivwerte und fallender Ölpreise",
-          "einordnung": "Aktionäre defensiver Portfolios profitieren direkt von diesem Marktumfeld, das Stabilität und neue Höchststände generiert.",
-          "url": "https://finance.yahoo.com/healthcare/articles/could-abbvie-abbv-gain-subcutaneous-171305070.html",
+          "titel": "AbbVie meldet, dass AQUIPTA Menstruationsmigränetage in Phase-3-Studie reduziert hat",
+          "einordnung": "Positive Studienergebnisse stärken das Wachstumspotenzial von AbbVies Migräne-Portfolio und sichern künftige Umsätze.",
+          "url": "https://finance.yahoo.com/healthcare/articles/abbvie-abbv-says-aquipta-cut-191239868.html",
           "quelle": "Simply Wall St.",
-          "datum": "07.12.2026"
+          "datum": "08.12.2026"
+        },
+        {
+          "titel": "Wie hat sich die Geschichte der AbbVie-Aktie verändert?",
+          "einordnung": "Aktionäre sollten prüfen, wie gut AbbVie den Verlust alter Patente durch neue Medikamente kompensieren kann.",
+          "url": "https://www.trefis.com/stock/abbv/articles/632194/how-has-abbvie-stock-s-story-changed/2026-12-08",
+          "quelle": "Trefis",
+          "datum": "08.12.2026"
+        },
+        {
+          "titel": "AbbVie liefert vielversprechende Nachrichten für Millionen von Migränepatienten",
+          "einordnung": "Dies unterstreicht die Innovationskraft des Unternehmens im wichtigen Neurologie-Segment.",
+          "url": "https://finance.yahoo.com/healthcare/articles/abbvie-delivers-promising-news-millions-150411914.html",
+          "quelle": "GuruFocus.com",
+          "datum": "08.12.2026"
+        },
+        {
+          "titel": "HALO schließt ENHANZE-Lizenzvereinbarung mit ABBV für Immunologie-Ziele ab",
+          "einordnung": "Solche Partnerschaften erweitern die Produktpipeline und stärken langfristig die Marktposition im Bereich Immunologie.",
+          "url": "https://finance.yahoo.com/healthcare/articles/halo-inks-enhanze-licensing-deal-145500765.html",
+          "quelle": "Zacks",
+          "datum": "08.12.2026"
         }
       ],
       "fehler": null
@@ -89,8 +89,8 @@
       "name": "Ahold Delhaize",
       "ticker": "AD.AS",
       "currency": "EUR",
-      "price": 36.13,
-      "change_1d_pct": 1.26,
+      "price": 35.88,
+      "change_1d_pct": -0.69,
       "change_1w_pct": null,
       "change_1m_pct": null,
       "change_1y_pct": null,
@@ -98,10 +98,9 @@
       "week52_low": 30.34,
       "div_yield": null,
       "div_rate": 1.24,
-      "market_cap": "31.5B",
-      "pe_ratio": 14.0,
+      "market_cap": "31.3B",
+      "pe_ratio": 13.91,
       "sparkline": [
-        32.94,
         32.76,
         32.52,
         32.75,
@@ -130,6 +129,7 @@
         35.3,
         35.1,
         35.68,
+        36.13,
         null
       ],
       "analyst_rating": "Kaufen",
@@ -137,29 +137,29 @@
       "analyst_count": 18,
       "news": [
         {
-          "titel": "Warum sich Cisco wegen KI-Infrastrukturausgaben keine Sorgen macht: CEO erklärt",
-          "einordnung": "Diese Aussagen nehmen Aktionären die Angst vor verpassten KI-Trends und unterstreichen Ciscos solide Marktposition.",
+          "titel": "Ahold Delhaize investiert in mehrere weitere KI-Unternehmen",
+          "einordnung": "Technologische Innovationen könnten langfristig die Effizienz steigern und die Margen im Lebensmitteleinzelhandel verbessern.",
           "url": "https://www.grocerydive.com/news/ahold-delhaize-w23-global-AI-technology-investments/876412/",
           "quelle": "Grocery Dive",
           "datum": "04.12.2026"
         },
         {
-          "titel": "Die Wall Street sortiert den KI-Handel danach, wer ihn bezahlen kann",
-          "einordnung": "Investoren sollten prüfen, ob Cisco über ausreichend finanzielle Mittel verfügt, um im KI-Wettlauf langfristig mitzuhalten.",
+          "titel": "Ahold Delhaize Aktie und Eurozonen-Händler sind für preisbewusste Käufer gerüstet",
+          "einordnung": "Das Geschäftsmodell bietet gerade in wirtschaftlich unsicheren Zeiten eine defensive Stabilität für Anleger.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/ahold-delhaize-stock-eurozone-retailers-010919009.html",
           "quelle": "Simply Wall St.",
           "datum": "28.11.2026"
         },
         {
-          "titel": "Cybersicherheit vs. Quantencomputing: Welcher Sektor bietet den besseren Wert?",
-          "einordnung": "Der Vergleich hilft Aktionären bei der strategischen Gewichtung von zukunftsorientierten Technologiewerten im Depot.",
+          "titel": "Winn-Dixie schließt alle Filialen in wichtigem Markt, während Konkurrent übernimmt",
+          "einordnung": "Dies verdeutlicht den intensiven Verdrängungswettbewerb im US-Lebensmitteleinzelhandel, der auch Ahold Delhaize betrifft.",
           "url": "https://www.thestreet.com/retail/winn-dixie-georgia-store-closures",
           "quelle": "TheStreet",
           "datum": "18.11.2026"
         },
         {
-          "titel": "Was in den kommenden sechs Monaten über die Cisco-Aktie entscheiden wird",
-          "einordnung": "Anleger sollten die genannten Katalysatoren genau beobachten, um kurzfristige Kursbewegungen besser einschätzen zu können.",
+          "titel": "Ein Cyberangriff zwingt zum Abschalten: Kann Ihr Unternehmen weiterlaufen?",
+          "einordnung": "Ein wichtiger reminder für Aktionäre, die IT-Sicherheit und Risikovorsorge des Konzerns im Auge zu behalten.",
           "url": "https://www.fastcompany.com/91640272/a-cyberattack-forces-you-to-pull-the-plug-can-your-business-keep-running-technology-cyberattacks",
           "quelle": "FastCompany",
           "datum": "14.11.2026"
@@ -172,8 +172,8 @@
       "name": "Allianz",
       "ticker": "ALV.DE",
       "currency": "EUR",
-      "price": 471.6,
-      "change_1d_pct": 0.88,
+      "price": 470.0,
+      "change_1d_pct": -0.34,
       "change_1w_pct": null,
       "change_1m_pct": null,
       "change_1y_pct": null,
@@ -181,10 +181,9 @@
       "week52_low": 338.8,
       "div_yield": null,
       "div_rate": 17.1,
-      "market_cap": "176.4B",
-      "pe_ratio": 15.45,
+      "market_cap": "175.8B",
+      "pe_ratio": 15.26,
       "sparkline": [
-        434.8,
         435.3,
         439.6,
         438.7,
@@ -213,39 +212,40 @@
         470.0,
         464.2,
         467.5,
+        471.6,
         null
       ],
       "analyst_rating": "Halten",
-      "analyst_target": 459.19,
+      "analyst_target": 458.31,
       "analyst_count": 17,
       "news": [
         {
-          "titel": "Sektor-Update: Finanzwerte geben am späten Nachmittag nach",
-          "einordnung": "Dieser Rücksetzer betrifft auch Börsenbetreiber wie die CME Group und erfordert eine Prüfung des allgemeinen Markttrends.",
+          "titel": "Allianz UK und Sainsbury’s Money starten Kfz- und Hausratversicherung",
+          "einordnung": "Diese Kooperation stärkt die Präsenz und das Prämienwachstum der Allianz im britischen Privatkundengeschäft.",
+          "url": "https://www.lifeinsuranceinternational.com/news/allianz-uk-and-sainsburys-money-launch-car-and-home-insurance/",
+          "quelle": "Life Insurance International",
+          "datum": "08.12.2026"
+        },
+        {
+          "titel": "Nvidias turbulente Woche offenbart größere Risiken für Märkte, warnt El-Erian – 'Unglaubliche Volatilität'",
+          "einordnung": "Als globaler Riese ist auch die Allianz von generellen Marktrisiken und Volatilität betroffen.",
           "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-turbulent-week-exposes-bigger-risks-el-erian-warns/cNRPD2XR9nX",
           "quelle": "Stocktwits",
           "datum": "29.11.2026"
         },
         {
-          "titel": "3 Börsenaktien mit längeren Handelszeiten und was das für die Earnings bedeuten könnte",
-          "einordnung": "Aktionäre erhalten Einblicke, wie ausgeweitete Handelszeiten das Handelsvolumen und damit die künftigen Gewinne beeinflussen können.",
+          "titel": "CB arbeitet mit Lockton zusammen, um das Angebot an Spezial-Kfz-Versicherungen zu erweitern",
+          "einordnung": "Solche strategischen Partnerschaften tragen zur Diversifizierung und Ertragsstabilisierung im Versicherungssegment bei.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/cb-partners-lockton-expand-specialist-160600053.html",
           "quelle": "Zacks",
           "datum": "27.11.2026"
         },
         {
-          "titel": "BC-Holz-Futures",
-          "einordnung": "Rohstoffdaten wie diese liefern wichtige Konjunkturfrühindikatoren, die indirekt auch für breit aufgestellte Finanzmärkte relevant sind.",
+          "titel": "3 Eurozonen-Dividendenaktien, die Anleger bei sich wandelndem EZB-Zinskurs beobachten",
+          "einordnung": "Die Aussicht auf veränderte Zinsen macht dividendenstarke Titel wie die Allianz besonders attraktiv für Einkommensinvestoren.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-eurozone-dividend-stocks-investors-181148985.html",
           "quelle": "Simply Wall St.",
           "datum": "26.11.2026"
-        },
-        {
-          "titel": "US-Dollar fällt am frühen Montag, Fokus auf die FOMC-Sitzung in dieser Woche",
-          "einordnung": "Währungsschwankungen und Notenbankentscheidungen beeinflussen die globalen Märkte und erfordern Aufmerksamkeit bei international agierenden Investoren.",
-          "url": "https://stocktwits.com/news-articles/markets/equity/mohamed-el-erian-is-buying-the-tech-dip-very-slowly-says-nvidia-is-too-big-to-wobble/cNbHNilR9mp",
-          "quelle": "Stocktwits",
-          "datum": "25.11.2026"
         }
       ],
       "fehler": null
@@ -255,19 +255,18 @@
       "name": "Boeing",
       "ticker": "BA",
       "currency": "EUR",
-      "price": 151.77,
-      "change_1d_pct": -2.66,
-      "change_1w_pct": -3.53,
-      "change_1m_pct": -4.35,
-      "change_1y_pct": -20.01,
+      "price": 150.79,
+      "change_1d_pct": -0.65,
+      "change_1w_pct": -5.56,
+      "change_1m_pct": -5.47,
+      "change_1y_pct": -18.19,
       "week52_high": 233.98,
       "week52_low": 143.1,
       "div_yield": null,
       "div_rate": null,
-      "market_cap": "130.7B",
-      "pe_ratio": 17.5,
+      "market_cap": "129.9B",
+      "pe_ratio": 17.02,
       "sparkline": [
-        173.2264,
         154.7088,
         153.7521,
         158.8207,
@@ -296,39 +295,40 @@
         159.0507,
         159.667,
         155.9139,
-        151.7743
+        151.7743,
+        150.79
       ],
       "analyst_rating": "Starker Kauf",
-      "analyst_target": 214.23,
+      "analyst_target": 214.4,
       "analyst_count": 27,
       "news": [
         {
-          "titel": "EU-Lebensmittelaktien stehen vor höheren Importbarrieren",
-          "einordnung": "Politische Handelshemmnisse können Margen belasten, weshalb betroffene Aktionäre ihre Portfolios auf regionale Risiken prüfen sollten.",
-          "url": "https://www.intellinews.com/south-koreas-jeju-air-to-add-eight-boeing-jets/",
-          "quelle": "IntelliNews",
+          "titel": "Warum Boeing nicht schnell genug Tragflächen bauen kann, um mit 737-MAX-Bestellungen Schritt zu halten",
+          "einordnung": "Produktionsengpässe belasten weiterhin die Auslieferungszahlen und damit den dringend benötigten Cashflow.",
+          "url": "https://www.wsj.com/business/airlines/why-boeing-cant-make-wings-fast-enough-to-keep-up-with-737-max-orders-cbcd3550?siteid=yhoof2&yptr=yahoo",
+          "quelle": "The Wall Street Journal",
+          "datum": "09.12.2026"
+        },
+        {
+          "titel": "Jim Cramer sagt, 17 Aktien machten aus 1.000 Dollar 50 Millionen und die Gewinner waren offensichtlich",
+          "einordnung": "Anleger sollten solche Aussagen kritisch prüfen und sich auf Fundamentaldaten statt auf Hype verlassen.",
+          "url": "https://247wallst.com/investing/2026/12/08/jim-cramer-says-17-stocks-turned-1000-into-50-million-and-the-winners-were-hiding-in-plain-sight/",
+          "quelle": "24/7 Wall St.",
           "datum": "08.12.2026"
         },
         {
-          "titel": "Heiwa Holdings Aktie erscheint trotz 25%-Rallye unterbewertet",
-          "einordnung": "Value-Investoren können prüfen, ob nach dem Kursplus noch weiteres Aufholpotenzial in der Aktie steckt.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-telling-investors-737-001808950.html",
-          "quelle": "Simply Wall St.",
+          "titel": "Boeing vs. GE Aerospace: Welche Aktie ist der bessere Kauf für 2027?",
+          "einordnung": "Ein direkter Vergleich hilft Aktionären, das attraktivste Luft- und Raumfahrtinvestment für die kommenden Jahre zu identifizieren.",
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/08/boeing-vs-ge-aerospace-which-stock-is-a-better-buy-for-2027/",
+          "quelle": "Motley Fool",
           "datum": "08.12.2026"
         },
         {
-          "titel": "Meliá Hotels International Aktie liegt trotz 124%-Rallye unter dem fairen Wert",
-          "einordnung": "Trotz starker Kursgewinne signalisiert das Modell weiteres Potenzial für risikobereite Tourismus-Investoren.",
-          "url": "https://www.investors.com/news/boeing-stock-price-target-737-production-forecast-analyst-spirit-aerosystems-dow-jones-ba/?src=A00220&yptr=yahoo",
-          "quelle": "Investor's Business Daily",
-          "datum": "07.12.2026"
-        },
-        {
-          "titel": "Palfinger Aktie wird möglicherweise mit einem Abschlag von 37% beim Cashflow gehandelt",
-          "einordnung": "Ein starker Cashflow-Rabatt macht den Titel für wertorientierte Aktionäre im Industriebereich interessant.",
-          "url": "https://thehustle.videonest.co/videos/1786821/why-so-many-planes-are-on-backlog-dqb6WPOvmZ",
-          "quelle": "The Hustle",
-          "datum": "07.12.2026"
+          "titel": "Warum die Aktie von Archer Aviation trotz eines 80-Millionen-Dollar-Rüstungsdeals um fast 6 % fiel",
+          "einordnung": "Dies zeigt das allgemeine Marktumfeld und die Skepsis gegenüber unprofitablen Zukunftswerten im Luftfahrtsektor.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-archer-aviation-achr-stock-194709451.html",
+          "quelle": "TipRanks",
+          "datum": "08.12.2026"
         }
       ],
       "fehler": null
@@ -338,19 +338,18 @@
       "name": "Bristol-Myers Squibb",
       "ticker": "BMY",
       "currency": "EUR",
-      "price": 59.51,
-      "change_1d_pct": -0.29,
-      "change_1w_pct": 4.09,
-      "change_1m_pct": 2.47,
-      "change_1y_pct": 30.77,
+      "price": 57.11,
+      "change_1d_pct": -4.03,
+      "change_1w_pct": 0.66,
+      "change_1m_pct": -0.1,
+      "change_1y_pct": 28.02,
       "week52_high": 63.14,
       "week52_low": 46.3,
       "div_yield": null,
       "div_rate": 2.32,
-      "market_cap": "132.2B",
-      "pe_ratio": 14.38,
+      "market_cap": "126.9B",
+      "pe_ratio": 13.76,
       "sparkline": [
-        56.675,
         56.6198,
         55.7183,
         56.4727,
@@ -379,39 +378,40 @@
         58.0273,
         58.0733,
         59.6831,
-        59.5083
+        59.5083,
+        57.1074
       ],
       "analyst_rating": "Kaufen",
       "analyst_target": 60.14,
       "analyst_count": 24,
       "news": [
         {
-          "titel": "3 Qualitätsaktien mit einer Eigenkapitalrendite von über 28%",
-          "einordnung": "Diese Kennzahl zeigt Aktionären hochprofitable Unternehmen, die ihr Kapital besonders effizient einsetzen.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/exel-stock-soars-35-9-172100840.html",
-          "quelle": "Zacks",
-          "datum": "07.12.2026"
+          "titel": "Bristol Myers Squibb (BMY) bringt KI-Robotik in die Wirkstoffforschung",
+          "einordnung": "Der Einsatz von KI soll die Forschungszeiten verkürzen und langfristig die Produktivität der Pipeline erhöhen.",
+          "url": "https://finance.yahoo.com/healthcare/articles/bristol-myers-squibb-bmy-bringing-013434949.html",
+          "quelle": "Simply Wall St.",
+          "datum": "09.12.2026"
         },
         {
-          "titel": "6 große Fonds kauften Ferguson Enterprises im letzten Quartal, während 9 verkauften. Wer hat recht?",
-          "einordnung": "Die gemischten institutionellen Bewegungen zeigen einen Meinungswechsel im Markt, den Anleger bei ihren eigenen Trades berücksichtigen sollten.",
-          "url": "https://finance.yahoo.com/healthcare/articles/j-js-neuroscience-unit-become-131800456.html",
-          "quelle": "Zacks",
-          "datum": "07.12.2026"
+          "titel": "Bristol Myers Squibb vs. Pfizer: Welche Pharma-Aktie ist ein besserer Kauf für 2027?",
+          "einordnung": "Diese Analyse hilft Pharma-Investoren bei der Abwägung von Patentabläufen und neuen Medikamenten-Blockbustern.",
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/08/bristol-myers-squibb-vs-pfizer-which-pharmaceutical-stock-is-a-better-buy-for-2027/",
+          "quelle": "Motley Fool",
+          "datum": "08.12.2026"
         },
         {
-          "titel": "Grainger hat die Dividende 55 Jahre in Folge erhöht: Diese 3 Industrieaktien zahlen immer mehr",
-          "einordnung": "Ein Pflichtartikel für Dividenden-Aktionäre, die verlässliche und stetig wachstumsorientierte Ausschüttungen suchen.",
-          "url": "https://247wallst.com/investing/2026/12/07/4-high-yield-dividend-stocks-that-are-perfect-picks-for-2027/",
+          "titel": "Sollten Sie die BMY-Aktie wegen ihres Cashflows kaufen?",
+          "einordnung": "Ein starker Cashflow sichert die Dividende und gibt dem Unternehmen Spielraum für wertsteigernde Übernahmen.",
+          "url": "https://www.trefis.com/stock/bmy/articles/632167/should-you-buy-bmy-stock-for-its-cash/2026-12-08",
+          "quelle": "Trefis",
+          "datum": "08.12.2026"
+        },
+        {
+          "titel": "Pfizer bietet nun fast 6 % Rendite: Diese 3 Pharma-Dividendenaktien stehen 2027 vor einer großen Prüfung",
+          "einordnung": "Aktionäre müssen prüfen, ob die hohen Dividendenrenditen durch künftige Medikamentenverkäufe nachhaltig gedeckt sind.",
+          "url": "https://247wallst.com/investing/2026/12/08/pfizer-now-yields-nearly-6-these-3-pharma-dividend-stocks-face-a-big-test-in-2027/",
           "quelle": "24/7 Wall St.",
-          "datum": "07.12.2026"
-        },
-        {
-          "titel": "Fastenal und 2 weitere Top-Aktien mit niedriger Volatilität",
-          "einordnung": "Diese defensive Auswahl bietet sicherheitsorientierten Aktionären Schutz vor starken Marktschwankungen.",
-          "url": "https://www.marketbeat.com/instant-alerts/event-exelixis-eyes-growth-beyond-cabometyx-with-potential-zanzalintinib-launch-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance",
-          "quelle": "MarketBeat",
-          "datum": "05.12.2026"
+          "datum": "08.12.2026"
         }
       ],
       "fehler": null
@@ -421,19 +421,18 @@
       "name": "Brit. American Tobacco",
       "ticker": "BTI",
       "currency": "EUR",
-      "price": 55.76,
-      "change_1d_pct": -0.08,
-      "change_1w_pct": 0.17,
-      "change_1m_pct": -3.92,
-      "change_1y_pct": 11.8,
+      "price": 55.29,
+      "change_1d_pct": -0.84,
+      "change_1w_pct": 0.64,
+      "change_1m_pct": -1.3,
+      "change_1y_pct": 11.09,
       "week52_high": 61.91,
       "week52_low": 47.89,
       "div_yield": null,
       "div_rate": 3.07,
-      "market_cap": "130.1B",
-      "pe_ratio": 15.5,
+      "market_cap": "129.0B",
+      "pe_ratio": 15.37,
       "sparkline": [
-        55.286,
         55.0376,
         55.01,
         56.1783,
@@ -462,39 +461,40 @@
         55.7459,
         55.1664,
         55.8011,
-        55.7551
+        55.7551,
+        55.286
       ],
       "analyst_rating": "Starker Kauf",
       "analyst_target": 64.73,
       "analyst_count": 6,
       "news": [
         {
-          "titel": "Shell treibt malaysische Gasprojekte voran, um das LNG-Angebot zu stärken",
-          "einordnung": "Aktionäre können dies als positiven Schritt zur langfristigen Sicherung stabiler Einnahmen im wachsenden LNG-Markt werten.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-british-american-tobacco-bti-022051604.html",
-          "quelle": "Insider Monkey",
-          "datum": "05.12.2026"
+          "titel": "British American Tobacco plant 1,5 Milliarden Pfund Aktienrückkauf, da Nikotinbeutel das Wachstum antreiben",
+          "einordnung": "Aktionäre können sich über attraktive Kapitalrückflüsse und starkes Wachstum in zukunftsträchtigen Segmenten freuen.",
+          "url": "https://www.marketbeat.com/instant-alerts/event-british-american-tobacco-plans-15b-buyback-as-nicotine-pouches-fuel-growth-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "quelle": "MarketBeat",
+          "datum": "08.12.2026"
         },
         {
-          "titel": "Shell erwartet Investitionsentscheidung für Rosebank frühestens 2027",
-          "einordnung": "Die Verzögerung dämpft kurzfristige Wachstumshoffnungen bei diesem spezifischen Öl- und Gasprojekt, ändert aber wenig an der Gesamtstrategie.",
-          "url": "https://247wallst.com/investing/2026/12/04/these-3-high-yield-blue-chips-could-save-roth-ira-investors-5130-a-year-in-taxes/",
-          "quelle": "24/7 Wall St.",
-          "datum": "04.12.2026"
+          "titel": "6 große Fonds kauften British American Tobacco im letzten Quartal, während 5 verkauften. Wer hat Recht?",
+          "einordnung": "Die geteilte Meinung der Profi-Investoren spiegelt die Unsicherheiten trotz stabiler Dividenden wider.",
+          "url": "https://www.tikr.com/blog/british-american-tobacco-stock-big-funds-bought-vs-sold-who-is-right?ref=yahoofinance&tlnk=yf-261208-p3cqm5pq",
+          "quelle": "TIKR",
+          "datum": "08.12.2026"
         },
         {
-          "titel": "Tri-Star-CEO tritt nach Shell-Verkauf zurück, COO übernimmt bei Kimbro Oil",
-          "einordnung": "Diese personelle und strukturelle Veränderung hat für Shell-Aktionäre keine nennenswerte operative oder finanzielle Relevanz.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/citi-names-carlsberg-diageo-bat-100152371.html",
+          "titel": "Europäische Chip-Aktien steigen nach dem Ausverkauf am Montag wieder, da sich die KI-Stimmung verbessert",
+          "einordnung": "Für Aktionäre bietet dies eine Erleichterung und zeigt die anhaltende Relevanz des Chipsektors.",
+          "url": "https://www.wsj.com/finance/stocks/nikkei-falls-1-1-dragged-by-electronics-makers-trading-houses-12019405?siteid=yhoof2&yptr=yahoo",
+          "quelle": "The Wall Street Journal",
+          "datum": "08.12.2026"
+        },
+        {
+          "titel": "BAT fällt um 3 %, da der Wachstumsausblick für 2027 trotz 1,5 Mrd. Pfund Rückkauf enttäuscht",
+          "einordnung": "Kurzfristige Enttäuschungen bei den Zukunftsprognosen dämpfen die Euphorie der Anleger.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bat-sees-2027-growth-line-081225487.html",
           "quelle": "Investing.com",
-          "datum": "04.12.2026"
-        },
-        {
-          "titel": "Sixt-Aktie könnte dank sich erholender Cashflows günstig bewertet sein",
-          "einordnung": "Dies signalisiert Anlegern, dass sich die operative Liquidität verbessert und die Aktie auf dem aktuellen Niveau fundamental attraktiv sein könnte.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ftse-100-today-stocks-edge-084042172.html",
-          "quelle": "Investing.com",
-          "datum": "04.12.2026"
+          "datum": "08.12.2026"
         }
       ],
       "fehler": null
@@ -504,19 +504,18 @@
       "name": "Cisco Systems",
       "ticker": "CSCO",
       "currency": "EUR",
-      "price": 101.78,
-      "change_1d_pct": 1.08,
-      "change_1w_pct": 12.75,
-      "change_1m_pct": 15.59,
-      "change_1y_pct": 42.9,
+      "price": 107.64,
+      "change_1d_pct": 5.76,
+      "change_1w_pct": 15.08,
+      "change_1m_pct": 24.68,
+      "change_1y_pct": 49.89,
       "week52_high": 119.93,
       "week52_low": 66.97,
       "div_yield": null,
       "div_rate": 1.55,
-      "market_cap": "436.2B",
-      "pe_ratio": 29.43,
+      "market_cap": "461.3B",
+      "pe_ratio": 31.12,
       "sparkline": [
-        101.4098,
         102.4585,
         101.4558,
         99.8919,
@@ -545,39 +544,40 @@
         93.3147,
         100.3243,
         100.6923,
-        101.7777
+        101.7777,
+        107.6375
       ],
       "analyst_rating": "none",
       "analyst_target": 118.71,
       "analyst_count": 24,
       "news": [
         {
-          "titel": "Sixt-Aktie könnte basierend auf dem Cashflow 16% über dem fairen Wert liegen",
-          "einordnung": "Aktionäre sollten vorsichtig sein, da diese Einschätzung auf eine mögliche Überbewertung hindeutet und Kursrücksetzer drohen könnten.",
-          "url": "https://finance.yahoo.com/video/why-cisco-isnt-worried-about-ai-infrastructure-spending-ceo-explains-221842336.html",
-          "quelle": "Yahoo Finance Video",
-          "datum": "07.12.2026"
+          "titel": "Ist Cisco Systems nach seinem KI-Vorstoß bereits vollständig bewertet?",
+          "einordnung": "Aktionäre sollten prüfen, ob die aktuellen Kurse das gesamte zukünftige KI-Wachstum bereits widerspiegeln.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-fully-priced-013439273.html",
+          "quelle": "Simply Wall St.",
+          "datum": "09.12.2026"
         },
         {
-          "titel": "Kaufen Sie Sixt SE nicht voreilig nur wegen des bevorstehenden Ex-Dividenden-Tags",
-          "einordnung": "Anleger sollten bedenken, dass der Aktienkurs nach dem Dividendenabschlag in der Regel sinkt und die reine Dividendenrendite keinen automatisch profitablen Einstieg garantiert.",
-          "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
-          "quelle": "Yahoo Finance Video",
-          "datum": "07.12.2026"
+          "titel": "Cisco Systems sieht 9 Milliarden US-Dollar an KI-Umsatz, da die Chance auf Netzwerk-Erneuerungen wächst",
+          "einordnung": "Dies unterstreicht das enorme kommerzielle Potenzial von Cisco im Bereich der künstlichen Intelligenz.",
+          "url": "https://www.marketbeat.com/instant-alerts/event-cisco-systems-sees-9-billion-in-ai-revenue-as-network-refresh-opportunity-grows-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "quelle": "MarketBeat",
+          "datum": "09.12.2026"
         },
         {
-          "titel": "Ecos (India) Mobility & Hospitality Ltd Q4 2026 Earnings Call Highlights",
-          "einordnung": "Für Aktionäre bietet dieser Bericht wichtige Einblicke in die operative Entwicklung und zukünftige Wachstumstreiber des Mobilitätsanbieters.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-vs-quantum-computing-sector-212456309.html",
-          "quelle": "Investing.com",
-          "datum": "07.12.2026"
+          "titel": "US-Aktien legen im Vorfeld der Fed-Entscheidung zu",
+          "einordnung": "Ein positiver Markttrend, der Aktionären vor wichtigen geldpolitischen Entscheidungen Rückenwind verleiht.",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html",
+          "quelle": "AFP",
+          "datum": "08.12.2026"
         },
         {
-          "titel": "Micron-Aktie und koreanische KI-Chip-Führer mit Nachfrage nach Premium-Speicher verknüpft",
-          "einordnung": "Auch wenn Texas Instruments nicht direkt genannt wird, zeigt dies den anhaltenden Branchentrend bei Halbleitern und KI-Komponenten.",
-          "url": "https://www.trefis.com/stock/csco/articles/631765/what-will-decide-cisco-stock-over-the-coming-six-months/2026-12-07",
-          "quelle": "Trefis",
-          "datum": "07.12.2026"
+          "titel": "TD Cowen erhöht Kursziel für Arista Networks auf 225 Dollar. Ist es immer noch zu niedrig?",
+          "einordnung": "Interessant für Aktionäre, um das verbleibende Aufwärtspotenzial im Netzwerk- und Cloud-Sektor einzuschätzen.",
+          "url": "https://www.tikr.com/blog/td-cowen-raises-its-arista-networks-target-to-225-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261208-678525w7",
+          "quelle": "TIKR",
+          "datum": "08.12.2026"
         }
       ],
       "fehler": null
@@ -587,19 +587,18 @@
       "name": "CME Group",
       "ticker": "CME",
       "currency": "EUR",
-      "price": 294.57,
-      "change_1d_pct": 0.25,
-      "change_1w_pct": 0.96,
-      "change_1m_pct": 4.22,
-      "change_1y_pct": 23.01,
+      "price": 296.75,
+      "change_1d_pct": 0.74,
+      "change_1w_pct": 1.18,
+      "change_1m_pct": 5.46,
+      "change_1y_pct": 24.06,
       "week52_high": 302.79,
       "week52_low": 200.82,
       "div_yield": null,
       "div_rate": 4.78,
-      "market_cap": "114.6B",
-      "pe_ratio": 26.25,
+      "market_cap": "115.5B",
+      "pe_ratio": 26.44,
       "sparkline": [
-        283.3844,
         269.9723,
         270.4874,
         272.6768,
@@ -628,39 +627,40 @@
         297.7072,
         291.6819,
         293.8437,
-        294.5704
+        294.5704,
+        296.7505
       ],
       "analyst_rating": "Kaufen",
-      "analyst_target": 293.79,
+      "analyst_target": 296.15,
       "analyst_count": 16,
       "news": [
         {
-          "titel": "Kann Texas Instruments eine sich erholende Nachfrage in einen stärkeren Cashflow ummünzen?",
-          "einordnung": "Aktionäre sollten genau beobachten, ob die operative Erholung auch tatsächlich zu höheren Barmitteln und solideren Margen führt.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-205632437.html",
+          "titel": "Live-Updates zur Fed-Sitzung: US-Notenbank tagt zum letzten Zinsentscheid 2026, Zinsdotplots im Fokus",
+          "einordnung": "Die Zinsentscheidung hat globale Auswirkungen auf Aktienkurse und die allgemeine Marktliquidität.",
+          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html",
+          "quelle": "Yahoo Finance",
+          "datum": "08.12.2026"
+        },
+        {
+          "titel": "Letzter Zinsentscheid der Fed 2026: Zinserhöhung um 25 Basispunkte fast sicher, sagen Privatanleger in Umfrage",
+          "einordnung": "Aktionäre müssen sich auf restriktivere Geldpolitik und veränderte Renditen an den Märkten einstellen.",
+          "url": "https://stocktwits.com/news-articles/markets/equity/fed-s-final-rate-decision-of-2026-25-bps-rate-hike-almost-certain-say-retail-traders-in-a-poll/cN5jh0aR9v2",
+          "quelle": "Stocktwits",
+          "datum": "09.12.2026"
+        },
+        {
+          "titel": "Update: Dow beendet 3-tägige Talfahrt vor Fed-Zinsentscheid",
+          "einordnung": "Die Stabilisierung des Leitindex zeigt eine gewisse Zuversicht unter den Anlegern.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-ends-3-day-slide-212733351.html",
           "quelle": "MT Newswires",
-          "datum": "07.12.2026"
+          "datum": "08.12.2026"
         },
         {
-          "titel": "5 Aktien zur Stärkung Ihres Portfolios durch robusten Anstieg der Halbleiterverkäufe",
-          "einordnung": "Dies unterstreicht den branchenweiten Rückenwind, von dem auch Texas Instruments als etablierter Chip-Hersteller profitieren kann.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-exchange-stocks-longer-trading-160918859.html",
-          "quelle": "Simply Wall St.",
-          "datum": "07.12.2026"
-        },
-        {
-          "titel": "Diese Halbleiter-Aktie ist ein stiller KI-Gewinner, der den S&P 500 schlägt",
-          "einordnung": "Anleger im Halbleitersektor sollten prüfen, ob das Unternehmen im Vergleich zu Texas Instruments attraktivere Renditen im KI-Bereich bietet.",
-          "url": "https://finance.yahoo.com/markets/commodities/articles/bc-lumber-futures-153014719.html",
-          "quelle": "Associated Press",
-          "datum": "07.12.2026"
-        },
-        {
-          "titel": "6 große Fonds kauften Cencora im letzten Quartal, während 5 verkauften – wer hat Recht?",
-          "einordnung": "Dieser gemischte institutionelle Trend im Gesundheitssektor zeigt die unterschiedlichen Einschätzungen der Profi-Investoren bezüglich der weiteren Kursentwicklung.",
-          "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-falls-early-monday-130303413.html",
-          "quelle": "MT Newswires",
-          "datum": "07.12.2026"
+          "titel": "Dollar hält sich nahe 21-Monats-Hoch, während Märkte sich auf Fed-Erhöhung einstellen",
+          "einordnung": "Ein starker Dollar kann multinationale US-Unternehmen belasten, bietet aber Währungschancen.",
+          "url": "https://finance.yahoo.com/markets/currencies/articles/aussie-dollar-near-one-low-042019710.html",
+          "quelle": "Reuters",
+          "datum": "08.12.2026"
         }
       ],
       "fehler": null
@@ -670,19 +670,18 @@
       "name": "CTS Eventim",
       "ticker": "EVD.DE",
       "currency": "EUR",
-      "price": 66.75,
-      "change_1d_pct": 0.53,
+      "price": 65.7,
+      "change_1d_pct": -1.57,
       "change_1w_pct": null,
       "change_1m_pct": null,
       "change_1y_pct": null,
-      "week52_high": 81.65,
+      "week52_high": 81.25,
       "week52_low": 48.26,
       "div_yield": null,
       "div_rate": 1.44,
-      "market_cap": "6.4B",
-      "pe_ratio": 21.53,
+      "market_cap": "6.3B",
+      "pe_ratio": 21.13,
       "sparkline": [
-        62.6,
         61.9,
         63.55,
         64.9,
@@ -711,37 +710,38 @@
         64.95,
         64.3,
         66.4,
+        66.75,
         null
       ],
       "analyst_rating": "Kaufen",
-      "analyst_target": 84.64,
+      "analyst_target": 84.31,
       "analyst_count": 15,
       "news": [
         {
-          "titel": "Molina Healthcare-Aktie schlägt die Industrie: Ist es Zeit zum Kaufen oder Halten?",
-          "einordnung": "Aktionäre im Gesundheitssektor können hier vergleichen, ob Molina im Vergleich zu Branchenriesen wie UnitedHealth das bessere Chance-Risiko-Verhältnis bietet.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/eu-food-stocks-facing-higher-051601049.html",
+          "titel": "secunet Security Networks Aktie könnte laut Cashflow um 11 % unterbewertet sein",
+          "einordnung": "Das fundamentale Potenzial könnte für langfristige Anleger eine attraktive Einstiegschance bieten.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/secunet-security-networks-xtra-ysn-002459561.html",
+          "quelle": "Simply Wall St.",
+          "datum": "09.12.2026"
+        },
+        {
+          "titel": "Noritake Aktie möglicherweise 33 % unterbewertet basierend auf dem Cashflow",
+          "einordnung": "Ein starker Cashflow signalisiert Aktionären eine attraktive fundamentale Sicherheitsmarge.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/noritake-tse-5331-stock-may-201230277.html",
           "quelle": "Simply Wall St.",
           "datum": "08.12.2026"
         },
         {
-          "titel": "4 Healthcare-Dividendenaktien für die kommende Woche",
-          "einordnung": "Eine interessante Auswahl für einkommensorientierte Anleger, die stabile Ausschüttungen im defensiven Gesundheitssektor suchen.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/heiwa-holdings-tse-6412-stock-011405839.html",
+          "titel": "Daido Steel Aktie basierend auf Cashflow-Ausblick möglicherweise fair bewertet",
+          "einordnung": "Das Chance-Risiko-Verhältnis scheint auf dem aktuellen Kursniveau ausgeglichen zu sein.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/daido-steel-tse-5471-stock-191605839.html",
           "quelle": "Simply Wall St.",
           "datum": "08.12.2026"
         },
         {
-          "titel": "Wie eine angehobene Gewinnprognose die UnitedHealth-Aktie beeinflussen wird",
-          "einordnung": "Höhere Prognosen stärken das Vertrauen der Aktionäre und können dem Aktienkurs neuen Schub verleihen, sofern die Erwartungen erfüllt werden.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/meli-hotels-international-bme-mel-001845489.html",
-          "quelle": "Simply Wall St.",
-          "datum": "08.12.2026"
-        },
-        {
-          "titel": "Palfinger (WBAG:PAL) Stock May Trade At A 37% Discount On Cash Flow",
-          "einordnung": "",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/palfinger-wbag-pal-stock-may-001737889.html",
+          "titel": "Kurita Water Industries Aktie sieht beim Cashflow vernünftig aus",
+          "einordnung": "Ein stabiler Cashflow macht die Aktie zu einer soliden Beimischung für sicherheitsorientierte Anleger.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kurita-water-industries-tse-6370-191533542.html",
           "quelle": "Simply Wall St.",
           "datum": "08.12.2026"
         }
@@ -753,19 +753,18 @@
       "name": "Fastenal",
       "ticker": "FAST",
       "currency": "EUR",
-      "price": 48.79,
-      "change_1d_pct": -2.37,
-      "change_1w_pct": 0.34,
-      "change_1m_pct": 0.26,
-      "change_1y_pct": 32.81,
+      "price": 48.65,
+      "change_1d_pct": -0.28,
+      "change_1w_pct": -1.12,
+      "change_1m_pct": -0.19,
+      "change_1y_pct": 33.94,
       "week52_high": 51.76,
       "week52_low": 36.67,
       "div_yield": null,
       "div_rate": 0.96,
-      "market_cap": "60.9B",
-      "pe_ratio": 44.2,
+      "market_cap": "60.7B",
+      "pe_ratio": 43.0,
       "sparkline": [
-        48.0237,
         47.1817,
         47.3289,
         48.3407,
@@ -794,36 +793,37 @@
         48.9939,
         49.3158,
         49.9782,
-        48.7915
+        48.7915,
+        48.6535
       ],
       "analyst_rating": "Halten",
-      "analyst_target": 46.41,
+      "analyst_target": 46.7,
       "analyst_count": 13,
       "news": [
         {
-          "titel": "3 High Quality Stocks With ROE Over 28%",
-          "einordnung": "",
+          "titel": "3 qualitativ hochwertige Aktien mit einer Eigenkapitalrendite von über 28 %",
+          "einordnung": "Diese Unternehmen zeigen eine herausragende Kapitaleffizienz, was Aktionären langfristig zugutekommt.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-high-quality-stocks-roe-140642667.html",
           "quelle": "Simply Wall St.",
           "datum": "06.12.2026"
         },
         {
-          "titel": "6 Big Funds Bought Ferguson Enterprises Last Quarter, While 9 Sold. Who’s Right?",
-          "einordnung": "",
+          "titel": "6 große Fonds kauften Ferguson Enterprises im letzten Quartal, während 9 verkauften. Wer hat Recht?",
+          "einordnung": "Gemischte institutionelle Signale erfordern von Aktionären einen genauen Blick auf die operative Entwicklung.",
           "url": "https://www.tikr.com/blog/6-big-funds-bought-ferguson-enterprises-last-quarter-while-9-sold-whos-right?ref=yahoofinance&tlnk=yf-261206-pjvxgm3v",
           "quelle": "TIKR",
           "datum": "06.12.2026"
         },
         {
-          "titel": "Grainger Has Raised Its Dividend for 55 Straight Years. These 3 Industrial Stocks Keep Paying More",
-          "einordnung": "",
+          "titel": "Grainger hat die Dividende 55 Jahre in Folge erhöht. Diese 3 Industrieaktien zahlen immer mehr",
+          "einordnung": "Ein Traum für Dividenden-Aktionäre, die auf verlässliches passives Einkommen setzen.",
           "url": "https://247wallst.com/investing/2026/12/05/grainger-has-raised-its-dividend-for-55-straight-years-these-3-industrial-stocks-keep-paying-more/",
           "quelle": "24/7 Wall St.",
           "datum": "05.12.2026"
         },
         {
-          "titel": "Fastenal And 2 Top Low Volatility Stocks",
-          "einordnung": "",
+          "titel": "Fastenal und 2 Top-Aktien mit niedriger Volatilität",
+          "einordnung": "Diese Titel bieten risikoscheuen Aktionären Schutz in turbulenten Marktphasen.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/fastenal-2-top-low-volatility-190821782.html",
           "quelle": "Simply Wall St.",
           "datum": "05.12.2026"
@@ -836,19 +836,18 @@
       "name": "Johnson & Johnson",
       "ticker": "JNJ",
       "currency": "EUR",
-      "price": 246.45,
-      "change_1d_pct": -0.14,
-      "change_1w_pct": -1.13,
-      "change_1m_pct": -1.13,
-      "change_1y_pct": 35.69,
+      "price": 246.39,
+      "change_1d_pct": -0.03,
+      "change_1w_pct": 0.76,
+      "change_1m_pct": -2.55,
+      "change_1y_pct": 36.78,
       "week52_high": 267.0,
       "week52_low": 183.9,
       "div_yield": null,
       "div_rate": 4.93,
-      "market_cap": "644.9B",
-      "pe_ratio": 40.72,
+      "market_cap": "644.8B",
+      "pe_ratio": 40.64,
       "sparkline": [
-        243.7538,
         245.9781,
         248.0925,
         251.9003,
@@ -877,39 +876,40 @@
         246.1008,
         243.2032,
         246.8,
-        246.4504
+        246.4504,
+        246.386
       ],
       "analyst_rating": "Kaufen",
       "analyst_target": 257.52,
       "analyst_count": 22,
       "news": [
         {
-          "titel": "Billionaire Prem Watsa’s Fairfax Made Equinox Gold Its Largest Holding at 24.5%, While Orla Mining and Johnson & Johnson Dropped Out",
+          "titel": "Hedge Funds are Bullish on This Robotics and Automation Stock Heading into 2027",
           "einordnung": "",
-          "url": "https://247wallst.com/investing/2026/12/07/billionaire-prem-watsas-fairfax-made-equinox-gold-its-largest-holding-at-24-5-while-orla-mining-and-johnson-johnson-dropped-out/",
-          "quelle": "24/7 Wall St.",
-          "datum": "07.12.2026"
+          "url": "https://finance.yahoo.com/technology/ai/articles/hedge-funds-bullish-robotics-automation-002350741.html",
+          "quelle": "Insider Monkey",
+          "datum": "09.12.2026"
         },
         {
-          "titel": "Why Is Johnson & Johnson (JNJ) Putting OTTAVA Into Its First U.S. Hospital?",
+          "titel": "Johnson & Johnson Just Promised Double-Digit Growth. Is the Dividend King a Buy?",
           "einordnung": "",
-          "url": "https://finance.yahoo.com/healthcare/articles/why-johnson-johnson-jnj-putting-171052277.html",
-          "quelle": "Simply Wall St.",
-          "datum": "07.12.2026"
+          "url": "https://www.fool.com/investing/2026/12/08/johnson-and-johnson-just-promised-double-digit-growth-is-the-dividend-king-a-buy/",
+          "quelle": "Motley Fool",
+          "datum": "08.12.2026"
         },
         {
-          "titel": "I Bonds Now Pay 5.51%, Raising the Bar for 6 Popular Dividend Stocks",
+          "titel": "J&J Issues Mixed Profit Outlook, But Eyes Four $15-Billion Drugs",
           "einordnung": "",
-          "url": "https://247wallst.com/investing/2026/12/07/i-bonds-now-pay-5-51-raising-the-bar-for-6-popular-dividend-stocks/",
-          "quelle": "24/7 Wall St.",
-          "datum": "07.12.2026"
+          "url": "https://www.investors.com/news/technology/johnson-johnson-2027-guidance/?src=A00220&yptr=yahoo",
+          "quelle": "Investor's Business Daily",
+          "datum": "08.12.2026"
         },
         {
-          "titel": "Stocks That You Can Keep on Your Radar as Cancer Care Evolves",
+          "titel": "Johnson & Johnson Targets $100 Billion in Drug Sales by 2032, Double-Digit Growth in 2029",
           "einordnung": "",
-          "url": "https://finance.yahoo.com/healthcare/articles/stocks-keep-radar-cancer-care-133700166.html",
-          "quelle": "Zacks",
-          "datum": "07.12.2026"
+          "url": "https://www.marketbeat.com/instant-alerts/event-johnson-johnson-targets-100-billion-in-drug-sales-by-2032-double-digit-growth-in-2029-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "quelle": "MarketBeat",
+          "datum": "08.12.2026"
         }
       ],
       "fehler": null
@@ -919,51 +919,51 @@
       "name": "Koei Tecmo",
       "ticker": "3635.T",
       "currency": "EUR",
-      "price": 11.34,
-      "change_1d_pct": 0.35,
-      "change_1w_pct": 0.41,
-      "change_1m_pct": 12.15,
-      "change_1y_pct": 1.3,
-      "week52_high": 11.67,
-      "week52_low": 8.12,
+      "price": 11.53,
+      "change_1d_pct": 2.13,
+      "change_1w_pct": 2.65,
+      "change_1m_pct": 9.99,
+      "change_1y_pct": 4.42,
+      "week52_high": 11.66,
+      "week52_low": 8.11,
       "div_yield": null,
       "div_rate": 0.38,
-      "market_cap": "661.6B",
-      "pe_ratio": 13.69,
+      "market_cap": "673.3B",
+      "pe_ratio": 13.92,
       "sparkline": [
-        9.5534,
-        9.88,
-        9.7196,
-        9.4675,
-        9.8456,
-        9.9001,
-        9.9717,
-        10.599,
-        10.112,
-        10.493,
-        10.4329,
-        10.4186,
-        10.4959,
-        10.7709,
-        11.0745,
-        10.9943,
-        11.0831,
-        11.3696,
-        11.3066,
-        11.1003,
-        11.5443,
-        11.4928,
-        11.3352,
-        11.2751,
-        11.2951,
-        11.2436,
-        11.2292,
-        11.2006,
-        11.3008,
-        11.341
+        9.8671,
+        9.7069,
+        9.4551,
+        9.8327,
+        9.8871,
+        9.9586,
+        10.5851,
+        10.0988,
+        10.4793,
+        10.4192,
+        10.4049,
+        10.4822,
+        10.7568,
+        11.06,
+        10.9799,
+        11.0686,
+        11.3547,
+        11.2918,
+        11.0858,
+        11.5292,
+        11.4777,
+        11.3204,
+        11.2603,
+        11.2803,
+        11.2288,
+        11.2145,
+        11.1859,
+        11.2861,
+        11.2861,
+        11.5264
       ],
       "analyst_rating": "Kaufen",
-      "analyst_target": 11.14,
+      "analyst_target": 11.13,
       "analyst_count": 9,
       "news": [
         {
@@ -995,19 +995,18 @@
       "name": "Mercedes-Benz",
       "ticker": "MBG.DE",
       "currency": "EUR",
-      "price": 37.52,
-      "change_1d_pct": 0.11,
+      "price": 36.95,
+      "change_1d_pct": -1.52,
       "change_1w_pct": null,
       "change_1m_pct": null,
       "change_1y_pct": null,
       "week52_high": 62.34,
-      "week52_low": 37.09,
+      "week52_low": 36.67,
       "div_yield": null,
       "div_rate": 3.5,
-      "market_cap": "35.6B",
-      "pe_ratio": 6.58,
+      "market_cap": "35.1B",
+      "pe_ratio": 6.48,
       "sparkline": [
-        39.775,
         39.825,
         40.76,
         40.68,
@@ -1036,12 +1035,20 @@
         38.195,
         37.235,
         37.48,
+        37.515,
         null
       ],
       "analyst_rating": "Kaufen",
-      "analyst_target": 48.17,
+      "analyst_target": 48.07,
       "analyst_count": 20,
       "news": [
+        {
+          "titel": "Hungary’s industrial output extends growth streak for fourth consecutive month",
+          "einordnung": "",
+          "url": "https://www.intellinews.com/hungarys-industrial-output-extends-growth-streak-for-fourth-consecutive-month/",
+          "quelle": "IntelliNews",
+          "datum": "08.12.2026"
+        },
         {
           "titel": "Audi board unanimously backs $4 billion Georgia plant to offset U.S. tariffs",
           "einordnung": "",
@@ -1062,13 +1069,6 @@
           "url": "https://uk.finance.yahoo.com/news/mercedes-staff-agree-free-avoid-155410380.html",
           "quelle": "The Telegraph",
           "datum": "07.12.2026"
-        },
-        {
-          "titel": "Mercedes-Benz Just Bought Its German Factories More Time",
-          "einordnung": "",
-          "url": "https://app.moby.co/home/news/news-mercedes-benz-just-bought-its-german-factories-more-time?utm_source=yahoo_finance&utm_medium=rss",
-          "quelle": "Moby",
-          "datum": "07.12.2026"
         }
       ],
       "fehler": null
@@ -1078,19 +1078,18 @@
       "name": "Realty Income",
       "ticker": "O",
       "currency": "EUR",
-      "price": 55.04,
-      "change_1d_pct": -0.7,
-      "change_1w_pct": 0.35,
-      "change_1m_pct": 1.01,
-      "change_1y_pct": 10.12,
+      "price": 54.51,
+      "change_1d_pct": -0.95,
+      "change_1w_pct": 0.82,
+      "change_1m_pct": 0.83,
+      "change_1y_pct": 9.59,
       "week52_high": 62.5,
       "week52_low": 48.89,
       "div_yield": null,
       "div_rate": 3.03,
-      "market_cap": "57.1B",
-      "pe_ratio": 40.98,
+      "market_cap": "56.5B",
+      "pe_ratio": 40.59,
       "sparkline": [
-        52.0945,
         51.7846,
         51.2469,
         52.1309,
@@ -1119,39 +1118,40 @@
         54.5869,
         54.826,
         55.424,
-        55.0376
+        55.0376,
+        54.5133
       ],
       "analyst_rating": "Halten",
-      "analyst_target": 58.71,
+      "analyst_target": 58.75,
       "analyst_count": 21,
       "news": [
         {
-          "titel": "What $100,000 Pays Every Month in SCHD, JEPI, JEPQ, and O, Ranked",
+          "titel": "Realty Income (O) Raises Its Dividend Again, Is The Stock Still Undervalued?",
           "einordnung": "",
-          "url": "https://247wallst.com/personal-finance/2026/12/07/what-100000-pays-every-month-in-schd-jepi-jepq-and-o-ranked/",
-          "quelle": "24/7 Wall St.",
-          "datum": "07.12.2026"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/realty-income-o-raises-dividend-013814441.html",
+          "quelle": "Simply Wall St.",
+          "datum": "09.12.2026"
         },
         {
-          "titel": "$800,000 in Dividend Stocks, REITs or Bond Funds Can Pay the Same Each Month. After Taxes, the Paychecks Look Very Different",
+          "titel": "He’ll Downsize at 67 and Walk Away With $350,000 From the House Sale. Here’s the Monthly Dividend Paycheck That Money Can Add",
           "einordnung": "",
-          "url": "https://247wallst.com/personal-finance/2026/12/07/800000-in-dividend-stocks-reits-or-bond-funds-can-pay-the-same-each-month-after-taxes-the-paychecks-look-very-different/",
+          "url": "https://247wallst.com/personal-finance/2026/12/08/hell-downsize-at-67-and-walk-away-with-350000-from-the-house-sale-heres-the-monthly-dividend-paycheck-that-money-can-add/",
           "quelle": "24/7 Wall St.",
-          "datum": "07.12.2026"
+          "datum": "08.12.2026"
         },
         {
-          "titel": "I Bonds Now Pay 5.51%, Raising the Bar for 6 Popular Dividend Stocks",
+          "titel": "Monthly, Quarterly or Twice a Year: How to Line Up Dividend Payers So a $600,000 Portfolio Pays Something Every Month",
           "einordnung": "",
-          "url": "https://247wallst.com/investing/2026/12/07/i-bonds-now-pay-5-51-raising-the-bar-for-6-popular-dividend-stocks/",
+          "url": "https://247wallst.com/personal-finance/2026/12/08/monthly-quarterly-or-twice-a-year-how-to-line-up-dividend-payers-so-a-600000-portfolio-pays-something-every-month/",
           "quelle": "24/7 Wall St.",
-          "datum": "07.12.2026"
+          "datum": "08.12.2026"
         },
         {
-          "titel": "Trump Says There Is “No Real Inflation” Ahead of Wednesday’s Expected Fed Hike. That’s a Big Test for Realty Income",
+          "titel": "Realty Income Corp. (O) Upgraded to Buy: Here's Why",
           "einordnung": "",
-          "url": "https://www.tikr.com/blog/trump-says-there-is-no-real-inflation-ahead-of-wednesdays-expected-fed-hike-thats-a-big-test-for-realty-income?ref=yahoofinance&tlnk=yf-261207-7gc8j762",
-          "quelle": "TIKR",
-          "datum": "07.12.2026"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/realty-income-corp-o-upgraded-160006143.html",
+          "quelle": "Zacks",
+          "datum": "08.12.2026"
         }
       ],
       "fehler": null
@@ -1161,19 +1161,18 @@
       "name": "Rio Tinto",
       "ticker": "RIO",
       "currency": "EUR",
-      "price": 73.52,
-      "change_1d_pct": -0.44,
-      "change_1w_pct": 3.4,
-      "change_1m_pct": -3.9,
-      "change_1y_pct": 14.98,
+      "price": 73.64,
+      "change_1d_pct": 0.16,
+      "change_1w_pct": 2.92,
+      "change_1m_pct": -4.4,
+      "change_1y_pct": 13.03,
       "week52_high": 103.56,
       "week52_low": 66.35,
       "div_yield": null,
       "div_rate": 4.28,
-      "market_cap": "130.0B",
-      "pe_ratio": 10.83,
+      "market_cap": "130.2B",
+      "pe_ratio": 10.85,
       "sparkline": [
-        77.014,
         78.8722,
         79.047,
         76.5817,
@@ -1202,39 +1201,40 @@
         72.3225,
         73.73,
         73.8404,
-        73.5184
+        73.5184,
+        73.638
       ],
-      "analyst_rating": "none",
+      "analyst_rating": "Kaufen",
       "analyst_target": 96.86,
       "analyst_count": 8,
       "news": [
+        {
+          "titel": "Rio Tinto unlocks $2.75 billion through Kennecott silver streaming deal",
+          "einordnung": "",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103197/rio-tinto-unlocks-2-75-billion-through-kennecott-silver-streaming-deal-1103197.html",
+          "quelle": "Proactive",
+          "datum": "09.12.2026"
+        },
+        {
+          "titel": "Rio Tinto commits $2.9 billion to extend Utah copper mine life to 2041",
+          "einordnung": "",
+          "url": "https://finance.yahoo.com/energy/articles/rio-tinto-commits-2-9-230912608.html",
+          "quelle": "Investing.com",
+          "datum": "08.12.2026"
+        },
+        {
+          "titel": "Franco-Nevada to Pay $2.75 Billion for Silver Stream on Rio Tinto's Kennecott Mine",
+          "einordnung": "",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/franco-nevada-pay-2-75-230650410.html",
+          "quelle": "MT Newswires",
+          "datum": "08.12.2026"
+        },
         {
           "titel": "US in talks with Glencore, First Quantum to build copper smelter, FT reports",
           "einordnung": "",
           "url": "https://finance.yahoo.com/news/us-talks-glencore-first-quantum-054029758.html",
           "quelle": "Reuters",
           "datum": "08.12.2026"
-        },
-        {
-          "titel": "Rio Tinto Group (LSE:RIO) Commits To 25 Years Of Gladstone Solar Power",
-          "einordnung": "",
-          "url": "https://finance.yahoo.com/energy/articles/rio-tinto-group-lse-rio-001217558.html",
-          "quelle": "Simply Wall St.",
-          "datum": "07.12.2026"
-        },
-        {
-          "titel": "A $6.8 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
-          "einordnung": "",
-          "url": "https://www.tikr.com/blog/a-6-8-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261206-cg7pcxm8",
-          "quelle": "TIKR",
-          "datum": "06.12.2026"
-        },
-        {
-          "titel": "European Energy’s 1.1GW solar project backed under CIS initiative",
-          "einordnung": "",
-          "url": "https://www.power-technology.com/news/european-energys-1-1gw-solar-backed-cis-initiative/",
-          "quelle": "Power Technology",
-          "datum": "04.12.2026"
         }
       ],
       "fehler": null
@@ -1244,8 +1244,8 @@
       "name": "Shell",
       "ticker": "SHELL.AS",
       "currency": "EUR",
-      "price": 45.63,
-      "change_1d_pct": 1.2,
+      "price": 45.43,
+      "change_1d_pct": -0.44,
       "change_1w_pct": null,
       "change_1m_pct": null,
       "change_1y_pct": null,
@@ -1253,10 +1253,9 @@
       "week52_low": 29.55,
       "div_yield": null,
       "div_rate": 1.44,
-      "market_cap": "256.6B",
-      "pe_ratio": 9.2,
+      "market_cap": "255.4B",
+      "pe_ratio": 9.16,
       "sparkline": [
-        46.7128,
         46.9656,
         47.9815,
         48.2491,
@@ -1285,12 +1284,27 @@
         45.885,
         45.27,
         45.085,
+        45.635,
         null
       ],
       "analyst_rating": "none",
       "analyst_target": 49.4,
       "analyst_count": 6,
       "news": [
+        {
+          "titel": "Equinor to Sell 30% Bay du Nord Stake to PETRONAS, Retain Control",
+          "einordnung": "",
+          "url": "https://finance.yahoo.com/energy/articles/equinor-sell-30-bay-du-141000838.html",
+          "quelle": "Zacks",
+          "datum": "08.12.2026"
+        },
+        {
+          "titel": "RBC Says Shell Could Raise Its Dividend 20% and Restore Its Pre-Pandemic Payout",
+          "einordnung": "",
+          "url": "https://247wallst.com/investing/2026/12/08/rbc-says-shell-could-raise-its-dividend-20-and-restore-its-pre-pandemic-payout/",
+          "quelle": "24/7 Wall St.",
+          "datum": "08.12.2026"
+        },
         {
           "titel": "Shell Stocks Rise 1.4% as RBC Upgrade Flags a 20% Dividend Increase",
           "einordnung": "",
@@ -1304,20 +1318,6 @@
           "url": "https://finance.yahoo.com/energy/articles/shell-advances-malaysian-gas-projects-160900353.html",
           "quelle": "Zacks",
           "datum": "07.12.2026"
-        },
-        {
-          "titel": "Shell (LSE:SHEL) Expects Rosebank Investment Decision No Earlier Than 2027",
-          "einordnung": "",
-          "url": "https://finance.yahoo.com/energy/articles/shell-lse-shel-expects-rosebank-150950699.html",
-          "quelle": "Simply Wall St.",
-          "datum": "07.12.2026"
-        },
-        {
-          "titel": "Tri Star CEO exits following Shell sale, COO takes helm at Kimbro Oil",
-          "einordnung": "",
-          "url": "https://www.cstoredive.com/news/tri-star-ceo-exits-following-shell-sale-coo-takes-helm-at-kimbro-oil/876461/",
-          "quelle": "C-Store Dive",
-          "datum": "07.12.2026"
         }
       ],
       "fehler": null
@@ -1327,8 +1327,8 @@
       "name": "Sixt",
       "ticker": "SIX2.DE",
       "currency": "EUR",
-      "price": 76.55,
-      "change_1d_pct": 0.72,
+      "price": 75.6,
+      "change_1d_pct": -1.24,
       "change_1w_pct": null,
       "change_1m_pct": null,
       "change_1y_pct": null,
@@ -1336,10 +1336,9 @@
       "week52_low": 57.7,
       "div_yield": null,
       "div_rate": 3.2,
-      "market_cap": "3.6B",
-      "pe_ratio": 42.77,
+      "market_cap": "3.5B",
+      "pe_ratio": 42.23,
       "sparkline": [
-        73.05,
         74.05,
         74.15,
         74.6,
@@ -1368,6 +1367,7 @@
         75.15,
         75.65,
         76.0,
+        76.55,
         null
       ],
       "analyst_rating": "Starker Kauf",
@@ -1410,19 +1410,18 @@
       "name": "Texas Instruments",
       "ticker": "TXN",
       "currency": "EUR",
-      "price": 252.34,
-      "change_1d_pct": -2.79,
-      "change_1w_pct": -3.56,
-      "change_1m_pct": -1.38,
-      "change_1y_pct": 54.91,
+      "price": 254.05,
+      "change_1d_pct": 0.68,
+      "change_1w_pct": -6.38,
+      "change_1m_pct": -0.43,
+      "change_1y_pct": 57.19,
       "week52_high": 307.27,
       "week52_low": 159.55,
       "div_yield": null,
       "div_rate": 5.59,
-      "market_cap": "250.7B",
-      "pe_ratio": 36.62,
+      "market_cap": "252.4B",
+      "pe_ratio": 35.59,
       "sparkline": [
-        272.9085,
         282.7861,
         283.6282,
         286.4752,
@@ -1451,12 +1450,20 @@
         262.0335,
         271.0301,
         259.5866,
-        252.3378
+        252.3378,
+        254.0488
       ],
       "analyst_rating": "Kaufen",
       "analyst_target": 314.83,
       "analyst_count": 29,
       "news": [
+        {
+          "titel": "Texas Instruments (TXN) Stock Slides as Market Rises: Facts to Know Before You Trade",
+          "einordnung": "",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-txn-stock-slides-215002476.html",
+          "quelle": "Zacks",
+          "datum": "08.12.2026"
+        },
         {
           "titel": "Micron Stock And Korean AI Chip Leaders Linked To Premium Memory Demand",
           "einordnung": "",
@@ -1477,13 +1484,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-boost-portfolio-robust-131200862.html",
           "quelle": "Zacks",
           "datum": "07.12.2026"
-        },
-        {
-          "titel": "This Semiconductor Stock Is a Silent AI Winner That's Crushing the S&P 500",
-          "einordnung": "",
-          "url": "https://www.fool.com/investing/2026/12/06/this-semiconductor-stock-is-a-silent-ai-winner-that-s-crushing-the-s-and-p-500/",
-          "quelle": "Motley Fool",
-          "datum": "06.12.2026"
         }
       ],
       "fehler": null
@@ -1493,19 +1493,18 @@
       "name": "UnitedHealth",
       "ticker": "UNH",
       "currency": "EUR",
-      "price": 329.88,
-      "change_1d_pct": -0.34,
-      "change_1w_pct": 1.63,
-      "change_1m_pct": -8.8,
-      "change_1y_pct": 13.73,
+      "price": 332.62,
+      "change_1d_pct": 0.83,
+      "change_1w_pct": 3.8,
+      "change_1m_pct": -7.67,
+      "change_1y_pct": null,
       "week52_high": 424.64,
       "week52_low": 235.47,
       "div_yield": null,
       "div_rate": 8.54,
-      "market_cap": "321.3B",
-      "pe_ratio": 20.67,
+      "market_cap": "324.0B",
+      "pe_ratio": 20.46,
       "sparkline": [
-        375.3827,
         375.0994,
         372.0923,
         375.5747,
@@ -1534,39 +1533,40 @@
         328.3571,
         331.7572,
         331.0168,
-        329.8761
+        329.8761,
+        332.6174
       ],
       "analyst_rating": "Kaufen",
       "analyst_target": 435.75,
       "analyst_count": 26,
       "news": [
         {
-          "titel": "6 Big Funds Bought Cencora Last Quarter, While 5 Sold. Who’s Right?",
+          "titel": "UNH's Valuation Shrinks as Earnings Estimates Rise: Right Time to Buy?",
           "einordnung": "",
-          "url": "https://www.tikr.com/blog/6-big-funds-bought-cencora-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-4mx9f5pw",
-          "quelle": "TIKR",
-          "datum": "07.12.2026"
-        },
-        {
-          "titel": "Molina Healthcare Stock Beats the Industry: Is it Time to Buy or Hold?",
-          "einordnung": "",
-          "url": "https://finance.yahoo.com/healthcare/articles/molina-healthcare-stock-beats-industry-123000357.html",
+          "url": "https://finance.yahoo.com/healthcare/articles/unhs-valuation-shrinks-earnings-estimates-154800554.html",
           "quelle": "Zacks",
-          "datum": "07.12.2026"
+          "datum": "08.12.2026"
         },
         {
-          "titel": "4 Healthcare Dividend Stocks for the Week Ahead",
+          "titel": "Is CVS Stock a Hold on Its Higher EPS and Operating Cash Flow Targets?",
           "einordnung": "",
-          "url": "https://247wallst.com/investing/2026/12/06/4-healthcare-dividend-stocks-for-the-week-ahead/",
-          "quelle": "24/7 Wall St.",
-          "datum": "06.12.2026"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cvs-stock-hold-higher-eps-143000661.html",
+          "quelle": "Zacks",
+          "datum": "08.12.2026"
         },
         {
-          "titel": "How Raised Profit Guidance Will Impact UnitedHealth Stock",
+          "titel": "PCMA rebrands to Pharmacy Benefits Alliance at inflection point for PBMs",
           "einordnung": "",
-          "url": "https://finance.yahoo.com/healthcare/articles/raised-profit-guidance-impact-unitedhealth-231208287.html",
-          "quelle": "Simply Wall St.",
-          "datum": "05.12.2026"
+          "url": "https://www.healthcaredive.com/news/pcma-rebrand-pharmacy-benefits-alliance-pbm-lobby/876651/",
+          "quelle": "Healthcare Dive",
+          "datum": "08.12.2026"
+        },
+        {
+          "titel": "How Humana's Increased Reinsurance Use Is Improving Capital Efficiency",
+          "einordnung": "",
+          "url": "https://finance.yahoo.com/healthcare/articles/humanas-increased-reinsurance-improving-capital-125500876.html",
+          "quelle": "Zacks",
+          "datum": "08.12.2026"
         }
       ],
       "fehler": null
