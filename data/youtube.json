@@ -1,7 +1,47 @@
 {
-  "aktualisiert": "2026-12-09T22:14:33.605205+00:00",
+  "aktualisiert": "2026-12-10T23:55:06.287712+00:00",
   "zeitraum_tage": 7,
   "videos": [
+    {
+      "kanal": "Everlast AI",
+      "titel": "Die KI ist bewusster, als alle denken, doch keiner will es zugeben - Prof. Marcus Hutter",
+      "link": "https://www.youtube.com/watch?v=eLMjaMj5kOs",
+      "video_id": "eLMjaMj5kOs",
+      "thumbnail": "https://img.youtube.com/vi/eLMjaMj5kOs/mqdefault.jpg",
+      "datum": "2026-12-10T16:15:31+00:00",
+      "datum_de": "10.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "Akademie4KI",
+      "titel": "ChatGPT Dots Tutorial: Dein KI-Assistent, der für dich mitdenkt (deutsch)",
+      "link": "https://www.youtube.com/watch?v=ZCSjDs5Ndk4",
+      "video_id": "ZCSjDs5Ndk4",
+      "thumbnail": "https://img.youtube.com/vi/ZCSjDs5Ndk4/mqdefault.jpg",
+      "datum": "2026-12-10T11:00:28+00:00",
+      "datum_de": "10.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "MikesWorld",
+      "titel": "Nano Banana 3 ist da: Gemini ersetzt jetzt Photoshop?! 🍌 GRATIS getestet",
+      "link": "https://www.youtube.com/watch?v=HtM2IKtwWcE",
+      "video_id": "HtM2IKtwWcE",
+      "thumbnail": "https://img.youtube.com/vi/HtM2IKtwWcE/mqdefault.jpg",
+      "datum": "2026-12-09T17:00:33Z",
+      "datum_de": "09.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Dr Tech Ai Deutsch",
+      "titel": "Unbegrenzt AI-Videos kostenlos erstellen – dieses neue AI-Tool ist genial!",
+      "link": "https://www.youtube.com/watch?v=BTD_Xdnq2XM",
+      "video_id": "BTD_Xdnq2XM",
+      "thumbnail": "https://img.youtube.com/vi/BTD_Xdnq2XM/mqdefault.jpg",
+      "datum": "2026-12-09T16:55:41Z",
+      "datum_de": "09.12.2026",
+      "quelle": "suche"
+    },
     {
       "kanal": "Sascha Taschan",
       "titel": "Harness Engineering einfach erklärt in 14 Minuten",
@@ -33,6 +73,16 @@
       "quelle": "kanal"
     },
     {
+      "kanal": "Tokenrausch",
+      "titel": "Nano Banana 3 im Test: Googles neues Bildmodell gegen OpenAI",
+      "link": "https://www.youtube.com/watch?v=kX8OAOf8d6w",
+      "video_id": "kX8OAOf8d6w",
+      "thumbnail": "https://img.youtube.com/vi/kX8OAOf8d6w/mqdefault.jpg",
+      "datum": "2026-12-09T13:53:38Z",
+      "datum_de": "09.12.2026",
+      "quelle": "suche"
+    },
+    {
       "kanal": "Bit Erklärt",
       "titel": "Claude hat mir in nur 1 Stunde ein komplettes Business gebaut (Schritt-für-Schritt-Anleitung)",
       "link": "https://www.youtube.com/watch?v=Km0SJJRwry4",
@@ -51,6 +101,16 @@
       "datum": "2026-12-09T09:03:40+00:00",
       "datum_de": "09.12.2026",
       "quelle": "kanal"
+    },
+    {
+      "kanal": "Ismajl Pukaj | KI Agentur",
+      "titel": "Gemini hat gerade Photoshop zerstört (Nano Banana 3)",
+      "link": "https://www.youtube.com/watch?v=pySHI7W_D6w",
+      "video_id": "pySHI7W_D6w",
+      "thumbnail": "https://img.youtube.com/vi/pySHI7W_D6w/mqdefault.jpg",
+      "datum": "2026-12-09T08:00:14Z",
+      "datum_de": "09.12.2026",
+      "quelle": "suche"
     },
     {
       "kanal": "Marc De Fanti",
@@ -91,66 +151,6 @@
       "datum": "2026-12-08T16:30:03+00:00",
       "datum_de": "08.12.2026",
       "quelle": "kanal"
-    },
-    {
-      "kanal": "Christoph Magnussen",
-      "titel": "Selber bauen ist der beste Weg, KI zu verstehen",
-      "link": "https://www.youtube.com/shorts/sooRDSjMDuM",
-      "video_id": "sooRDSjMDuM",
-      "thumbnail": "https://img.youtube.com/vi/sooRDSjMDuM/mqdefault.jpg",
-      "datum": "2026-12-08T16:28:27+00:00",
-      "datum_de": "08.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "Everlast AI",
-      "titel": "Die Intelligenzexplosion hat begonnen",
-      "link": "https://www.youtube.com/watch?v=-TrGDIxh1_U",
-      "video_id": "-TrGDIxh1_U",
-      "thumbnail": "https://img.youtube.com/vi/-TrGDIxh1_U/mqdefault.jpg",
-      "datum": "2026-12-08T16:15:09+00:00",
-      "datum_de": "08.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "Adi | Viral Mastery",
-      "titel": "So erstellst du virale Stickman TikToks mit Claude (kompletter Workflow)",
-      "link": "https://www.youtube.com/watch?v=uElv4b5MGZY",
-      "video_id": "uElv4b5MGZY",
-      "thumbnail": "https://img.youtube.com/vi/uElv4b5MGZY/mqdefault.jpg",
-      "datum": "2026-12-08T14:29:55Z",
-      "datum_de": "08.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Provem",
-      "titel": "ChatGPT Dots im Live-Test: KI-Agent ändert Website per Telefonat",
-      "link": "https://www.youtube.com/watch?v=IhYdUicYEYk",
-      "video_id": "IhYdUicYEYk",
-      "thumbnail": "https://img.youtube.com/vi/IhYdUicYEYk/mqdefault.jpg",
-      "datum": "2026-12-08T09:00:19Z",
-      "datum_de": "08.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "MikesWorld",
-      "titel": "Gemini 4 Live ist da: 3x schneller 😱 und Update Nr. 3 musst du SOFORT erledigen",
-      "link": "https://www.youtube.com/watch?v=0eQDN2BSqXQ",
-      "video_id": "0eQDN2BSqXQ",
-      "thumbnail": "https://img.youtube.com/vi/0eQDN2BSqXQ/mqdefault.jpg",
-      "datum": "2026-12-08T09:00:16Z",
-      "datum_de": "08.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "HardReset_info Deutsch",
-      "titel": "Android-Handy – Gemini nutzen zum Löschen von Speicherplatz und Reparieren von Einstellungen (Geräte",
-      "link": "https://www.youtube.com/watch?v=-V1yQziI-PU",
-      "video_id": "-V1yQziI-PU",
-      "thumbnail": "https://img.youtube.com/vi/-V1yQziI-PU/mqdefault.jpg",
-      "datum": "2026-12-08T05:22:44Z",
-      "datum_de": "08.12.2026",
-      "quelle": "suche"
     }
   ]
 }
