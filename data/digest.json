@@ -1,7 +1,7 @@
 {
-  "datum": "Donnerstag, 10. Dezember 2026",
-  "datumISO": "2026-12-10",
-  "tagesthema": "Sicherheitsbedenken und Umweltbilanz von ChatGPT prägen die Debatte, während Tech-Giganten neue Business-KI-Tools ausrollen.",
+  "datum": "Freitag, 11. Dezember 2026",
+  "datumISO": "2026-12-11",
+  "tagesthema": "Wichtige Releases wie GPT-6.3 Astra und Anthropic's Claude Duet dominieren die Tech-Welt, während Umweltfragen und strenge Sicherheitsvorgaben in den Fokus rücken.",
   "kategorien": [
     {
       "emoji": "🚀",
@@ -9,28 +9,28 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Google: Unternehmen weltweit erhalten Zugang zu „Gemini for business“",
-          "zusammenfassung": "Google stellt seine Business-KI-Lösung weltweit für Unternehmen zur Verfügung. Damit erhalten Firmen branchenübergreifend Zugriff auf fortschrittliche Gemini-Funktionen.",
+          "titel": "Wir stellen GPT-6.3 Astra vor",
+          "zusammenfassung": "OpenAI hat mit GPT-6.3 Astra sein neuestes Flaggschiff-Modell vorgestellt. Es bringt deutliche Leistungssteigerungen und neue multimodale Fähigkeiten mit sich.",
           "einordnung": "",
-          "quelle": "heise online",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFM5WHdMOWxBSFRvUTBmSEJ3cWdiWnc0RmNPZHloLTlyZmpnbGhLU3BvTW5SYUU2OXZfNmFfemE1dXFYMGtBZTdTWGVMb1hhM0NwREhvRW1IaS03RUxiWVp0bEIwWkg3QXFMa2NyLUo5bjl3VEZmblUxOF85UXBtQnBDdGtIYVR1SUxyX2EtRF9jdXNBcFZibE1SY1dfRWRrQXhaUUgzR2RTdw?oc=5",
-          "sterne": "⭐⭐"
+          "quelle": "OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyYWo2QjNkTC13QTdDRXczbEpabWFuZEFla1kzWkhMbUtSZHAwLWRBRlY5RV9rMWZJcGlScHd5M2N2YUY3QlREWFBtQ24yRTVuLWxRZEh2RFFfSU9kcHVEQkhiNi1pcDNG?oc=5",
+          "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "Google Workspace: KI-Minis bekommen eigene Mail und Drive-Konten",
-          "zusammenfassung": "Im Rahmen von Google Workspace erhalten kleinere KI-Agenten nun eigene Mail- und Drive-Konten. Dies soll die autonome Bearbeitung von Aufgaben erleichtern.",
+          "titel": "Claude Duet startet offiziell: Anthropics neuer Arbeitsagent",
+          "zusammenfassung": "Anthropic bringt Claude Duet in 153 Ländern an den Start, wobei Europa sich noch gedulden muss. Der neue Agent unterstützt eigenständig bei E-Mails, Kalendern und Chats.",
           "einordnung": "",
-          "quelle": "Golem.de",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUc1TEw1VmYtLXNLeWJiRVpfTWNKYUtqU1V3Y2UwX2kydUNOakVZdU1lVmVIdTAySzdIV2xEMjB1UHIxRy1EdmpUeWlqc0t5N2tXdS1YSk9pUmZhQ3BycElfS21GRVpSVV90ME01czItZldpUW9mS1pjalFON0ZSX01LQWlQNnRpVFZMN1pUTFdRTVR4WkZjazVWYS1Gdw?oc=5",
-          "sterne": "⭐⭐"
+          "quelle": "The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcnNCMHlvMEthcGd6bmFpLU00el9wNGh5NHpMVGp0SUw3ank2emthY1VCbnNOb295SkxWcjZJNmpuNk5BNV9BR1RWZGdpTTZDOWhrMFZmY29yOU1jSERod2pCWmlhejlJdEhUMHczazZrUXBJeUNBUU5FV1RLdnlZUFdjZ1Ruc003NUVFQVdDMnVUSkJjeDZjdnctV2FkSGVrZFZlVU11N2JEN2EtMEJvT3JCTmVLbTdSajlySnVONjVRc21BMjNsX2J3SGJtQVEwcmtBMFMtSGRTYUFGYmtmYg?oc=5",
+          "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "Google baut die KI-Bildbearbeitung in Gemini aus",
-          "zusammenfassung": "Google erweitert die Möglichkeiten zur Bildbearbeitung direkt in Gemini. Nutzer bekommen neue Werkzeuge an die Hand, um visuelle Inhalte mithilfe von KI anzupassen.",
+          "titel": "Vom KI-Assistenten zum digitalen Kollegen: Google Gemini-Minis",
+          "zusammenfassung": "Google startet mit den Gemini-Minis und neuen Spracherkennungsmodellen wie Transcribe und Transcribe Live. Damit baut das Unternehmen sein Ökosystem für Entwickler und Alltagsnutzer massiv aus.",
           "einordnung": "",
-          "quelle": "ifun.de",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTTR5N0hSYk9kT1AzdW1uQVQ0azFQUG5GclBZVDk3cF82Q3FmMFgzaVdXSE5LY0F5a1VFbTdZa0loTm42SXc2LWp5bGwxY09zOUx1NFVzNTN4SkVGdGVXZDIzdmFOT05GYmZmZVdhLUJpNi1UZnVwUEF0VXJlbERUTnBn?oc=5",
-          "sterne": "⭐"
+          "quelle": "Hardwareluxx",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaFA2eEZaT2dZbC1aSk1BUUhYYkdpWWY2aFZUM0JsbmN1ZkRMb1RFZmhTSlUxUmpWZ2NVc1gxOTFBUUwteUxiRE9remhnVkFpcHhrLS1lZkRaYlBkbnQtYXBVdmFLMEVINTFmM2pBZ2tQc3ZwSXhuT1UxbWgtbmNyX1hQWDJqSnB6Wl9xXzdLOW1SQUJTOGVSNXVWZE1rMWJaWm1MWUhqN3YwRS1PMGxjc0NTRGxIX3BSNXpPSDRqa1FuUElfTDVDT0JJWnA2QVdKWENJWWtVa1dzTXpVSHRQcTB2SV9IcjA0YmRhT2lWeV84dk05aXRkVEtR?oc=5",
+          "sterne": "⭐⭐"
         }
       ]
     },
@@ -40,28 +40,20 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Anthropic verbietet Einsatz von Claude zum Knacken von Verschlüsselung",
-          "zusammenfassung": "Anthropic hat strenge Richtlinien erlassen, die den Einsatz des KI-Modells Claude zum Knacken gängiger Verschlüsselungen untersagen. Damit reagiert das Unternehmen auf potenzielle Sicherheitsrisiken.",
+          "titel": "Plüschtier in Whatsapp ist Metas neuer KI-Agent „Muse“",
+          "zusammenfassung": "Meta integriert einen neuen KI-Agenten namens Muse direkt in WhatsApp. Das System soll auf spielerische Weise die Interaktion mit künstlicher Intelligenz im Messenger erleichtern.",
           "einordnung": "",
-          "quelle": "DIE ZEIT",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalA1LVRhQXVhSW9VM3AzZVZ6YUVDMExVeEtDUGFHR1BNY0dQbXNZRWpXdEdPSzZzbW1fSGFiRjMwMWoxSXpYYXFrajljZlhkUmRiZ3d5aVpUeTlrd1VwaVR3UnY2YWhJNl9fWVJXajA1V0lwNE0zNkxBOFZ3eEF6cHp2dm5XWDluR1F5RGp6SUZ2NXFKRDBwTERwRTZidGI5U2dxLWRTTko?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "Claude in Microsoft Copilot: Das ändert sich für Unternehmen",
-          "zusammenfassung": "Die Integration von Claude in den Microsoft Copilot bringt weitreichende Änderungen für Firmenkunden mit sich. Unternehmen können dadurch von erweiterten multimodalen Optionen profitieren.",
-          "einordnung": "",
-          "quelle": "WirtschaftsWoche",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTjdqeEFVdFVsa2lYM3lPcmFXcGdlZGgwWnpSckwtenhkVTAtWnp3VHQ4Z09NOTBoYWhLUFAwdWlPNW1ILXhYZ3VHakJocUZDWG8tN1Q3VFVzTWhoam5GdjA4MG5TWU1LVFl4cllnbGl4SG5fTFNaVkdiNllmR29qVmZ5U1FyempQZE82Q05LVk9DMGQwaWlfeXNjTDYxRjFiWkhYQnN4Q2tyUEtNd3Z1TlNOSXZGeTdsa0dBaVRSbw?oc=5",
+          "quelle": "SWR3",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BY1pzMmo3SHkyZGFuZFVmWkVVUTRpSkVpdnVCNWdUbkpENUpIMUlwcGh2Y2pTd0txZFRRV19RMHFFdFpSZmUxdHJzRV96cFlsX19MUjVLaGNVR3dOY3JDQnpZNGFfRTVoeGxlVUVDVmp6S1lYYmc?oc=5",
           "sterne": "⭐⭐"
         },
         {
-          "titel": "Anthropic Aktie: Claude darf nicht mehr beim Knacken gängiger Verschlüsselung helfen",
-          "zusammenfassung": "Finanz- und Technologiemärkte blicken auf die neuen Sicherheitsvorgaben von Anthropic. Das Verbot soll Missbrauch verhindern und ethische Standards im KI-Sektor wahren.",
+          "titel": "Anthropic verbietet Einsatz von Claude zum Knacken von Verschlüsselung",
+          "zusammenfassung": "In neuen Richtlinien untersagt Anthropic explizit die Nutzung seines KI-Modells Claude für sicherheitsrelevante Angriffe wie das Knacken von Verschlüsselungen.",
           "einordnung": "",
-          "quelle": "Goldesel",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEQ1Uy1UOXVWQnR2d1VtcUpNTnFNNmctcFl5YmFRX3BxMmQ4MEhsODA1dkFrcU1iZERHa1dCTjN2Nk5pNElvcGJKMEVsOUxzS1d6NjFydFd0LUJIWWpuQnl1VWt3eVAtY3d6T1hYa0k2Y0gwTm9mZmR0d2ZPazNoakhBSmJXenNvRVpIRjlMSWV5WEtpYTNCNHlTaTBRM2FJeUJSTlNUNmZHYTFHM29UMzlpYXRHQQ?oc=5",
-          "sterne": "⭐"
+          "quelle": "DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalA1LVRhQXVhSW9VM3AzZVZ6YUVDMExVeEtDUGFHR1BNY0dQbXNZRWpXdEdPSzZzbW1fSGFiRjMwMWoxSXpYYXFrajljZlhkUmRiZ3d5aVpUeTlrd1VwaVR3UnY2YWhJNl9fWVJXajA1V0lwNE0zNkxBOFZ3eEF6cHp2dm5XWDluR1F5RGp6SUZ2NXFKRDBwTERwRTZidGI5U2dxLWRTTko?oc=5",
+          "sterne": "⭐⭐"
         }
       ]
     },
@@ -72,26 +64,18 @@
       "artikel": [
         {
           "titel": "EU AI Act ausgebremst? Warum Europas KI-Gesetz ins Stocken gerät",
-          "zusammenfassung": "Der europäische AI Act steht vor bürokratischen und politischen Hürden. Experten diskutieren über die Gründe, warum die Umsetzung der Verordnung ins Stocken gerät.",
+          "zusammenfassung": "Berichte über Verzögerungen und Hürden bei der praktischen Umsetzung werfen Fragen zur Durchsetzung des EU AI Act auf. Behörden und Unternehmen kämpfen mit Fristen und unklaren Vorgaben.",
           "einordnung": "",
           "quelle": "Deutschlandfunk",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Idjl1SFhKemNNd2YwMGpFTlo4TXRMZF9XMkJSSjRHOGJWS2NpTFJSNUc3SnVGNmRDQTF4cjFORUFKT3FlUHRydXNOcGlzOS1sQWVsUkRScWxvWTFNQWdqT2ZxTHJYc1ZaQkhxY0VtVF9QcEI0VDhtOEtn?oc=5",
           "sterne": "⭐⭐"
         },
         {
-          "titel": "KI-Reallabore: EU-Verordnung setzt Frist bis August 2027",
-          "zusammenfassung": "Die EU-Regulierung sieht für den Aufbau von KI-Reallaboren klare Fristen bis zum Sommer 2027 vor. Dies soll Unternehmen und Forschung einen rechtssicheren Rahmen bieten.",
+          "titel": "EU-KI-Verordnung: Neue Regeln und Fristen bis August 2027",
+          "zusammenfassung": "Mit anstehenden Fristen für KI-Reallabore geraten europäische Unternehmen unter Zugzwang, die neuen Compliance-Vorgaben der EU-Verordnung rechtzeitig zu erfüllen.",
           "einordnung": "",
-          "quelle": "BornCity",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeTAwZ3daN0p4di1iSjQzX3J4TW4yOWM0bjFzdU5BR3BvdEV4T0JYYVNySTVRdndYdjNnSXM4OTFJY042ZnN1N0dPTGhYTzBlX3I0UHY1UjcxSVpoUUhBbW9HMkJtQU5GTDNONG0zcjJEaDlMQmktcUx2QXdqRWNKTl9oeU5KUDh2ZVE?oc=5",
-          "sterne": "⭐"
-        },
-        {
-          "titel": "COMECE fordert Vorangehen der EU bei KI-Regulierung",
-          "zusammenfassung": "Die Kommission der Bischöfe der Europäischen Gemeinschaft (COMECE) fordert von der EU eine entschlossenere Vorreiterrolle bei der ethischen Regulierung von Künstlicher Intelligenz.",
-          "einordnung": "",
-          "quelle": "Domradio.de",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUJvODNON2xWSWpCd1hFNlJwMFNkMTNoR3FPZ0s0VlZXaGJPTkpxNlN0Qlp6SmgtZkJ2YWI1blJ6VEU1REZ2cG1tRUxma01CRDBETnFkUkZRWVdyaDFaUmxTS2ZKSjlTOHJRdWpuSW5rWENKakI5ODFXSUhPYXZzV1pKLVJsdEtZdWJV?oc=5",
+          "quelle": "NeoTeo",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeDdmQVJNLThqMVN2WURuRHRzandYR1Bwc2pJdWxPQ1Y2Y0JRa0RpYXREcTF0eXlmQVN3QkVvSm9CTkREelhlLUdGVkphM3FTUEFLcHBUbk9CVXpLNGppd2lXeFRKcUFwSG56cXJubnpMSVR3bTNmbmJoWEVGSkplS3o4amNXZFJ3Z1Jibg?oc=5",
           "sterne": "⭐"
         }
       ]
@@ -103,85 +87,53 @@
       "artikel": [
         {
           "titel": "Künstliche Intelligenz: Was ein Finne dank Claude in den Notizen von Kurt Gödel fand",
-          "zusammenfassung": "Mithilfe des KI-Modells Claude hat ein Forscher aus Finnland neue Erkenntnisse und Zusammenhänge in den historischen Notizen des Mathematikers Kurt Gödel entdeckt.",
+          "zusammenfassung": "Ein finnischer Forscher nutzte das KI-Modell Claude, um unveröffentlichte und komplexe Notizen des berühmten Logikers Kurt Gödel zu analysieren und neue Zusammenhänge zu entdecken.",
           "einordnung": "",
           "quelle": "Spiegel",
           "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOV1pLSFI2OGdSbDVIZlB5VGFfV3pxQ3JqbnJnRUF5S2syRWxrZEx0Q2RXLXU3bnpUWEM5azNxOHRPSWg3OW4zTmtRcnp5alB5Z1UySkhISEhkcHdVd2xXczlMbkhUNHVERTRGdXhtSF9iWml5enA3clBBUFhqYmM4QmdsQ3hYZnBWTHNPTGhKbkhJWVQ2b0N0UzlhM1VkN1Z1RzVSU2xVSGZVOHdLODNvb1p0Z0tCVmFpaDcyQldadmp3VVpTNU9XVnk0UFVvRmZXUVZQZjRrTl8ta0xNeDdUbm43TE53Q25wQ2V0QlNDd3R6UVJUVVdqVkNTV3haZThrVUYzQnpiaEFUWE12NmgxVGg2Yw?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "I/O-Efficient Quantization for Local LLM Inference on Edge Devices",
-          "zusammenfassung": "Wissenschaftler stellen eine neue Methode zur speichereffizienten Quantisierung vor, die das lokale Ausführen großer Sprachmodelle auf Edge-Geräten deutlich beschleunigt.",
-          "einordnung": "",
-          "quelle": "springerprofessional.de",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONHBiVVF5X1AyakJPTlh0Z2ZmNVVoVjVzRlprZDVZM2ozdS1hYk9BWERxV3JNbmxOakpKN1FmOTZyY2xIUFhBMnlVOXBxa2tKRldEdDdxdDBmRVdIdjRiNG5HUXhoVGJ6ZWxCenc1dnE1eExHZjY4WDYwZFM1M3FUMllRMjd6Tk10bEZRa19TZ1AxS2tocEVzMUhqODIwaXdub0FpYzROR19PRXZRYXc?oc=5",
-          "sterne": "⭐⭐"
-        }
-      ]
-    },
-    {
-      "emoji": "🔒",
-      "titel": "KI & IT-Sicherheit",
-      "fest": false,
-      "artikel": [
-        {
-          "titel": "Onlinebanking: Kann eine KI jetzt mein Konto plündern?",
-          "zusammenfassung": "Experten analysieren die wachsenden Risiken durch KI-gestützte Betrugsmaschen im Onlinebanking. Dabei wird untersucht, wie real die Gefahr automatisierter Kontoplünderungen ist.",
-          "einordnung": "Sicherheitsfokus",
-          "quelle": "DIE ZEIT",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdEpNa1ZiVGRwU2N2ckwtUGp4b2Y0aHdkTXA3X0tmaURLQXVsV0hDaGNncGxHaGM2QlQ2MFRlT051VndfdzdRb2xxWGR6MHZlc0d0R0hWZm9keW1HZmZvTGMwQ0RnNHJHX0J3QWc5RG1LNXNKUkdOQW9hZmZrZElqOVkybjBtNGxUUnFoaHdINGstVVlCQ1JIWF9XU0V1cVB3VnI0SEl5VFk?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "KI knackt Passwörter in Rekordzeit – diese Gegenmaßnahmen gibt es",
-          "zusammenfassung": "Neue Studien zeigen, dass Künstliche Intelligenz herkömmliche Passwörter in Rekordzeit entschlüsseln kann. IT-Sicherheitsexperten erklären effektive Schutz- und Gegenmaßnahmen.",
-          "einordnung": "Sicherheitsfokus",
-          "quelle": "STERN.de",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdmxHbldaVUh0QzNJLWJzbU5zSFRrWEE3c252cjJ2N0Vzb0N2TTZ4Zmk3Wlk3NHl3QlJRTHRqTjFGUjZEM1FiOEFBdEthYmlac05UWHlEcW1pSzN5N0YxakgyOGVKODFldmpudkFVX1FNMkdzNG5PYkxyNk5pN0R5d0hjMzk5cUM4QUxPRzNOTGRxNXdyUm5uM0JrZXVxRGlxNzdrVUlhTEVOenRyd1lB?oc=5",
           "sterne": "⭐⭐⭐"
         }
       ]
     },
     {
       "emoji": "⚡",
-      "titel": "KI & Energie",
+      "titel": "Energie & Ressourcen",
       "fest": false,
       "artikel": [
         {
           "titel": "Neue Zahlen: So viel Strom und Wasser verbraucht eine typische ChatGPT-Anfrage",
-          "zusammenfassung": "Aktuelle Untersuchungen und Zahlen beleuchten den enormen Ressourcenhunger von KI-Modellen. Speziell der Wasser- und Stromverbrauch pro einzelner ChatGPT-Anfrage wird offengelegt.",
-          "einordnung": "Nachhaltigkeitsfokus",
+          "zusammenfassung": "Aktuelle Untersuchungen von Medien zeigen, dass der Ressourcenverbrauch für ChatGPT-Abfragen teils deutlich über dem bisherigen Medianwert liegt, was die Debatte um die Klimabilanz von Rechenzentren anheizt.",
+          "einordnung": "",
           "quelle": "Spiegel",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWXJ6ZVB4c3pITURVZi1NOW4xX1c0OHRRWlM4a3pzb3A1UmpNNGFhb0lHSFY0X0hPNklmRjZlX1FsZUx3aE5DaEJFSy01LUhaYVpnRGZacEVqMTJ4dGJYQ3llNkp1SmJjVVZNT2doRnZfZlBGY1dFR1lmQjgxVm5kR2NGWjMxbnVWTkJrcmh2RWd2ODBhcnIwQnk3eS1Kdi1MMkRfUEVZZE1wYUhRVG1DWnFUSGN2NUpUbmNpLU1BejFmYWxPRWFLem5WNTkzRlNOZzVfVVNYWQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWXJ6ZVB4c3pITURVZi1NOW4xX1c0OHRRWlM4a3pzb3A1UmpNNGFhb0lHSFY0X0hPNklmRjZlX1FsZUx3aE5DaEJFSy01LUhaYVpnRGZacEVqMTJ4dGJYQ3llNkp1SmJjVVZNT2doRnZfZlBGY1dFR1lmQjgxVm5kR2NGWjMxbnVWTkJrcmh2RWd2ODBhcnIwQnk3eS1Ldi1MMkRfUEVZZE1wYUhRVG1DWnFUSGN2NUpUbmNpLU1BejFmYWxPRWFLem5WNTkzRlNOZzVfVVNYWQ?oc=5",
+          "sterne": "⭐⭐"
+        }
+      ]
+    },
+    {
+      "emoji": "🔮",
+      "titel": "Zukunft & Prognosen",
+      "fest": false,
+      "artikel": [
+        {
+          "titel": "Anthropic-Studie warnt: KI könnte Menschen bis 2028 deutlich überflügeln",
+          "zusammenfassung": "Eine neue Studie von Anthropic warnt vor rasanten Fortschritten: Künstliche Intelligenz könnte bereits bis zum Jahr 2028 in vielen Bereichen die menschlichen Fähigkeiten signifikant übertreffen.",
+          "einordnung": "",
+          "quelle": "Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZVBkNTctTUtJZW5ESmlzek5SQVJGczdhbzNZdk5oZkt5dHMtOENESjRYTzBTbG90YkhmaGN2RmpEbi1vVTNyQl8yblFfeEpiZEFURll4Y1RETzdNUGJpNjVYejhLVkVQNUNCV21tWi1RUUNfV3ZJeE1odUVEb2hVZ1U3Y216NnhVejhHbG5xcmo0Q0tkY2VzcXVPZGVzamo4YldsTUhEQjZMdw?oc=5",
           "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "OpenAI: Stromverbrauch für ChatGPT-Anfragen deutlich über Medianwert",
-          "zusammenfassung": "OpenAI hat neue Daten zum Energiebedarf vorgelegt, die zeigen, dass der Stromverbrauch für bestimmte ChatGPT-Abfragen signifikant über dem Medianwert vergleichbarer Technologien liegt.",
-          "einordnung": "Nachhaltigkeitsfokus",
-          "quelle": "DIE ZEIT",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5OHhQUVJ2QnBMcTVpT1dQWV8wc1JaTTBmSjFONHFYVVdzUkVhbzRTdVVSOXpsNXA3VE5iT1JJYlRDV0xvZkFlZGFGWnBnaFpIS3ZpZEFjeGxvUGtwQUxQb0pOT2FMci1EVXh3d3d2RURkSGFfNnlwaFVjS1BYOTQ?oc=5",
-          "sterne": "⭐⭐"
-        },
-        {
-          "titel": "OpenAI - KI-Entwickler stellt Studie zu Verbrauch von Wasser und Strom seines Modells ChatGPT vor",
-          "zusammenfassung": "In einer offiziellen Studie legt OpenAI die ökologischen Kosten von ChatGPT offen. Die Veröffentlichung soll für mehr Transparenz hinsichtlich der Infrastrukturlasten sorgen.",
-          "einordnung": "Nachhaltigkeitsfokus",
-          "quelle": "Deutschlandfunk",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWldUM1VVQ05BSERDNDYwWmJ2ZWI5YUhjclpPVi1JcWw5d2o0YnZlWG5OSjI4SjdhNHgzOTZ3d0ZHb21xQ1FRQkI0aVZCaGtzVHFQVndNWTdZYW82X0RzSlViVm5XbjJwTmE5ODY3ZW5aaGpFV1ZONTd6ZDFkcTBUc2l1U0tYMnZnaWxvSHFSYVJ2ZGZxR3dHajdBc0VWVXBCMi1SbjdwNXh4bEhOaVJ3bUFTcHU1VWllSnYyenFJQzA4QXplR3lR?oc=5",
-          "sterne": "⭐⭐"
         }
       ]
     }
   ],
-  "generiert_um": "2026-12-10T21:31:39.208Z",
+  "generiert_um": "2026-12-11T22:33:51.040Z",
   "podcasts": [
     {
       "name": "Heise KI-Update",
       "desc": "Mo, Mi, Fr · mit The Decoder",
-      "episode": "KI-Update kompakt: Schmuggelroute, KI überzeugt, Artex hackt sich, KI im All, Tencent",
-      "datum": "9.12.2026",
-      "dauer": "18 Min.",
+      "episode": "KI-Update kompakt: everPal, Weight Space Labs, Stromverbrauch, Astronomie",
+      "datum": "11.12.2026",
+      "dauer": "24 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/f1/22/9bf12286-42a8-2765-8a9d-91a07df6b535/mza_1407979254960059607.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/1rm6gMybQWnHePvY2eCpzp"
     },
@@ -197,9 +149,9 @@
     {
       "name": "OMR Podcast",
       "desc": "Philipp Westermeyer · Tech & Business",
-      "episode": "Von 3 auf 35 Mrd. bei Adidas, jetzt FC-Bayern-Boss: Herbert Hainer (#965)",
-      "datum": "9.12.2026",
-      "dauer": "102 Min.",
+      "episode": "OMR Classic: Engelbert-Strauss-Chef Henning Strauss",
+      "datum": "11.12.2026",
+      "dauer": "85 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/05/26/e1052677-7242-8dee-615d-47e244e4975c/mza_612793993452847160.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/4rION5Qm2nPvDbzIB1wUiH"
     },
