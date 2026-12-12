@@ -1,7 +1,47 @@
 {
-  "aktualisiert": "2026-12-12T00:20:49.249361+00:00",
+  "aktualisiert": "2026-12-12T22:59:29.517630+00:00",
   "zeitraum_tage": 7,
   "videos": [
+    {
+      "kanal": "Morpheus Tutorials",
+      "titel": "Prompt Injection IN der KI-Modell-Datei?!",
+      "link": "https://www.youtube.com/watch?v=Vpefpwp1y1o",
+      "video_id": "Vpefpwp1y1o",
+      "thumbnail": "https://img.youtube.com/vi/Vpefpwp1y1o/mqdefault.jpg",
+      "datum": "2026-12-12T18:02:59+00:00",
+      "datum_de": "12.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "NANCY | KI-Workflows im Büro",
+      "titel": "NotebookLM mit Gemini 4: Schalte DAS zuerst aus!",
+      "link": "https://www.youtube.com/watch?v=LZA9YkuVUgs",
+      "video_id": "LZA9YkuVUgs",
+      "thumbnail": "https://img.youtube.com/vi/LZA9YkuVUgs/mqdefault.jpg",
+      "datum": "2026-12-12T12:29:52Z",
+      "datum_de": "12.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "The Node AI | Patrick Tlauka ",
+      "titel": "GPT-6.3 Astra ist da: Was das neue OpenAI-Modell wirklich kann!",
+      "link": "https://www.youtube.com/watch?v=WI-zOgYFYCQ",
+      "video_id": "WI-zOgYFYCQ",
+      "thumbnail": "https://img.youtube.com/vi/WI-zOgYFYCQ/mqdefault.jpg",
+      "datum": "2026-12-11T23:20:44Z",
+      "datum_de": "11.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Lisa Zachmann",
+      "titel": "Beste KI für Videos erstellen? Ich teste HappyWan mit Claude",
+      "link": "https://www.youtube.com/watch?v=nHHFX0J7xr4",
+      "video_id": "nHHFX0J7xr4",
+      "thumbnail": "https://img.youtube.com/vi/nHHFX0J7xr4/mqdefault.jpg",
+      "datum": "2026-12-11T19:32:26Z",
+      "datum_de": "11.12.2026",
+      "quelle": "suche"
+    },
     {
       "kanal": "KI Agenten Insider | GrokBot & Automation DE",
       "titel": "Belege bis Silvester? So baut dein KI-Agent deine Belegmappe 2026, ohne etwas abzuschicken",
@@ -33,12 +73,32 @@
       "quelle": "suche"
     },
     {
+      "kanal": "TNE UNLOCKED",
+      "titel": "ChatGPT für Einsteiger – So nutzt du KI richtig",
+      "link": "https://www.youtube.com/watch?v=EkibBnY53jE",
+      "video_id": "EkibBnY53jE",
+      "thumbnail": "https://img.youtube.com/vi/EkibBnY53jE/mqdefault.jpg",
+      "datum": "2026-12-11T12:17:16Z",
+      "datum_de": "11.12.2026",
+      "quelle": "suche"
+    },
+    {
       "kanal": "Bit Erklärt",
       "titel": "ChatGPT vs. Gemini vs. Claude: Welche KI baut die beste App? (ehrlicher Test)",
       "link": "https://www.youtube.com/watch?v=h7pjpFhYQ68",
       "video_id": "h7pjpFhYQ68",
       "thumbnail": "https://img.youtube.com/vi/h7pjpFhYQ68/mqdefault.jpg",
       "datum": "2026-12-11T12:00:36Z",
+      "datum_de": "11.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "ToolVibes",
+      "titel": "n8n Tutorial (Deutsch): Belege per Foto auslesen mit Qwen 4",
+      "link": "https://www.youtube.com/watch?v=oW2EUu0UJp4",
+      "video_id": "oW2EUu0UJp4",
+      "thumbnail": "https://img.youtube.com/vi/oW2EUu0UJp4/mqdefault.jpg",
+      "datum": "2026-12-11T06:58:13Z",
       "datum_de": "11.12.2026",
       "quelle": "suche"
     },
@@ -89,66 +149,6 @@
       "video_id": "HtM2IKtwWcE",
       "thumbnail": "https://img.youtube.com/vi/HtM2IKtwWcE/mqdefault.jpg",
       "datum": "2026-12-09T17:00:33Z",
-      "datum_de": "09.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Dr Tech Ai Deutsch",
-      "titel": "Unbegrenzt AI-Videos kostenlos erstellen – dieses neue AI-Tool ist genial!",
-      "link": "https://www.youtube.com/watch?v=BTD_Xdnq2XM",
-      "video_id": "BTD_Xdnq2XM",
-      "thumbnail": "https://img.youtube.com/vi/BTD_Xdnq2XM/mqdefault.jpg",
-      "datum": "2026-12-09T16:55:41Z",
-      "datum_de": "09.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Sascha Taschan",
-      "titel": "Harness Engineering EINFACH erklärt in 14 Minuten",
-      "link": "https://www.youtube.com/watch?v=7AzSS44m1Lg",
-      "video_id": "7AzSS44m1Lg",
-      "thumbnail": "https://img.youtube.com/vi/7AzSS44m1Lg/mqdefault.jpg",
-      "datum": "2026-12-09T16:15:01+00:00",
-      "datum_de": "09.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "Benne | KI auf Deutsch",
-      "titel": "ChatGPT oder Claude? 6 Büro-Aufgaben im Test (Gratis 2027)",
-      "link": "https://www.youtube.com/watch?v=mFv_gRAZGE4",
-      "video_id": "mFv_gRAZGE4",
-      "thumbnail": "https://img.youtube.com/vi/mFv_gRAZGE4/mqdefault.jpg",
-      "datum": "2026-12-09T16:00:34Z",
-      "datum_de": "09.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Christoph Magnussen",
-      "titel": "Warum keiner im Team seinen KI-Dot hergeben will 🤖",
-      "link": "https://www.youtube.com/shorts/2ERI3Lwakfg",
-      "video_id": "2ERI3Lwakfg",
-      "thumbnail": "https://img.youtube.com/vi/2ERI3Lwakfg/mqdefault.jpg",
-      "datum": "2026-12-09T16:00:09+00:00",
-      "datum_de": "09.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "Tokenrausch",
-      "titel": "Nano Banana 3 im Test: Googles neues Bildmodell gegen OpenAI",
-      "link": "https://www.youtube.com/watch?v=kX8OAOf8d6w",
-      "video_id": "kX8OAOf8d6w",
-      "thumbnail": "https://img.youtube.com/vi/kX8OAOf8d6w/mqdefault.jpg",
-      "datum": "2026-12-09T13:53:38Z",
-      "datum_de": "09.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Bit Erklärt",
-      "titel": "Claude hat mir in nur 1 Stunde ein komplettes Business gebaut (Schritt-für-Schritt-Anleitung)",
-      "link": "https://www.youtube.com/watch?v=Km0SJJRwry4",
-      "video_id": "Km0SJJRwry4",
-      "thumbnail": "https://img.youtube.com/vi/Km0SJJRwry4/mqdefault.jpg",
-      "datum": "2026-12-09T11:30:25Z",
       "datum_de": "09.12.2026",
       "quelle": "suche"
     }
