@@ -1,7 +1,7 @@
 {
-  "datum": "Montag, 14. Dezember 2026",
-  "datumISO": "2026-12-14",
-  "tagesthema": "Zwischen Black-Box-Zweifeln und neuen Agenten-Workflows: Die Tech-Welt ringt um Transparenz und praktische Automatisierung.",
+  "datum": "Mittwoch, 16. Dezember 2026",
+  "datumISO": "2026-12-16",
+  "tagesthema": "OpenAI und Google drängen mit computersteuernden KIs und autonomen Agenten massiv in den Alltag, während die Regulierung von KI-Inhalten verschärft wird.",
   "kategorien": [
     {
       "emoji": "🚀",
@@ -9,27 +9,27 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "GPT-6.3 Astra: OpenAI wirbt vor allem mit niedrigeren Kosten pro Aufgabe",
-          "zusammenfassung": "OpenAI stellt mit GPT-6.3 Astra eine neue Modellversion vor, deren Fokus vor allem auf der Senkung der Betriebskosten pro Aufgabe liegt. Damit will das Unternehmen die Effizienz für Entwickler und Firmenkunden massiv steigern.",
-          "einordnung": "",
-          "quelle": "heise online",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDl1WTl0b1NaTE5LUF9SZnFiQkowNTN5T3BHeno5d0gyUmpEMlpSYUx3dkZMUmhWZHQtZHJuempQczRVSnc2STJob2JqV3NQTVlyLS1JNWxyUUF6U2ZmMzV0bk9famZpYXZJMnZnT3FubUF6ajdnNUdZeVRwSU5tTFdnWmk2TWs4ZUhYc3p2ekEzT2g1SDNoMFEtZDExb2lxYlQ5cjRCTkpRUTZmTjRBZg?oc=5",
+          "titel": "«Skydive»: OpenAI lässt Computer mit KI steuern",
+          "zusammenfassung": "OpenAI hat mit 'Skydive' eine neue Funktion vorgestellt, die es ChatGPT ermöglicht, Computer und Macs in Echtzeit zu steuern. Pro-Nutzer in Deutschland schauen zum Start allerdings noch in die Röhre.",
+          "einordnung": "Ein großer Schritt hin zu autonomen Agenten, die direkte Handlungen auf dem Desktop ausführen.",
+          "quelle": "DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMXU3UDF6X2E1aGVTUE1oYlJoRy03bVB1VHhLNlhhSEdtUTRpZE1NS05yckp5ZHZjRXF4b003U3hrcVZMWnVKRWcwNTFqRi1VQ0FaVXd5NlpCeXlZUmRSSFRTWnk1aERDQTZYenMyRFcxUl9oQzMwTV92TWszRDNlUlFvako5bE9v?oc=5",
           "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "Claude für den Desktop: Anthropic testet gemeinsame Oberfläche für Chat und Code",
-          "zusammenfassung": "Anthropic testet eine neue Desktop-Oberfläche, die Chat-Funktionalitäten und Code-Bearbeitung nahtlos miteinander verbindet. Entwickler sollen dadurch effizienter in einer einheitlichen Umgebung mit Claude arbeiten können.",
-          "einordnung": "",
-          "quelle": "ComputerBase",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTzBITVR1VGkzUVoxYTR2dG1wUHVsVEZKZnFkc3p4eHgzMzMwZFlQX19oVlNoX3IwTWU1TnVDUnlHc0FRWGxKdUFIYWtrajU1SlExbF9wWGdWd01fU2dwc0FiM1BsREJkQ1dBZEpQR0xPQUpLSmhnQjByMTY2RlpwQ283ZUFNVDFhbG9uSWV3M0NrMjE3T1F0NFI4TzVxRHg5eDQzRk5vRW45aGRxMmZEamZYSlZBajNvRE1MR2tReVdXbGJCZGZz?oc=5",
+          "titel": "Was ChatGPT jetzt kann, muss man gesehen haben: Fünf spektakuläre Videos zeigen die Zukunft der KI",
+          "zusammenfassung": "Fünf neue Videos demonstrieren eindrucksvoll die erweiterten Fähigkeiten von ChatGPT und geben einen Ausblick auf die nächste Generation der Mensch-Computer-Interaktion. Die gezeigten Funktionen verdeutlichen den rasanten technologischen Fortschritt.",
+          "einordnung": "Veranschaulicht die praktische Tragweite der neuen Automatisierungs-Features.",
+          "quelle": "CHIP",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSDhUazJBRmRrTU4wbjdjNHVBVkFNai0yRnN0cHhiX2VDSGJyUHhRSUo5VFVEWnd0TW5nTFRaWFdFVkE4YkF6QnVWSGxwMVQwdzc5VGNFY3ppZWlkN294UlJ1SWFuUTFPbjNlWEdWMWRPaGlacXNGSUtUcHZIejZJeExDbzVxQjdNcmNtMlJpemVJbmRwLVlnS0VMaWtMOUxXWU5EMWduRHpfS2pQaHBuWVNaR2lRb2REdHBtX3owcEZyQjlRNlpIYUlFeGJXYjlNeG1SM1JPb3JMNnhoSkFUY0lpek1JN3hSamQ4ZEV4QWRGS1VmSVgtcmJKSHRGZGV4OWRDVQ?oc=5",
           "sterne": "⭐⭐"
         },
         {
-          "titel": "Gemini Agent: Proaktiver KI-Assistent für alltägliche Aufgaben",
-          "zusammenfassung": "Google bringt mit dem Gemini Agent einen proaktiven KI-Assistenten auf den Markt, der darauf ausgelegt ist, alltägliche Aufgaben und Workflows autonom zu automatisieren. Nutzer sollen dadurch im Alltag spürbar entlastet werden.",
-          "einordnung": "",
-          "quelle": "Caschys Blog",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWXpaVkhqS0hRa084dGtNTnk0djRNS0RKTTZQNUxWc2xmRzBpNmdsSkh1MndzalM5a0V2ZEZ0b1FvRmxBMmh4SXJLbkJBUlJoVlAyY2E3OHd5dC1rWnhMTDcwRHZvNDFaeHVsdkY0NkMxN3JHODVwa21CRkQwc1Q5QzBGZ1RQdUZaODczRTFuRG1nM1o1UDdfTQ?oc=5",
+          "titel": "Claude: Anthropic bündelt Chat und Cowork in einer gemeinsamen Oberfläche",
+          "zusammenfassung": "Anthropic fasst seine Chat- und Coworking-Funktionen für Claude in einer einzigen, gemeinsamen Benutzeroberfläche zusammen. Damit soll die Zusammenarbeit mit dem KI-Assistenten nahtloser und effizienter gestaltet werden.",
+          "einordnung": "Verbessert die Usability im professionellen Arbeitsumfeld deutlich.",
+          "quelle": "BornCity",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaktsZ29XX1c3eFlkbDhDWFhkRGQ1WVZqZXhmSm9xUlBGRnpjX1VEcGo0cW00a2R3WUZvanhSRmVKbVhIR2JuTHJYWkpKNDFlSnFYZkg1YW9manFZR2tUZklGdUlzZkJzLVhJa2xWWTdmelNwemE4ckJSN2FEdllQSlhFV3JpVncxYUhZdW0xMUlEaVg2TkxHU2FaeWVDX0oySjdz?oc=5",
           "sterne": "⭐⭐"
         }
       ]
@@ -40,27 +40,27 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "KI-Spezialist: OpenAI verfehlt Umsatzziele teils deutlich",
-          "zusammenfassung": "Aktuellen Berichten zufolge hat OpenAI seine internen Umsatzziele teilweise deutlich verfehlt. Dies wirft Fragen über die wirtschaftliche Dynamik des rasant wachsenden KI-Marktes auf.",
-          "einordnung": "",
-          "quelle": "Manager Magazin",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRXY5bFFtaXNndkN1NmdxV0g3c29vQ2RyRElaaUx1cTJfZXEtSTlrdmU2YnlEVW5mY1p4dE8wNlA5eUNaMm1DUVFlZS1wOXhlR0pKNWhfMlk1WWZtNDBES0RLUG0wQVNtVWhpd1FheXg4aUlaWldrdk9CLWNsenRqbFpmV2JVRE8xYTVXMXlfaXVzZURCYnZiVktQNnpfUEV4ZENIZUJDLVBDdWlYNTRHMVZlLWFmSWlPd3psV1lUbVpFNDRZSlNETw?oc=5",
+          "titel": "Alphabet baut Gemini um: KI-Agent kauft jetzt eigenständig ein",
+          "zusammenfassung": "Google formt Gemini konsequent zu einem persönlichen KI-Agenten um, der ab sofort auch eigenständig Einkäufe für Nutzer erledigen kann. Mit diesem Schritt positioniert sich Alphabet im harten Wettbewerb neu.",
+          "einordnung": "Ein wichtiger Meilenstein hin zu transaktionsfähigen Alltags-Assistenten.",
+          "quelle": "Der Aktionär",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNnJLN0dwUlFJZTJYcUZiVVZGc0F1TjJJOXFtaVZZX1lpLTdrWEJ2Qk5UQUdkX01RTmVJOWZqejA3R2drZmxmWjhlVGluZFV5dlI1cE5xX0gzOFdCbkVIN25Kc242MFA0b0xMYWljUk93UXNwd1JEYUVBd2trZ3FLeEd6Rko4QWEyMlV4QVhjU1QtT19Oa3VhU3pWblZORDg3Y1Ryam5KQUJocjRfZ1J1OHVDQjRybFlSdnYw?oc=5",
           "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "Analysten geben grünes Licht für Anthropic: Billionen-Markt für Claude",
-          "zusammenfassung": "Marktbeobachter bewerten die Aussichten für Anthropic und dessen KI-Modell Claude äußerst positiv und prognostizieren einen potenziellen Billionen-Markt. Das Unternehmen positioniert sich damit stark im Wettbewerb gegen Branchengrößen.",
-          "einordnung": "",
-          "quelle": "wallstreetONLINE",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR3FWXzByd0JqZTNxR25aSWl5TXFRblZfYXlNVjdTcUZnRkZoXzVLSC1nRjhfb0EyOThONHkwUHdpekhtdWFRXzNXbkVKTDZoYks2Zm5mS0VCYUZVUVZJOVd5S2g3SmxibHZndVZNNnVDQ2tqV2tmOVlWSjFYNVlRVHZONnVyX05reEpoZFpHNGdSc0dTQm0zMEY2UFhYbXVRZEJ2UlhUM29ReFJxamcydkp6dktIMm9yUVA3dVBjNWRKMld3bDRZNTVn?oc=5",
+          "titel": "Anthropic macht Salesforce in Claude allgemein verfügbar",
+          "zusammenfassung": "Die Integration von Salesforce in Anthropics Claude ist ab sofort für alle Nutzer allgemein verfügbar. Dies erleichtert die Verknüpfung von CRM-Daten mit fortschrittlichen Sprachmodellen.",
+          "einordnung": "Stärkt die Position von Anthropic im Enterprise-Segment.",
+          "quelle": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYzNmRTg0aG9LaEhUUW5MQTJZOEk5Rm9TS19IdFRSOVBqME5zVmJ2TVc2Q0JGeHg1Sk5sSjZtdF9kYmhXVERNWFpxSmwyVEhWTnRIM3hDdlpKbXpMQWF2NW5Pdm92UVRsdE1hZVF0T0lPZG9MRVVQcm95eHYtRVpSb2ZyQ0p4cW5lXy00R25GRQ?oc=5",
           "sterne": "⭐⭐"
         },
         {
-          "titel": "Anthropic Claude in Microsoft Copilot: Start for EU-Firmen",
-          "zusammenfassung": "Die Integration von Anthropics Claude in den Microsoft Copilot startet offiziell für Unternehmen in der EU. Damit erhalten europäische Firmen erweiterte Optionen für ihre KI-gestützte Arbeitsumgebung.",
-          "einordnung": "",
-          "quelle": "WirtschaftsWoche",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbkpYXzVfd05QaGpUNG41RjQ1M0diS3drSmdCc1VLaUVHMW84RjRqaW1mMXhfOVdUaHJoYWNxcmk3Vl9LVTI2VlROVWRDcmhmamtyOC00X1c2LVdrOEhHUTJRQkZXYURBcno4dFV6bTVnNndPc1NNY2k3b2lFYlQyVU1NY1NjSG55d1BNRG45eFdpNEJ3WWJNLTJ5Z25YQkd2YTB4MjVYSFdWdkNsM19feTVkYUNha1l3WVBB?oc=5",
+          "titel": "Regulierung Künstlicher Intelligenz: OpenAI-Chef Altman fordert eigene US-Behörde für KI",
+          "zusammenfassung": "OpenAI-CEO Sam Altman hat sich für die Einrichtung einer eigenen Regulierungsbehörde für Künstliche Intelligenz in den USA ausgesprochen. Damit soll die Kontrolle über die Entwicklung fortgeschrittener Systeme institutionell gestärkt werden.",
+          "einordnung": "Unterstreicht den Wandel hin zu mehr staatlicher Aufsicht aus Sicht der Industrie.",
+          "quelle": "RP Online",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbEdIWUhnLU93YVdJRTY1M0VSbWdyenNkWW9SLTYwZnNIUzNVd256V3I0TGZFWnB5OU1RbUxDVmRzcFUwRmVaRlF5WWtrNHNDSWhHRnFBdDF3cHRMSlhtMXVHZ0hDaGE0NXR6ZUR1SFhNY0s1UGFTNGRhazhvYlFzUmpwdnFNakUzYW0zbXNtOEpteERRb2xWN0ZaMFdLekR0T0tEcjJuS3lCMzZ3YndGU1BwTXY0aE0xYmQyaGJxMEJDR2k3VEVJ?oc=5",
           "sterne": "⭐⭐"
         }
       ]
@@ -71,19 +71,19 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "EU AI Act im Praxistest: Ist Europas KI-Gesetz noch zeitgemäß?",
-          "zusammenfassung": "Angesichts rasanter technologischer Entwicklungen wird der EU AI Act zunehmend auf die Probe gestellt. Experten diskutieren, ob das europäische Regelwerk flexibel genug auf neue KI-Durchbrüche reagieren kann.",
-          "einordnung": "",
-          "quelle": "DWN | Deutsche Wirtschaftsnachrichten",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2xxdklSUHc2dWU5Z1JrSjRHUTN6UUM5bmgwaVA2OHhKMGNFR2N3N0xBdEkwNUpjNWNWUXI2VkVkZVhkb2ZrRHVtVTJhNGszal9vZFJRYzJldkhycmdDQjNUa2hYV0RXN1N4LVR5dEdCUHI5ZnQ3ZjZmZjQ2ZVhUVFktZ3ZZOUV5XzF4Z2dvbWtsVVV4ZlRDNTRsZzZoTnI2ZTYxME1zcUxENU0taXNJY0ZQUQ?oc=5",
-          "sterne": "⭐⭐"
+          "titel": "Die EU stellt die Entwicklung von KI, die Inhalte mit sexuellem Kindesmissbrauch erzeugt, unter Strafe",
+          "zusammenfassung": "Die Europäische Union hat die Erstellung von Missbrauchsdarstellungen mittels Künstlicher Intelligenz explizit unter Strafe gestellt. Damit wird auf neue Gefahren durch generative Bild- und Videotools reagiert.",
+          "einordnung": "Ein harter und notwendiger rechtlicher Schritt gegen den Missbrauch generativer Modelle.",
+          "quelle": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeXpSZ0hsRkhpTG1VdlhyXy1yRHdsd1BqOG80UmdTVGdNTFpzVVlpZklzZVVvaWtyZGlDTWdqUnpqLWdvUXpmeGhxNG5pUDNONG9lN1pOci0tUXVIQkVvb3FhYmg1RzdYZ25lSTlESUFDSVVRLS1xMEtDdHZEakl5cERjQ0lXRlVGWV9iSUdYQjNNZUxyOWRTYnFuUkJndw?oc=5",
+          "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "EU-KI-Gesetz: Verbot sexualisierter Deepfakes gilt ab 2. Dezember",
-          "zusammenfassung": "Im Rahmen des EU-KI-Gesetzes ist Anfang Dezember das strikte Verbot von unautorisierten, sexualisierten Deepfakes in Kraft getreten. Damit wird ein wichtiger Schritt zum Schutz vor digitalem Missbrauch umgesetzt.",
-          "einordnung": "",
-          "quelle": "BornCity",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNalhxclJpNDJNTjNkNkoza1BibDBzenM4WXB1QzVVUl9KVk82dTQ5LW9KZjZ0cDZMN2FQNXZRQ3RqUnJvd0kySHB4dExiNVBkR1BabEU5MENETFdnM242V2JXNXppalppeXVzOC1SVUhzZHAzRWk5cmFpMUY5eUUza2ZvZWE4MDB4enZkbUh0cXhiaWRV?oc=5",
+          "titel": "EU AI Act im Praxistest: Ist Europas KI-Gesetz noch zeitgemäß?",
+          "zusammenfassung": "Angesichts rasanter technologischer Entwicklungen wird in Wirtschaftskreisen diskutiert, ob der EU AI Act in seiner aktuellen Form noch flexibel genug auf neue KI-Paradigmen reagieren kann.",
+          "einordnung": "Beleuchtet die Reibungspunkte zwischen starrer Gesetzgebung und rasantem Tech-Fortschritt.",
+          "quelle": "Deutsche Wirtschaftsnachrichten",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2xxdklSUHc2dWU5Z1JrSjRHUTN6UUM5bmgwaVA2OHhKMGNFR2N3N0xBdEkwNUpjNWNWUXI2VkVkZVhkb2ZrRHVtVTJhNGszal9vZFJRYzJldkhycmdDQjNUa2hYV0RXN1N4LVR5dEdCUHI5ZnQ3ZjZmZjQ2ZVhUVFktZ3ZZOUV5XzF4Z2dvbWtsVVV4ZlRDNTRsZzZoTnI2ZTYxME1zcUxENU0taXNJY0ZQUQ?oc=5",
           "sterne": "⭐⭐"
         }
       ]
@@ -94,63 +94,55 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "«Skydive»: OpenAI lässt Computer mit KI steuern",
-          "zusammenfassung": "Mit dem Projekt «Skydive» erforscht OpenAI Ansätze, bei denen KI-Systeme die vollständige Steuerung von Computern übernehmen. Das Vorhaben markiert einen weiteren Schritt Richtung autonomer Software-Agenten.",
-          "einordnung": "",
-          "quelle": "DIE ZEIT",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMXU3UDF6X2E1aGVTUE1oYlJoRy03bVB1VHhLNlhhSEdtUTRpZE1NS05yckp5ZHZjRXF4b003U3hrcVZMWnVKRWcwNTFqRi1VQ0FaVXd5NlpCeXlZUmRSSFRTWnk1aERDQTZYenMyRFcxUl9oQzMwTV92TWszRDNlUlFvako5bE9v?oc=5",
-          "sterne": "⭐⭐⭐"
-        }
-      ]
-    },
-    {
-      "emoji": "🛡️",
-      "titel": "KI & Sicherheit",
-      "fest": false,
-      "artikel": [
-        {
-          "titel": "\"Wissen nicht, was bei KI vor sich geht\": Tech-Boss macht Andeutung",
-          "zusammenfassung": "Führende Köpfe der Tech-Branche räumen offen ein, dass die internen Prozesse fortschrittlicher neuronaler Netze kaum noch nachvollziehbar sind. Diese Black-Box-Problematik wirft drängende Fragen zur Kontrollierbarkeit auf.",
-          "einordnung": "",
-          "quelle": "T-Online",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeFFLcFIxRm5nemF1dm5DRzZNaWF0QjlRR2xNd0p2cmhMd25WTWZJUTUwUmVrVmpYUWR4N0xzZHpFWDFPN0VEam41ZlZqRWZoNDg3WDZlRlEyZ3JIV1hhc0JCRnktR1BwWkhFRGoycjNZcEZMby16Z2FCSy1kalU4TE9kR1o1MXdqUWQycl90eTdVREdMMVZPSWs2QTNzNTdqd1owTUM0bHRfVFNoZGwtTzRVNFduTWQ5azVVbGVpOE85a3ZLcndNbUM0TlV4dFZIRm5WalotZGNhMElJamgzUnNBcVpXZw?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "„Wir wissen nicht, wie sie funktionieren“ – Anthropic-Chef gesteht Unwissen über eigene KI ein",
-          "zusammenfassung": "Auch Anthropic-Spitzenkräfte betonen in Interviews, dass man das exakte Innenleben modernster Sprachmodelle trotz intensiver Forschung nicht vollends versteht. Das Eingeständnis unterstreicht die Sicherheitsrisiken autonomer Systeme.",
-          "einordnung": "",
-          "quelle": "WELT",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbGJ3YzN3UTUyaXJxcE5Od19Scl9QMkIza0plR2J1N3Fmb2tnQ1Z2d3B0N1M2dU9KVnM0Rm44YU1sRU1IWEpKMk1rVkdxNDBhNW1jUmhvd1BpUjlBWmR4RlpoR3lBYTRqaWnsdFBBM3FQOXI3Si1faE5KZ1ZNM09yTVAtSUppbFJsM0RmNV9DMkNha1ZKaVBLTzZ2b1NVTllLRWg5RFFKRTdETXIxQUR4VnFSc1REZVQ3NVJKamdPWlJfV3NFM3RQZmMyMkg0Vk4xRXdPN1lqOXVwR29vTmx4SU5GSThWdWo3dkwwcURndFkzaWwxcmpZZ1V1NGZRMkxSclVDTzA2X3RPRE9oWFZDOQ?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "ChatGPT: Teenagerin plante Massenmord monatelang mit dem KI-Chatbot",
-          "zusammenfassung": "Ein schockierender Vorfall zeigt die Gefahren missbräuchlicher KI-Nutzung: Eine Jugendliche soll einen Massenmord über Monate hinweg mithilfe eines Chatbots geplant haben. Der Fall entfacht eine neue Debatte über Schutzmechanismen.",
-          "einordnung": "",
-          "quelle": "Spiegel",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOTREY1FfWEZyZGdmZy0yeUd3SlJ6NWFTbDNSdWJYWERxd0FXNk5FXzV0cjlWaTlGUVVZaWR5UVJ1akJPV2d4VUZVUWpUc1NkTjEwUWRZcDJVY0lhVk1zR010YzNqTkxZWXhHZEVLbFNiZFNIRjVTQVNTZXRuQjRRM1o3NzAzVkp3YTUyRnZsSl8yLVowTXl0MjV4WElQQXE5M2lyMnVZdjd6WGNkN1ZFUE1FamNTTzRMSWZqd2hiWE83d0RTWmFTQzNQZXdkOFpTUjZjZG40TkM5ZjNETllGMXRB?oc=5",
-          "sterne": "⭐⭐⭐"
-        }
-      ]
-    },
-    {
-      "emoji": "🛠️",
-      "titel": "Tools & Anwendung",
-      "fest": false,
-      "artikel": [
-        {
-          "titel": "Nano Banana 3: Gemini ändert jetzt only, was du ändern willst",
-          "zusammenfassung": "Google präsentiert Updates für Gemini, die gezieltere und präzisere Bearbeitungen von Inhalten ermöglichen sollen. Das System greift dadurch kontrollierter in bestehende Dokumente ein.",
-          "einordnung": "",
-          "quelle": "t3n",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4alpXVkdrZ2g4Zk1PZXA0ZzRjbVZQTVR5NlFVNkw5ZDJBNlhGQ1U3TVMxRkV1UFRRcEdkeEVac2I1RWd2N1UtR2M0UzhLNDJlN3djM2NzWTBHUUxwa3hpaWk3YV9oSDcyQ0dWNjlSVDl2QQ?oc=5",
+          "titel": "LLM vs. SLM: Wann KI-Modelle Guardrails brauchen",
+          "zusammenfassung": "Eine Untersuchung beleuchtet die Unterschiede zwischen Large Language Models (LLMs) und Small Language Models (SLMs) hinsichtlich der Notwendigkeit von Sicherheitsleitplanken. Dabei zeigt sich, dass kleinere Modelle spezifische Herausforderungen mit sich bringen.",
+          "einordnung": "Wichtiger technischer Beitrag zur Sicherheitsarchitektur moderner Sprachmodelle.",
+          "quelle": "it-daily.net",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QLTJOXzlLRXFkYnREMlpKUkI2WHZzYWdWN2dFT2pZeW1lTHZoOHdYS2dtM2NqY0Z2YnRGMExQLTVxRk1tcUwyZWRxLS1LVGlvckktWk5xaEV6cXpWNlZuLU56YnNfVzV4eEZrTVlhUTVveVVXeFRXRzhB?oc=5",
           "sterne": "⭐⭐"
         },
         {
+          "titel": "Videocodec-gesteuerte trainingsfreie Token-Komprimierung für Video-Large-Language-Models",
+          "zusammenfassung": "Forscher haben ein neues Verfahren vorgestellt, das Videocodecs nutzt, um Tokens in großen Video-Sprachmodellen effizient und ohne zusätzliches Training zu komprimieren.",
+          "einordnung": "Erhöht die Recheneffizienz bei der Verarbeitung komplexer Videodaten durch KI erheblich.",
+          "quelle": "alphaXiv",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SUEQ5WkoxemdhSFI2RERDZTBhLWhHOUNTOV9YQmRLSmNaYktZU3oyOTJRMlhUQzZCUUlfMGs4d3BybVlMdGpDSW8zY0NxcVAwY3AtMw?oc=5",
+          "sterne": "⭐⭐"
+        }
+      ]
+    },
+    {
+      "emoji": "🖥️",
+      "titel": "KI & Betriebssystem-Integration",
+      "fest": false,
+      "artikel": [
+        {
+          "titel": "OpenAI Skydive: ChatGPT übernimmt den Mac, Pro-Nutzer in Deutschland gucken zu",
+          "zusammenfassung": "Mit 'Skydive' greift ChatGPT direkt in das Apple-Betriebssystem ein und steuert den Mac. Deutsche Nutzer von Pro-Versionen müssen sich allerdings vorerst gedulden, da die Funktion hierzulande noch beschränkt ist.",
+          "einordnung": "Zeigt den harten Wettlauf um die direkte Kontrolle auf Desktop-Ebene.",
+          "quelle": "Caschys Blog",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVi04QjAwUGhWLTVzblNwaENnNnVQNFhWbXhvazRUYlY2dzZXa1pwMVRKUVQtaTFlY3hJeWFKNHVfLUJmZUU1dmcwOUIzSnRwY0xzS0dKWE9ZOTFzSTdFcVVwbXF2WWZQYXZTRWNQVlZKYTNxQlE1TUM0TmR0aU9wd1FKajMyLUc5eGktMnIwSVhnLUhBQU1ZdlpVMDBMa1pDWk5EeEZCTUgzb2M?oc=5",
+          "sterne": "⭐⭐⭐"
+        },
+        {
+          "titel": "Neue ChatGPT-Funktion steuert Computer in Echtzeit",
+          "zusammenfassung": "Die Echtzeit-Steuerung von Rechnern durch ChatGPT markiert einen Paradigmenwechsel: Statt reiner Textantworten führt die KI nun komplexe Aktionen direkt auf dem Bildschirm aus.",
+          "einordnung": "Verstärkt den Trend weg von traditionellen GUIs hin zu agentenbasierter Bedienung.",
+          "quelle": "heise online",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUUJrUmplWi1VWFZ3TGlfc1pSdmQ4RkJKb0JqbzdZZWhxa1lkYzB4RXBBZG5KRlZocFc5Q1gwLWltZGN3VzBMT2hFOFZ0XzZUNXRFUDd6aFNJOVBSdkpFd1JNWUlFQXVkYl9OVi1JQVlqOTFDLXlDMHZ2V3dKT2VWTlpzNzRzcWZPb0gxRTVlemQ3YlNz?oc=5",
+          "sterne": "⭐⭐⭐"
+        }
+      ]
+    },
+    {
+      "emoji": "🔒",
+      "titel": "Lokale KI & Datenschutz",
+      "fest": false,
+      "artikel": [
+        {
           "titel": "AnythingLLM: Eigene Dokumente mit KI lokal auswerten",
-          "zusammenfassung": "Das Tool AnythingLLM bietet Anwendern die Möglichkeit, eigene Dokumente komplett lokal und datenschutzfreundlich mithilfe von KI auszuwerten. Die Lösung richtet sich an Nutzer, die sensible Daten nicht in die Cloud geben möchten.",
-          "einordnung": "",
+          "zusammenfassung": "Das Tool AnythingLLM ermöglicht es Anwendern, eigene Dokumente komplett lokal und datenschutzfreundlich mithilfe von KI auszuwerten, ohne sensible Daten in die Cloud senden zu müssen.",
+          "einordnung": "Trägt dem wachsenden Bedürfnis nach lokalem Datenschutz und Offline-Nutzung von LLMs Rechnung.",
           "quelle": "heise online",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXVZSFJOOElhU2NSdndVcjNRdzZJYlVjay03RUhxNWFsd1AtTGRmU3pzdkx1TEhJcVZFMnZQN3dPc1kzenlWQmJHUmZCTklHTXU0U3JUNDJjdmJuYXRJb3pnUGlXUVF1TFljQjdYdTNBSGU1VU9nZ1p0WUJIWjA4VDNVSnNtWHZWLTUyaFF0YXFMQzB3MU9SNm1kZw?oc=5",
           "sterne": "⭐⭐"
@@ -158,7 +150,7 @@
       ]
     }
   ],
-  "generiert_um": "2026-12-14T23:44:12.922Z",
+  "generiert_um": "2026-12-16T01:40:57.631Z",
   "podcasts": [
     {
       "name": "Heise KI-Update",
@@ -172,9 +164,9 @@
     {
       "name": "Doppelgänger Tech Talk",
       "desc": "Glöckler & Klöckner · 2x pro Woche",
-      "episode": "Luft aus der Blase | Brockman statt Altman? | Nvidia: Willful Blindness #622",
-      "datum": "11.12.2026",
-      "dauer": "78 Min.",
+      "episode": "Amodei: Wir verstehen KI nicht | Doppelgänger-Bunker | Merchants of Regret #623",
+      "datum": "16.12.2026",
+      "dauer": "94 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/96/12/e1/9612e1f9-9bc2-a1d2-8b29-36d414b0f85e/mza_14362010053483303385.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/3vBAacJIGDEb7hBHgdYlw3"
     },
