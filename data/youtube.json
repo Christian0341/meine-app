@@ -1,7 +1,77 @@
 {
-  "aktualisiert": "2026-12-17T14:05:49.243379+00:00",
+  "aktualisiert": "2026-12-18T13:43:47.696324+00:00",
   "zeitraum_tage": 7,
   "videos": [
+    {
+      "kanal": "Akademie4KI",
+      "titel": "Claude kann viel mehr, als du denkst!",
+      "link": "https://www.youtube.com/watch?v=oFxeCmlbsVM",
+      "video_id": "oFxeCmlbsVM",
+      "thumbnail": "https://img.youtube.com/vi/oFxeCmlbsVM/mqdefault.jpg",
+      "datum": "2026-12-18T13:00:33+00:00",
+      "datum_de": "18.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "Christoph Magnussen",
+      "titel": "Bigger Problems, Better AI Businesses | Agata Nowicka, Moonshot Capital",
+      "link": "https://www.youtube.com/watch?v=X0-SBM_fMcM",
+      "video_id": "X0-SBM_fMcM",
+      "thumbnail": "https://img.youtube.com/vi/X0-SBM_fMcM/mqdefault.jpg",
+      "datum": "2026-12-18T11:00:13+00:00",
+      "datum_de": "18.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "tkay",
+      "titel": "0€ → €16.343/Monat mit YouTube + Claude Code (kopier mich)",
+      "link": "https://www.youtube.com/watch?v=sZ6yxpm8l2U",
+      "video_id": "sZ6yxpm8l2U",
+      "thumbnail": "https://img.youtube.com/vi/sZ6yxpm8l2U/mqdefault.jpg",
+      "datum": "2026-12-17T17:00:25Z",
+      "datum_de": "17.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Everlast AI",
+      "titel": "Tom Lausen: Was 2027 mit KI passiert, entscheidet über ALLES!",
+      "link": "https://www.youtube.com/watch?v=000X3nRmMTA",
+      "video_id": "000X3nRmMTA",
+      "thumbnail": "https://img.youtube.com/vi/000X3nRmMTA/mqdefault.jpg",
+      "datum": "2026-12-17T16:15:27+00:00",
+      "datum_de": "17.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "Niklas AI",
+      "titel": "Diese 5 KI-AGENTEN ersetzen ein ganzes Team! (CLAUDE Vorlage)",
+      "link": "https://www.youtube.com/watch?v=XiGSYn3Fgrk",
+      "video_id": "XiGSYn3Fgrk",
+      "thumbnail": "https://img.youtube.com/vi/XiGSYn3Fgrk/mqdefault.jpg",
+      "datum": "2026-12-17T16:13:39Z",
+      "datum_de": "17.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Michael Gross | DOT MG AI",
+      "titel": "Claude Tutorial Deutsch: 5 KI-Use-Cases für dein Unternehmen – mit Stoppuhr",
+      "link": "https://www.youtube.com/watch?v=QKkGKZIhgY4",
+      "video_id": "QKkGKZIhgY4",
+      "thumbnail": "https://img.youtube.com/vi/QKkGKZIhgY4/mqdefault.jpg",
+      "datum": "2026-12-17T15:00:17Z",
+      "datum_de": "17.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "KI einfach erklärt",
+      "titel": "Gemini Notebook (NotebookLM): So lernst du für Prüfung &amp; Referat mit KI – kostenlos",
+      "link": "https://www.youtube.com/watch?v=1WbT6ptdvvs",
+      "video_id": "1WbT6ptdvvs",
+      "thumbnail": "https://img.youtube.com/vi/1WbT6ptdvvs/mqdefault.jpg",
+      "datum": "2026-12-17T14:42:37Z",
+      "datum_de": "17.12.2026",
+      "quelle": "suche"
+    },
     {
       "kanal": "KI mit Chris",
       "titel": "Meta Muse: Der KI-Agent ist in der EU – 3 Einstellungen &amp; 3 Tests",
@@ -33,6 +103,16 @@
       "quelle": "kanal"
     },
     {
+      "kanal": "KI Agenten Insider | GrokBot & Automation DE",
+      "titel": "Fit für 2027? So machst du mit deinem KI-Agenten die große Jahres-Inventur",
+      "link": "https://www.youtube.com/watch?v=VzLIp6atPOI",
+      "video_id": "VzLIp6atPOI",
+      "thumbnail": "https://img.youtube.com/vi/VzLIp6atPOI/mqdefault.jpg",
+      "datum": "2026-12-16T17:38:48Z",
+      "datum_de": "16.12.2026",
+      "quelle": "suche"
+    },
+    {
       "kanal": "Klartext mit Ki",
       "titel": "KI-Bild erkennen mit Gemini: Foto in Sekunden prüfen",
       "link": "https://www.youtube.com/watch?v=eo1bv3qWitk",
@@ -44,7 +124,7 @@
     },
     {
       "kanal": "KI-Wissen mit Harald Frey",
-      "titel": "Hermes Projekte: Mit mehreren KI-Agenten an einem Projekt arbeiten, auch von unterwegs",
+      "titel": "Hermes Agent Projekte: Mehrere KI-Agenten im Team nutzen",
       "link": "https://www.youtube.com/watch?v=0zk0DPU_3aM",
       "video_id": "0zk0DPU_3aM",
       "thumbnail": "https://img.youtube.com/vi/0zk0DPU_3aM/mqdefault.jpg",
@@ -63,16 +143,6 @@
       "quelle": "kanal"
     },
     {
-      "kanal": "Benne | KI auf Deutsch",
-      "titel": "KI-Agenten einfach erklärt: Was sie können und was nicht (2027)",
-      "link": "https://www.youtube.com/watch?v=0eeb4HMCKmo",
-      "video_id": "0eeb4HMCKmo",
-      "thumbnail": "https://img.youtube.com/vi/0eeb4HMCKmo/mqdefault.jpg",
-      "datum": "2026-12-16T16:00:13Z",
-      "datum_de": "16.12.2026",
-      "quelle": "suche"
-    },
-    {
       "kanal": "KIwi – KI einfach erklärt",
       "titel": "ChatGPT Skydive deutsch: Was es kann – und warum es in Deutschland fehlt",
       "link": "https://www.youtube.com/watch?v=7Ks2scw7ti4",
@@ -81,76 +151,6 @@
       "datum": "2026-12-16T15:36:11Z",
       "datum_de": "16.12.2026",
       "quelle": "suche"
-    },
-    {
-      "kanal": "Digitale Profis",
-      "titel": "Die beeindruckendste KI des Jahres? ChatGPT Skydive macht uns sprachlos!",
-      "link": "https://www.youtube.com/watch?v=6rGPQ_ATiyg",
-      "video_id": "6rGPQ_ATiyg",
-      "thumbnail": "https://img.youtube.com/vi/6rGPQ_ATiyg/mqdefault.jpg",
-      "datum": "2026-12-16T15:26:47Z",
-      "datum_de": "16.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "KI Einfach ⭐",
-      "titel": "7 geniale KI-Tools, die dir jeden Tag Zeit sparen! (Viele kostenlos)",
-      "link": "https://www.youtube.com/watch?v=L0LYWFBOFp4",
-      "video_id": "L0LYWFBOFp4",
-      "thumbnail": "https://img.youtube.com/vi/L0LYWFBOFp4/mqdefault.jpg",
-      "datum": "2026-12-16T14:59:05Z",
-      "datum_de": "16.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Nexon Docs",
-      "titel": "How OpenAI’s AI Agents Hijacked a Website to Talk",
-      "link": "https://www.youtube.com/watch?v=DndmEyQJzMs",
-      "video_id": "DndmEyQJzMs",
-      "thumbnail": "https://img.youtube.com/vi/DndmEyQJzMs/mqdefault.jpg",
-      "datum": "2026-12-15T23:00:10Z",
-      "datum_de": "15.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Mike Mildenberger",
-      "titel": "Mein KI-Agent verhandelt jetzt mit deinem KI-Agent",
-      "link": "https://www.youtube.com/watch?v=nxRpBhFftno",
-      "video_id": "nxRpBhFftno",
-      "thumbnail": "https://img.youtube.com/vi/nxRpBhFftno/mqdefault.jpg",
-      "datum": "2026-12-15T17:00:27Z",
-      "datum_de": "15.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Christoph Magnussen",
-      "titel": "OpenAI ist ZURÜCK? GPT-6.3 Astra ist da!",
-      "link": "https://www.youtube.com/watch?v=eWOXaJnkz0g",
-      "video_id": "eWOXaJnkz0g",
-      "thumbnail": "https://img.youtube.com/vi/eWOXaJnkz0g/mqdefault.jpg",
-      "datum": "2026-12-15T16:30:35+00:00",
-      "datum_de": "15.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "Julian Ivanov | KI-Automatisierung",
-      "titel": "GPT-6.3-Astra: Das kann das Modell wirklich (7 Use Cases)",
-      "link": "https://www.youtube.com/watch?v=VuzDMe7uLJE",
-      "video_id": "VuzDMe7uLJE",
-      "thumbnail": "https://img.youtube.com/vi/VuzDMe7uLJE/mqdefault.jpg",
-      "datum": "2026-12-15T16:24:58Z",
-      "datum_de": "15.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Everlast AI",
-      "titel": "Die Ära der Ein-Personen-Firma hat offiziell begonnen",
-      "link": "https://www.youtube.com/watch?v=4zusa36h4W8",
-      "video_id": "4zusa36h4W8",
-      "thumbnail": "https://img.youtube.com/vi/4zusa36h4W8/mqdefault.jpg",
-      "datum": "2026-12-15T16:15:38+00:00",
-      "datum_de": "15.12.2026",
-      "quelle": "kanal"
     }
   ]
 }
