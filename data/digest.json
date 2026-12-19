@@ -1,7 +1,7 @@
 {
-  "datum": "Donnerstag, 17. Dezember 2026",
-  "datumISO": "2026-12-17",
-  "tagesthema": "Massenhafte KI-Automatisierung und neue Agenten-Tools treffen auf koordinierte Klagen von US-Bundesstaaten und strenge EU-Regulierungsinitiativen.",
+  "datum": "Samstag, 19. Dezember 2026",
+  "datumISO": "2026-12-19",
+  "tagesthema": "Rechtlicher Druck auf Tech-Giganten wächst, während OpenAI und Google mit neuen multimodalen Modellen und Agenten nachlegen.",
   "kategorien": [
     {
       "emoji": "🚀",
@@ -9,28 +9,20 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "OpenAI Skydive: ChatGPT übernimmt die Kontrolle über den Computer",
-          "zusammenfassung": "OpenAI hat ein neues System namens 'Skydive' vorgestellt, bei dem ChatGPT direkt die Kontrolle über den Computer des Nutzers übernimmt. Laut ersten Berichten schafft die KI dabei 1,6 Stunden menschliche PC-Arbeit in nur zwei Minuten.",
-          "einordnung": "Ein massiver Schritt hin zu autonomen Agenten, die komplexe Workflows komplett eigenständig am Desktop ausführen.",
-          "quelle": "FAZ",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZlFhZHFsSXgySWE0XzZpRFRRRzhkN2g3MGQ5RWVUV01BTXMwdUVDbUhIWlVYTVY4dXM1VldXdWV3SE1YcVNmUkxaQmk4V19SWlNfaEFlOGVhUElsMmk4bVBYcURoSkpXeWR3S3NEUkVrWmhJVUFJMzQ3clpsbEozRGxnOEhlcTBweVc4UV9hRWM3QVJzUEpyUHk4NTB1Y3FWS2lpajdjODhLU0dKTGU2OHFHWUsyb1I5SUc0eEo4YmRtOXV1bTg2MHAyeXNmU0lfYThZcWYxSFpORkVBR3FNNnV6TThrVlB6aFZnSA?oc=5",
+          "titel": "Wir stellen GPT-Live-1.2-Modell mit Vollduplex-Video vor",
+          "zusammenfassung": "OpenAI hat GPT-Live-1.2 vorgestellt und bringt damit gleichzeitiges Sehen, Hören und Sprechen in Echtzeit. Das Modell ermöglicht flüssige Interaktionen über Vollduplex-Video.",
+          "einordnung": "",
+          "quelle": "OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NYXBTd3R5V01BcjBKZFdoY3F0MUhwcGdjNnZTTFUxQmR0ZkhiTGhKaDVYSk45WVp6b3FiaDl6S09WS3Vwb3B6UHI1YnE2MTl5dEdCNHVwRC1VSHpyOFNEeV9kck5SUE0?oc=5",
           "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "Neuer Gemini Agent: Google-KI loggt sich für euch ein, bezahlt und telefoniert",
-          "zusammenfassung": "Google bringt einen neuen Gemini-Agenten auf den Markt, der tief in den Alltag eingreift. Die KI kann sich eigenständig in Dienste einloggen, Zahlungen abwickeln und sogar Telefonate für den Nutzer führen.",
-          "einordnung": "Die Verlagerung von reinem Chat hin zu aktiven, transaktionsfähigen Alltagsagenten nimmt rasant Fahrt auf.",
-          "quelle": "connect.de",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTTJtOXF2eGdWVEtWZjZ3SUJuSG9QemJZbUNTRHFfTHFZV1A0SWdxU2l0aGlvazBzdEg4djR2QXZkQ05SOEpjRHl1MG5rS29ZcW9XM1hxcmZsSHpFSzlpM2dJTVhqRVNVZVFGZGJIRGgwTkFVdmFmeFRKWW9teFVjTWtaUzhrZEY3b1VfNTlkUU1jRTR4SVNaSEREaTZoOHhVR3lzcFlTRWNzbTQ?oc=5",
+          "titel": "Google startet neues KI-Modell Gemini Helium und Titanium",
+          "zusammenfassung": "Google bringt mit Gemini Helium ein schnelles Arbeits- und Agentenmodell auf den Markt, das ältere Versionen ersetzt. Parallel soll Gemini Titanium neue Maßstäbe im Bereich Security setzen.",
+          "einordnung": "",
+          "quelle": "The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSDNwb2NGdUZuaks1S0tJX2k5UHNxTl8xQ1dFVzRuR3BTQjBGMWRpeWU2dmdwdWZMQzF2U3VpZy11UzVZeW15LVJkUWxKU1BfTGk0cklJT3piMDZKX2dULVB2c3JRc1JmdDFLQnVMWlBJZms0Q0d6NW1zeERZbXVzYVJacFJyOGcyV3Z4Q1pYVHRNWVdQeWZWbWFqWE0zdjZMYmc4Z2VQeXNFT3dO?oc=5",
           "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "So errät ChatGPT 6.3 Astra womöglich deine Smartphone-Pin",
-          "zusammenfassung": "Ein neuer Bericht zeigt, wie fortgeschrittene Modelle wie ChatGPT 6.3 Astra durch spezifische Kontextanalysen und Mustererkennung in der Lage sein könnten, Smartphone-PINs zu erraten.",
-          "einordnung": "Wirft ernsthafte Fragen bezüglich der Cybersicherheit und des Datenschutzes bei hochgradig personalisierten KI-Systemen auf.",
-          "quelle": "t3n",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ub3owd0ZDY1NjT3QwYWIwN1pUNUpXVGhDWWp4blJ2SmxDbm5sZ2tXb1M2Y1hiVVJaVUpIaU1sWDI5MHNLakVzQzR3UnlZUXp5RzNUUWxlQjQyVFBvTk5PUHJSdy1GMFg1ODlkdEpaQ2JMU0RpZlNBdg?oc=5",
-          "sterne": "⭐⭐"
         }
       ]
     },
@@ -40,28 +32,20 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "US-Staaten verklagen OpenAI, Anthropic und Co.",
-          "zusammenfassung": "Mehrere US-Bundesstaaten haben gemeinsam eine Klage gegen führende KI-Unternehmen wie OpenAI und Anthropic eingereicht. Im Fokus stehen dabei unter anderem urheberrechtliche Bedenken und der Umgang mit Daten.",
-          "einordnung": "Eine juristische Eskalation auf US-Ebene, die den Druck von regulatorischer Seite weiter erhöht.",
-          "quelle": "Manager Magazin",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVVhoTGpfWWhSMWRMV3VmY01nV0d6Sk5Ebi1mdWRDc1NQLTlPa3FBNzhwY2Vua1NVZTBjc3RsaEtyWDVNLXU0UWQ5Y1JFbXNlMWpNN2psUS05YlJoZ3pNc2FsZmM0ZW01MThQZkFlODZCRm9GaldsZXRJTVZIRGdXcEJxc1BZSDRlb1hwRm9lT0xCOElpcno1UnNoYlBSRFMxc3U0NGFab3h1VVVJSUZDaW5EUmRqSDFxU3ZpdjRfbEFrQ2NmUEtoZXZ2dE03Vk8yMzRmWjZySWNxNkZLRnBTaTRSQVFsNnM4dndn?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "Anthropic steht in der Kritik: Claude-Nutzende berichten über plötzliche Sperrungen",
-          "zusammenfassung": "Zahlreiche Anwender des KI-Modells Claude von Anthropic klagen über plötzliche und unangekündigte Kontosperrungen. Die genauen Hintergründe und automatisierten Filtermechanismen sorgen für Verunsicherung in der Community.",
-          "einordnung": "Zeigt die Schattenseiten automatisierter Moderations- und Sicherheitsvorgaben bei kommerziellen KI-Anbietern.",
-          "quelle": "Yahoo! Finanzen Deutschland",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa3JyX3B4b3VZSjd6TVU0dzB3a3FVWUV0STRtbUgyRkJPWWl1alZvbm10QjhWeDlPU0s2eEZIWFdDU0dFbElRQ0ZtQ3hsMndsZzl0RXN4SnlPc1dYXzNoakRlSHUxMXc4VnczbWM1WmtEcTdKRUhqUFYxaGlyWWVXeHFaN3RSNVBWUjJUc09EMlo2ZG5yMXd5cVR3?oc=5",
+          "titel": "Anthropic schränkt KI-Forschung mit Sprachmodell Claude ein",
+          "zusammenfassung": "Anthropic bremst gezielt Teile seiner KI-Forschung rund um das Sprachmodell Claude ein. Hintergrund sind Überlegungen zu neuen Sicherheitsvorkehrungen und ethischen Fragen im Umgang mit fortgeschrittenen Systemen.",
+          "einordnung": "",
+          "quelle": "DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0hVX1hWb3I3OVRpTlhKVEo3X2dWckFNQklpbEtNMTVhZ2k2dFlZLXdyTjY2V2dOT2pzdGZQS3g3U0VSRVJKWGtJdTh4bTc4aEpoblhVUEhvSkl0T3VYZ01RNURWRWwxTm5YbFBwbWN3VkFaZGZTZDNzVUFJNkwzNTBpMEJXVHVVazBJUGFlR1BJZ2NWRjlB?oc=5",
           "sterne": "⭐⭐"
         },
         {
-          "titel": "Anthropic-Mitgründer sieht Beginn der KI-Singularität – Fachleute sind skeptisch",
-          "zusammenfassung": "Ein Mitgründer von Anthropic hat geäußert, dass wir möglicherweise am Beginn der KI-Singularität stehen. Externe Fachleute und Forscher zeigen sich von dieser Einschätzung jedoch skeptisch.",
-          "einordnung": "Die Debatte über die Überschätzung oder realistische Einschätzung aktueller AI-Fortschritte erhält neuen Zündstoff.",
-          "quelle": "t3n",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0dG8xMzhVRzhMbm0zWDR0c01SUGNuQlMyYkFvc3BuR1NXNlNyUkRySkFRVDMtUFR2V00tbHgtRlBna3N2cXhYUGJ1Ym5Wa0ZOOFo2d2ZGNldPVGhyLTFxeHRMQm80UGFGQnJwRjlFLXMtM2NVRHc?oc=5",
-          "sterne": "⭐⭐"
+          "titel": "Gehalt und eigenes Bankkonto für KI? Anthropic diskutiert über Rechte für Chatbots",
+          "zusammenfassung": ",Anthropic führt interne Debatten über weitergehende Rechte für Chatbots, darunter hypothetische Szenarien wie eigene Bankkonten oder eine Form von Vergütung für KI-Systeme. Dies wirft grundlegende Fragen über den Status künstlicher Intelligenz auf.",
+          "einordnung": "",
+          "quelle": "Berliner Zeitung",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUS1aT0VES0tINGd1cEkwRmpENmoxRk9rV2N4VjdZSHZCMUkycWdaVkI2bXFBMDN1bDBkTVZENWx2NGx0RkxFUmRxRlFWZXZJRTdQaDlkbzJSZ1UyNjRQVVFicmJCTG5nQkFfVk4zZVpZc0F3aHJpTW9PdWhOQUlzWEdPQjZxQ0tfMHcwV3ZWRFdjcUkxTXNkT0pGQm1YU2tQSlFSYw?oc=5",
+          "sterne": "⭐"
         }
       ]
     },
@@ -71,19 +55,19 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Die EU schlägt ein Verbot des Einsatzes von KI zur Entlassung oder Disziplinierung von Mitarbeitern vor",
-          "zusammenfassung": "Die Europäische Union plant im Rahmen ihrer KI-Gesetzgebung ein striktes Verbot, künstliche Intelligenz für arbeitsrechtliche Härtefälle wie Entlassungen oder Disziplinarmaßnahmen zu nutzen.",
-          "einordnung": "Ein starker Schutzschild für Arbeitnehmer gegen automatisierte und intransparente HR-Entscheidungen.",
-          "quelle": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWV82TXRiSGVrZFFSTFBILVd2TTBiVnZ3cnloT0h2NXB5Ul95TmlQLW9hV0dNenB1dVpiMWJ1VDhwR1ZIWGx3QjQzWWRWS1RCSjZqWWlzWU1RbEx1Y3NEXzhYVFZvMmJ1SU5tMWdwU3h0STRPQ3I4THRxZ1ZDMXFIeFlKZWZndUNhVFE?oc=5",
+          "titel": "US-Bundesstaaten verklagen OpenAI, Anthropic & Co.",
+          "zusammenfassung": "Mehrere US-Bundesstaaten haben eine Klage gegen führende KI-Schwergewichte wie OpenAI und Anthropic eingereicht. Sie fordern strengere Sicherheitsvorkehrungen und eine stärkere Regulierung der Unternehmen.",
+          "einordnung": "",
+          "quelle": "FAZ",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFlBdkhLTlJBY2ExNXFLU1d2OVVHMjhCdVJnN0M4MkptRmlaX1FoUjNXSGVsVmIxcTMtOVlJcWtnZ3pMb3hNTlRhUk1UVVotUGRNVmFFVm9UX3pVbDNnQU1hVzhzYVF4Njd1aXNJSWFVbFJOYkZHWklkZTF5VTlzZ1pIdWVqZllSbE9oOXVLMnhPdWlKV3RtSVlOUUt2WjZKVFNwNWNKTHBySWR4NmJEU3Fn?oc=5",
           "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "VDMA-Tagung ‚KI-Regulierung im Maschinenbau‘",
-          "zusammenfassung": "Der VDMA widmet eine Fachkonferenz den spezifischen Herausforderungen der KI-Regulierung im traditionellen Maschinenbau. Dabei geht es vor allem um Konformität, Maschinensicherheit und den EU AI Act.",
-          "einordnung": "Verdeutlicht, wie stark klassische Industriezweige sich mit den neuen rechtlichen KI-Vorgaben auseinandersetzen müssen.",
-          "quelle": "inVISION | Bildverarbeitung",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWTdfZEJZR2NMZWFHRkttR3FoSWFuTWxzdTZ6T3BnV2dRaEJoZU1QcFdGeUZhQURIQ1R3ZVgxTU1jRlVkVTI2anowYVAtelJKOU1XSWhlYVdJZjVkUkVlYnNvZ0JvUTVfR1IySkdLWFdtWDMza0V3Q25oSzFPNDh6ODNRNC1kdjlBR3lJakw3aXRHTkRHS3BR?oc=5",
+          "titel": "EU AI Act ausgebremst? Warum Europas KI-Gesetz ins Stocken gerät",
+          "zusammenfassung": "Die Umsetzung des EU AI Acts gerät zunehmend unter Druck, da Branchenverbände und Mitgliedstaaten über die konkrete Ausgestaltung und bürokratische Hürden streiten.",
+          "einordnung": "",
+          "quelle": "Deutschlandfunk",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Idjl1SFhKemNNd2YwMGpFTlo4TXRMZF9XMkJSSjRHOGJWS2NpTFJSNUc3SnVGNmRDQTF4cjFORUFKT3FlUHRydXNOcGlzOS1sQWVsUkRScWxvWTFNQWdqT2ZxTHJYc1ZaQkhxY0VtVF9QcEI0VDhtOEtn?oc=5",
           "sterne": "⭐⭐"
         }
       ]
@@ -94,96 +78,72 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "KI soll Fehler oder Betrug in Hunderten Studien aufgedeckt haben - auch Nobelpreisträger betroffen",
-          "zusammenfassung": "Mithilfe von KI-gestützten Analyseverfahren wurden in Hunderten wissenschaftlichen Publikationen Fehler oder Betrugsfälle aufgedeckt. Von den Enthüllungen sind sogar Arbeiten von Nobelpreisträgern betroffen.",
-          "einordnung": "Ein gewaltiger Weckruf für die akademische Welt, die Integrität von Forschungsergebnissen rigoroser zu überprüfen.",
-          "quelle": "Spiegel",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPV2xuUTBGZ3Z3SG0wTFVYckN1VGswd0JSU3A4LUVrQVRsdzMwcmx4THBKdU5OLWY5d1pkbzQ4Y0E4YlJGMGNLeHpHVmJWNE5sa3A4QzVaQUV3T2RCeUY1V1VvRUh0Vy1qVVRyckZfUkt0dDhZLTRnWG00YzZWS2pNQ00tXzQ1VERGNVVsV2dQX0Jld01hYU1wZE5EcjhSOVNrSExoLWsyQ01zdGZWTHVwT0IzVDYwQkE2dTNWell5UkZWV2N1VUtOWHRUSXBzRVdSMWFPZGQxR0s1VmlLNkYwZklKMnJfNmVCdkY3eXFaS1BFbzc4MXJveXJCdmFNYkktaFAwVV8wOXFYZE0?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "Videocodec-gesteuerte trainingsfreie Token-Komprimierung für Video-Large-Language-Models",
-          "zusammenfassung": "Ein neues Research-Paper stellt eine Methode vor, wie die Token-Menge bei Video-LLMs durch den Einsatz klassischer Videocodecs effizient und ohne zusätzliches Training komprimiert werden kann.",
-          "einordnung": "Löst ein zentrales Effizienzproblem bei der Verarbeitung riesiger Video-Datenmengen in multimodalen KIs.",
-          "quelle": "alphaXiv",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SUEQ5WkoxemdhSFI2RERDZTBhLWhHOUNTOV9YQmRLSmNaYktZU3oyOTJRMlhUQzZCUUlfMGs4d3BybVlMdGpDSW8zY0NxcVAwY3AtMw?oc=5",
-          "sterne": "⭐⭐"
-        }
-      ]
-    },
-    {
-      "emoji": "🛡️",
-      "titel": "KI & Cybersecurity",
-      "fest": false,
-      "artikel": [
-        {
-          "titel": "Gemini Titanium: Googles neue Cyber-KI findet 140 unbekannte Chromium-Lücken",
-          "zusammenfassung": "Google hat mit 'Gemini Titanium' eine neue Security-KI vorgestellt, die im Test gleich 140 bisher unbekannte Sicherheitslücken im Chromium-Browser aufgespürt hat.",
-          "einordnung": "Ein beeindruckender Beleg dafür, wie mächtig spezialisierte KI-Systeme beim proaktiven Aufspüren von Software-Schwachstellen sind.",
-          "quelle": "heise online",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMGk3QXpEMXJBQ18yTmxjazJkTTc0T2FPbWowQkxkblZ1dDJQY3hPaTZ4QnZRWjRqdmtJMm5ReXhaTU9UNTVpUXI0ekNWNmw0VWVraXFfd2VxelpjUWY0RFFnMHZHX1duS1ZSWk9KVDRZcXI5UGp1VTIxSTVUMVZuaHVjSlItbFJwZ2lGemF3aVpkN3BhdF9Lc2xNWHpRemVqc29YNlp5UUgwejhlaVU5bWtZMGhlaTQ?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "Gemini Titanium: Googles neue Security-KI soll Astra und Fable schlagen",
-          "zusammenfassung": "Im direkten Technologievergleich soll Googles Gemini Titanium in Sachen Cybersicherheit und Leistungsfähigkeit etablierte Modelle wie Astra und Fable übertreffen.",
-          "einordnung": "Der Wettlauf unter den Tech-Giganten im Bereich spezialisierter Sicherheits- und Agenten-KIs spitzt sich weiter zu.",
-          "quelle": "Golem.de",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUFNSEZ5cllVc2N1SGE3NV83anRaV2FwMXJvOExmUjg3aFZRQnN2Yy1LM3RLVzhjVWJ4UTA4TE9fdEtXeFpkSUp4MXp3VVVrbzkwTzNCRnJNdF91NjR6RWoyVkI1eFZ1blhWaUdkclE5Y1I5YTVhaS1GMTRTN0xtT3I3dG5KN0xuTEVZaXZWeWxtc0VrdmFRNEJrWVVVbzlYWmY2cHdNQ0ZzNlV6ZVJJbmctaw?oc=5",
-          "sterne": "⭐⭐"
-        }
-      ]
-    },
-    {
-      "emoji": "💼",
-      "titel": "KI & Arbeit",
-      "fest": false,
-      "artikel": [
-        {
-          "titel": "KI hat laut Anthropic weiter keine Auswirkungen auf US-Arbeitslosigkeit",
-          "zusammenfassung": "Eine Untersuchung von Anthropic kommt zu dem Ergebnis, dass generative KI trotz enormer Produktivitätssteigerungen bislang weiterhin keine messbaren negativen Auswirkungen auf die US-Arbeitslosigkeit hat.",
-          "einordnung": "Ein wichtiges Gegenargument zu Untergangsszenarien rund um massenhaften Jobabbau durch Künstliche Intelligenz.",
-          "quelle": "The Decoder",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaGNSX05LZ3Q1NEQ5TUpFV2x4ZTJmTFJId3RPV0toUXVXNVpzSUZfVmRWTXJLcTRDcDZIQ0wxMmlEYWV3RS1KNHZYLWpodlIxR1VnREtZNFlzeVl3YkZmYnd3NEZmZEZZSVlLbmjFRVhOQzhieUJDSXB2NFBmeHpMc2l6WWVnc255TWx1TUpXWHpVRUc3aG9QZ2dRMA?oc=5",
-          "sterne": "⭐⭐"
-        },
-        {
           "titel": "LLM vs. SLM: Wann KI-Modelle Guardrails brauchen",
-          "zusammenfassung": "Der Fachbeitrag beleuchtet die Unterschiede zwischen großen Sprachmodellen (LLMs) und kleineren Modellen (SLMs) und analysiert, in welchen Szenarien spezifische Leitplanken (Guardrails) im Unternehmenskontext unerlässlich sind.",
-          "einordnung": "Hilfreiche architektonische Einordnung für Firmen, die KI sicher und kontrolliert in betriebliche Abläufe integrieren wollen.",
+          "zusammenfassung": "Eine Untersuchung beleuchtet die Unterschiede zwischen großen Sprachmodellen (LLMs) und kleineren Modellen (SLMs) und zeigt auf, wie wichtig effektive Guardrails für den sicheren Einsatz sind.",
+          "einordnung": "",
           "quelle": "it-daily.net",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QLTJOXzlLRXFkYnREMlpKUkI2WHZzYWdWN2dFT2pZeW1lTHZoOHdYS2dtM2NqY0Z2YnRGMExQLTVxRk1tcUwyZWRxLS1LVGlvckktWk5xaEV6cXpWNlZuLU56YnNfVzV4eEZrTVlhUTVveVVXeFRXRzhB?oc=5",
-          "sterne": "⭐"
+          "sterne": "⭐⭐"
+        }
+      ]
+    },
+    {
+      "emoji": "🔒",
+      "titel": "Datenschutz & Sicherheit",
+      "fest": false,
+      "artikel": [
+        {
+          "titel": "Das passiert mit allen Informationen, die man Muse, dots und ChatGPT gibt",
+          "zusammenfassung": "Ein ausführlicher Blick von heise online beleuchtet, wie verschiedene KI-Dienste mit Nutzerdaten umgehen, welche Informationen für das Training verwendet werden und wie der Datenschutz gewährleistet ist.",
+          "einordnung": "",
+          "quelle": "heise online",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQjRST3djakx4cWltTnBkSmJxUEVTN2FjNU4wS2ltSEZ2V0xTZFk5aUtqajZlQWpaNDBuYy13NWtvcHJEREUzOEUzeVRpMktOLUZfQ0VjNG1qa05mNDRiUlFBaktmcHdKYVRDTVdBQjBDMjVhOVkxM09XcjdoNWpDdkE2d3MzVGlqUktqOWtPRm5Tck5LT002Xy1mSXhfWEoyREF6dERncGZiR2IzT0Y5VA?oc=5",
+          "sterne": "⭐⭐⭐"
+        }
+      ]
+    },
+    {
+      "emoji": "⚙️",
+      "titel": "Industrie & Wirtschaft",
+      "fest": false,
+      "artikel": [
+        {
+          "titel": "VDMA-Tagung ‚KI-Regulierung im Maschinenbau‘",
+          "zusammenfassung": "Der Maschinenbau setzt sich im Rahmen einer VDMA-Tagung intensiv mit den neuen regulatorischen Anforderungen für KI-Anwendungen in der industriellen Produktion auseinander.",
+          "einordnung": "",
+          "quelle": "inVISION | Bildverarbeitung",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWTdfZEJZR2NMZWFHRkttR3FoSWFuTWxzdTZ6T3BnV2dRaEJoZU1QcFdGeUZhQURIQ1R3ZVgxTU1jRlVkVTI2anowYVAtelJKOU1XSWhlYVdJZjVkUkVlYnNvZ0JvUTVfR1IySkdLWFdtWDMza0V3Q25oSzFPNDh6ODNRNC1kdjlBR3lJakw3aXRHTkRHS3BR?oc=5",
+          "sterne": "⭐⭐"
         }
       ]
     }
   ],
-  "generiert_um": "2026-12-17T11:59:48.281Z",
+  "generiert_um": "2026-12-19T11:09:48.456Z",
   "podcasts": [
     {
       "name": "Heise KI-Update",
       "desc": "Mo, Mi, Fr · mit The Decoder",
-      "episode": "KI-Update kompakt: Gesundheits-KI, Skydive, College-Agent, Bücher für KI",
-      "datum": "16.12.2026",
-      "dauer": "21 Min.",
+      "episode": "KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice",
+      "datum": "18.12.2026",
+      "dauer": "38 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/f1/22/9bf12286-42a8-2765-8a9d-91a07df6b535/mza_1407979254960059607.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/1rm6gMybQWnHePvY2eCpzp"
     },
     {
       "name": "Doppelgänger Tech Talk",
       "desc": "Glöckler & Klöckner · 2x pro Woche",
-      "episode": "Amodei: Wir verstehen KI nicht | Doppelgänger-Bunker | Merchants of Regret #623",
-      "datum": "16.12.2026",
-      "dauer": "94 Min.",
+      "episode": "Compute now, pay later: Amazon zahlt Nvidia erst in 1 Jahr #624",
+      "datum": "18.12.2026",
+      "dauer": "87 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/96/12/e1/9612e1f9-9bc2-a1d2-8b29-36d414b0f85e/mza_14362010053483303385.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/3vBAacJIGDEb7hBHgdYlw3"
     },
     {
       "name": "OMR Podcast",
       "desc": "Philipp Westermeyer · Tech & Business",
-      "episode": "Max Viessmann über den 12-Mrd.-Verkauf, FC Bayern & seine KI-Wetten",
-      "datum": "16.12.2026",
-      "dauer": "78 Min.",
+      "episode": "Winners & Losers: Nazi-Datenbanken, rauchende Techies und Co.",
+      "datum": "18.12.2026",
+      "dauer": "19 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/05/26/e1052677-7242-8dee-615d-47e244e4975c/mza_612793993452847160.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/4rION5Qm2nPvDbzIB1wUiH"
     },
