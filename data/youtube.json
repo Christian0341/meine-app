@@ -1,7 +1,57 @@
 {
-  "aktualisiert": "2026-12-18T13:43:47.696324+00:00",
+  "aktualisiert": "2026-12-19T13:02:21.634993+00:00",
   "zeitraum_tage": 7,
   "videos": [
+    {
+      "kanal": "Alireza Automate",
+      "titel": "n8n + Ollama: 3 Automatisierungen für 0 Euro im Monat",
+      "link": "https://www.youtube.com/watch?v=E4mBAG6ZwRw",
+      "video_id": "E4mBAG6ZwRw",
+      "thumbnail": "https://img.youtube.com/vi/E4mBAG6ZwRw/mqdefault.jpg",
+      "datum": "2026-12-19T12:04:37Z",
+      "datum_de": "19.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Christoph Magnussen",
+      "titel": "Anthropic lässt 43.000 KI-Agents gleichzeitig laufen 🤖",
+      "link": "https://www.youtube.com/shorts/9rESpe-4zsI",
+      "video_id": "9rESpe-4zsI",
+      "thumbnail": "https://img.youtube.com/vi/9rESpe-4zsI/mqdefault.jpg",
+      "datum": "2026-12-19T09:04:38+00:00",
+      "datum_de": "19.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "KI Radar",
+      "titel": "Gemini Canvas Update ist VERRÜCKT!",
+      "link": "https://www.youtube.com/watch?v=I06lolJzefc",
+      "video_id": "I06lolJzefc",
+      "thumbnail": "https://img.youtube.com/vi/I06lolJzefc/mqdefault.jpg",
+      "datum": "2026-12-19T06:21:24Z",
+      "datum_de": "19.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "AiErfolg - KI & Online Marketing meistern",
+      "titel": "Neu: Claude Widgets sind da (für Dein Handy)!",
+      "link": "https://www.youtube.com/watch?v=6wEdaeVTQY4",
+      "video_id": "6wEdaeVTQY4",
+      "thumbnail": "https://img.youtube.com/vi/6wEdaeVTQY4/mqdefault.jpg",
+      "datum": "2026-12-18T14:57:11Z",
+      "datum_de": "18.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Morpheus Tutorials",
+      "titel": "Ich habe hierdurch SO viel über Abhängigkeiten gelernt",
+      "link": "https://www.youtube.com/watch?v=mveq-bxBk5Q",
+      "video_id": "mveq-bxBk5Q",
+      "thumbnail": "https://img.youtube.com/vi/mveq-bxBk5Q/mqdefault.jpg",
+      "datum": "2026-12-18T14:00:09+00:00",
+      "datum_de": "18.12.2026",
+      "quelle": "kanal"
+    },
     {
       "kanal": "Akademie4KI",
       "titel": "Claude kann viel mehr, als du denkst!",
@@ -11,6 +61,16 @@
       "datum": "2026-12-18T13:00:33+00:00",
       "datum_de": "18.12.2026",
       "quelle": "kanal"
+    },
+    {
+      "kanal": "ZELDOgiq",
+      "titel": "Claude kann jetzt hören, Gemini Duplex, Kling 4.5 im Test! KI News!",
+      "link": "https://www.youtube.com/watch?v=nsgUaZpz5YY",
+      "video_id": "nsgUaZpz5YY",
+      "thumbnail": "https://img.youtube.com/vi/nsgUaZpz5YY/mqdefault.jpg",
+      "datum": "2026-12-18T11:55:23Z",
+      "datum_de": "18.12.2026",
+      "quelle": "suche"
     },
     {
       "kanal": "Christoph Magnussen",
@@ -23,12 +83,32 @@
       "quelle": "kanal"
     },
     {
+      "kanal": "Sven Schnurr",
+      "titel": "ChatGPT Dots: Dieser Assistent meldet sich von selbst!",
+      "link": "https://www.youtube.com/watch?v=NseNoIdAbgw",
+      "video_id": "NseNoIdAbgw",
+      "thumbnail": "https://img.youtube.com/vi/NseNoIdAbgw/mqdefault.jpg",
+      "datum": "2026-12-17T17:00:34Z",
+      "datum_de": "17.12.2026",
+      "quelle": "suche"
+    },
+    {
       "kanal": "tkay",
-      "titel": "0€ → €16.343/Monat mit YouTube + Claude Code (kopier mich)",
+      "titel": "YouTube + Claude Code = 16.343€/Monat (kopier mich)",
       "link": "https://www.youtube.com/watch?v=sZ6yxpm8l2U",
       "video_id": "sZ6yxpm8l2U",
       "thumbnail": "https://img.youtube.com/vi/sZ6yxpm8l2U/mqdefault.jpg",
       "datum": "2026-12-17T17:00:25Z",
+      "datum_de": "17.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Unfairer Vorteil | KI",
+      "titel": "Bau mit Claude ein Second Brain, das sich selbst verbessert (Karpathys Methode)",
+      "link": "https://www.youtube.com/watch?v=RWXO6fNc8aI",
+      "video_id": "RWXO6fNc8aI",
+      "thumbnail": "https://img.youtube.com/vi/RWXO6fNc8aI/mqdefault.jpg",
+      "datum": "2026-12-17T16:19:10Z",
       "datum_de": "17.12.2026",
       "quelle": "suche"
     },
@@ -70,86 +150,6 @@
       "thumbnail": "https://img.youtube.com/vi/1WbT6ptdvvs/mqdefault.jpg",
       "datum": "2026-12-17T14:42:37Z",
       "datum_de": "17.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "KI mit Chris",
-      "titel": "Meta Muse: Der KI-Agent ist in der EU – 3 Einstellungen &amp; 3 Tests",
-      "link": "https://www.youtube.com/watch?v=u-biMqTicpY",
-      "video_id": "u-biMqTicpY",
-      "thumbnail": "https://img.youtube.com/vi/u-biMqTicpY/mqdefault.jpg",
-      "datum": "2026-12-17T13:17:32Z",
-      "datum_de": "17.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "RoboTalk AI",
-      "titel": "Meta Muse ist jetzt in der EU — Kostenloser KI-Agent, der wirklich arbeitet",
-      "link": "https://www.youtube.com/watch?v=uUyVRx5kJTs",
-      "video_id": "uUyVRx5kJTs",
-      "thumbnail": "https://img.youtube.com/vi/uUyVRx5kJTs/mqdefault.jpg",
-      "datum": "2026-12-16T23:46:28Z",
-      "datum_de": "16.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Morpheus Tutorials",
-      "titel": "Ich glaube, ich brauche neue Benchmarks …",
-      "link": "https://www.youtube.com/watch?v=YShskwDXX9s",
-      "video_id": "YShskwDXX9s",
-      "thumbnail": "https://img.youtube.com/vi/YShskwDXX9s/mqdefault.jpg",
-      "datum": "2026-12-16T22:17:02+00:00",
-      "datum_de": "16.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "KI Agenten Insider | GrokBot & Automation DE",
-      "titel": "Fit für 2027? So machst du mit deinem KI-Agenten die große Jahres-Inventur",
-      "link": "https://www.youtube.com/watch?v=VzLIp6atPOI",
-      "video_id": "VzLIp6atPOI",
-      "thumbnail": "https://img.youtube.com/vi/VzLIp6atPOI/mqdefault.jpg",
-      "datum": "2026-12-16T17:38:48Z",
-      "datum_de": "16.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Klartext mit Ki",
-      "titel": "KI-Bild erkennen mit Gemini: Foto in Sekunden prüfen",
-      "link": "https://www.youtube.com/watch?v=eo1bv3qWitk",
-      "video_id": "eo1bv3qWitk",
-      "thumbnail": "https://img.youtube.com/vi/eo1bv3qWitk/mqdefault.jpg",
-      "datum": "2026-12-16T17:00:20Z",
-      "datum_de": "16.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "KI-Wissen mit Harald Frey",
-      "titel": "Hermes Agent Projekte: Mehrere KI-Agenten im Team nutzen",
-      "link": "https://www.youtube.com/watch?v=0zk0DPU_3aM",
-      "video_id": "0zk0DPU_3aM",
-      "thumbnail": "https://img.youtube.com/vi/0zk0DPU_3aM/mqdefault.jpg",
-      "datum": "2026-12-16T16:53:09Z",
-      "datum_de": "16.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Sascha Taschan",
-      "titel": "Die Claude Code Erfinder bauen 2027 keine Agents mehr - sondern das...",
-      "link": "https://www.youtube.com/watch?v=BNJn8-W7dXk",
-      "video_id": "BNJn8-W7dXk",
-      "thumbnail": "https://img.youtube.com/vi/BNJn8-W7dXk/mqdefault.jpg",
-      "datum": "2026-12-16T16:15:07+00:00",
-      "datum_de": "16.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "KIwi – KI einfach erklärt",
-      "titel": "ChatGPT Skydive deutsch: Was es kann – und warum es in Deutschland fehlt",
-      "link": "https://www.youtube.com/watch?v=7Ks2scw7ti4",
-      "video_id": "7Ks2scw7ti4",
-      "thumbnail": "https://img.youtube.com/vi/7Ks2scw7ti4/mqdefault.jpg",
-      "datum": "2026-12-16T15:36:11Z",
-      "datum_de": "16.12.2026",
       "quelle": "suche"
     }
   ]
