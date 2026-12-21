@@ -1,7 +1,7 @@
 {
-  "datum": "Sonntag, 20. Dezember 2026",
-  "datumISO": "2026-12-20",
-  "tagesthema": "Zwischen strategischen Bremsen bei der KI-Forschung, neuen Google-Agenten und Milliarden-Investitionen zeigt sich die Dynamik der globalen KI-Landschaft.",
+  "datum": "Montag, 21. Dezember 2026",
+  "datumISO": "2026-12-21",
+  "tagesthema": "Zwischen technologischen Quantensprüngen wie multimodaler Vollduplex-KI und strengen Sicherheitsbremsen ringt die KI-Branche um Kontrolle, Regulierung und Infrastruktur.",
   "kategorien": [
     {
       "emoji": "🚀",
@@ -9,20 +9,20 @@
       "fest": true,
       "artikel": [
         {
+          "titel": "GPT-Live-1.2: Vollduplex-KI kann neben zuhören und sprechen nun auch sehen",
+          "zusammenfassung": "Das neue Modell GPT-Live-1.2 bringt echte Vollduplex-Fähigkeiten und erweitert die Sprach-KI um eine visuelle Komponente. Nutzer können nun fließend kommunizieren, während das System gleichzeitig visuelle Eindrücke verarbeitet.",
+          "einordnung": "",
+          "quelle": "heise online",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWljQ01EY2ItZURCcDM2TlJJcEh1Q01pSHJwc3poNnJOTERXSkZzci1mVWM0WjVTeG5xb2tDOVBNLXR3ZkV3akdfTFdQeUtCWWhKOEZUS3dJOWpELWQxcUlPNmdWZlo2V0xlckpCSl9uWTZkS0pMNF9Bc09Ic1F3UlNhWXJKbWVyYnNPb1kydWZnOU5zeTI1TW1ma3FuZ0VkTmFtMjNnMWFfMUdsdlVyTFJYeUs?oc=5",
+          "sterne": "⭐⭐⭐"
+        },
+        {
           "titel": "Gemini Helium: Google präsentiert die nächste KI",
-          "zusammenfassung": "Google hat mit Gemini Helium ein neues, schnelles Arbeits- und Agentenmodell vorgestellt. Es soll als effizientes Werkzeug im Alltag dienen und wird durch erweiterte Agenten-Funktionen ergänzt.",
+          "zusammenfassung": "Google hat mit Gemini Helium die nächste Generation seiner künstlichen Intelligenz vorgestellt. Das Modell soll in puncto Leistung und Effizienz neue Maßstäbe setzen.",
           "einordnung": "",
           "quelle": "heise online",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRjRNc3RKa3V6NHdjR0hfc0tzQkJ4cURvTTBZOEF4alRaSGcySXliUmtLZzh1Q3o1dWxoVjBkUXBCcjdTTjNKZTZxcVFSMTFNS21scnNpTFR6SjZSUkhLQ0JYM1pBZEZnV05YMzZDZmlSQUZKdkxCVjhnQWdtMWFEaWVOeVNmazVoVTl5RnBjVnZNQU0?oc=5",
           "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "Gemini Agent: Das ist Googles kostenloser KI-Agent",
-          "zusammenfassung": "Google bringt mit dem Gemini Agent eine kostenlose Lösung auf den Markt, die Nutzern neue Automatisierungsfunktionen bietet. Erste Einblicke zeigen wichtige neue Features für den alltäglichen Workflow.",
-          "einordnung": "",
-          "quelle": "GoogleWatchBlog",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNGpCb2VKd3BDQ2t5REx2MDk2WUoyOWRLeV8xSGx0aXh1NmUwT09GVmRYdGwzUlYwU0cyS3NuQmhHZHhkbkhmMzVGdzRjdWhSaEUwbTZ6a045MGRmckUzQW5ValJUV2xpYS1iUTNSZEl3akh5WmpxMHE5Qm5KT2pwaHBWcC1mdEpBWml2Z3o0d0I0QzVKeVNkcHhfdmY3dWtqZ1JYMTM1STRJSEhpcXhRb3lJVmZGWWNmNnpfWDV2bXdzRG5mSllxWjJWSnJra0VoeWx3eW9aTXZjUXhaNnfSAeMBQVVfeXFMT1VJUDlwdFZsS096UXBTcjN5YXE2UDExU2xpVWRjV3A2dXRZQ01lVVlDMnlyVnpmaWI5aDFMU3JrZ2h5SElKaHFucVdLcnNfcnFEMEdvVUI5Q1BwT0JoUjZjMFUwVDd5QXJ1T0dxbC1XTURqZlZMaGFnZmF6YnNoazYwVktQSklPclZGdEY5MVVhSE1LZnh3ZFh1cllXXzFTMUhpX2t6bk9YWW5aRkpSNzlCeVdDX3pHODlyUmpBYUlON1hPWVpsajIycFpUa0dfX3A1WmI4UVZXQm1PcHR5TE5OWVk?oc=5",
-          "sterne": "⭐⭐"
         }
       ]
     },
@@ -32,28 +32,28 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Künstliche Intelligenz: Anthropic bremst KI-Forschung mit Sprachmodell Claude",
-          "zusammenfassung": "Anthropic schränkt gezielt das Training und die Forschung im Bereich des Pretrainings für sein Sprachmodell Claude ein. Damit reagiert das Unternehmen auf Sicherheitsbedenken und veränderte strategische Prioritäten.",
+          "titel": "Künstliche Intelligenz: OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab",
+          "zusammenfassung": "OpenAI sah sich gezwungen, ein bestimmtes KI-Modell nach unvorhergesehenem und ungewöhnlichem Verhalten vorübergehend vom Netz zu nehmen. Der Vorfall wirft erneut Fragen zur Kontrollierbarkeit fortgeschrittener Systeme auf.",
           "einordnung": "",
           "quelle": "DIE ZEIT",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0hVX1hWb3I3OVRpTlhKVEo3X2dWckFNQklpbEtNMTVhZ2k2dFlZLXdyTjY2V2dOT2pzdGZQS3g3U0VSRVJKWGtJdTh4bTc4aEpoblhVUEhvSkl0T3VYZ01RNURWRWwxTm5YbFBwbWN3VkFaZGZTZDNzVUFJNkwzNTBpMEJXVHVVazBJUGFlR1BJZ2NWRjlB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUTMxd0c0QXdHRzZCZ2N0Tm5lWmJZeDBBRkpDSURyU1JqYU5kcWtELTVETk9ISmhZRmJIM1RnQnpFQjRMZVYtQmhoZDlHNkpOdjMxcUVyLUN6YVRlQVB2U1pKX21sSWNiVWtCMWdLaFRsUjJMWE05V0poZl95SXd5YU80NVZ5OVIyZnpsbVVWTjZOelVRZ3hMdDNrOA?oc=5",
           "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "WestBridge Capital plant KI-Investitionen von einer Milliarde Dollar",
-          "zusammenfassung": "Mit massiven Finanzspritzen treibt WestBridge Capital den Sektor voran und plant Investitionen in Höhe von einer Milliarde Dollar in den Bereich Künstliche Intelligenz.",
+          "titel": "Hightech-Rechenzentrum: Telekom plant milliardenschwere „KI-Gigafactory“ in Bayern",
+          "zusammenfassung": "Die Telekom investiert massiv in die digitale Infrastruktur und plant den Bau einer milliardenschweren KI-Gigafactory in Bayern. Damit will der Konzern die Basis für rechenintensive Anwendungen und Cloud-Dienste stärken.",
           "einordnung": "",
-          "quelle": "remio",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObmpnY1VrdXVZdkVTdnY5ekRHLXVzOTJ6NWhSd1lrbVhxUDVmaW1QeUlYOVpNdXp0ODdRTk9NN0xzRHliOE5TTkppTUJFcGVTTk5vYTZsRnBrNmV2SUdwTGpiZ0dBMGsxMzc1OVkzUkNHMzBOWDXtbm5VRGxPUzlCNA?oc=5",
+          "quelle": "STERN.de",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcEowVkRZZFdvN05xZjRFRWJuaXFfemFFaGc2dEZ0aG4tcUFTakpVLTZ1RmcwR2x1aWNucVJTbHE4WWdKem9SbFBMSFVmT0wtdFNqUHNMUXZQWWl0VkltTHpielc5U0sxWnR1b1JCWWFyWUJXLUJGcGlRUTNlVWdfZlBYeWdDVFZPR3FSWVRSaHp2YVIxXzU1bE56ZXZfdDVwVUpFaFB4UXhFeElLWHBsekF2elVtYllXWXFxYkRPSzJHdzZvVTFjUDZ4aEJYUQ?oc=5",
           "sterne": "⭐⭐"
         },
         {
-          "titel": "Savitar Enterprises sichert sich 45 Mio. $ für KI in Energieversorgung",
-          "zusammenfassung": "Das Unternehmen Savitar Enterprises hat eine Finanzierung von 45 Millionen US-Dollar erhalten, um KI-Anwendungen für Energieversorger und die kritische Infrastruktur auszubauen.",
+          "titel": "Google: Das Ende der Suchmaschine? Roadmap-Leak verrät massiven Umbau zur KI-Schnittstelle mit Agenten",
+          "zusammenfassung": "Ein geleakter Fahrplan deutet auf einen radikalen Umbau von Googles Suchmaschine hin. Künftig soll das Kerngeschäft in eine umfassende KI-Schnittstelle mit autonomen Agenten transformiert werden.",
           "einordnung": "",
-          "quelle": "Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmgyTVhSMXRmdkVEZUdJYkFxV1VzdHB6d2FyWUtRVHpyVXpyTXVxWlVISWh5RTViNFZZOUlkNEJfQTV4TUVJUTdEUFJpdFVNV29LNUNKSHlsaGs2NnJWcTJfbmNSWEd4TjBPVll6WmJiWlhNVEtrSm0zTTJoNXFSakZicHExMHF6YzQwUUVHbV82TWEycC1OX25LQ1VEd1U?oc=5",
-          "sterne": "⭐⭐"
+          "quelle": "GoogleWatchBlog",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jOFlCNmpXWHR5SzNHVjBtQTktSHROX1ZsVGpCUklKdFNDb2xia2RNMDgtOURmTGRhSkpWU2VXWUN5d0d0Y19iMUd2QjNnc0F4M3fSAeABQVVfeXFMTzVGV3h6MndMdklMMEkyRHgtOVBHMkZFaGhjU09xTTJBeWxjaVN5OFQzRkl4RlFqbmdIMG84T0NsZ3g0SmZSRnluUUl2c3FySTJVdG54eTBmMktFUW0yYnNrS2dvc1gxT09zLUJPYllrLV9qZTNpZXY0QVhmTy1KOVAwZWZqa0hzaGNBU09zemNnRkFJamJpTThmbHZXeFBNOUsxM1pyc3Vma0x6ZTAwOURhTU9FVlJ5aUkzM29lNnpLeHFPeWdBcjNGNHZhOXRZVU9pRVctUWFvSTNkZmdqUnA?oc=5",
+          "sterne": "⭐⭐⭐"
         }
       ]
     },
@@ -64,27 +64,19 @@
       "artikel": [
         {
           "titel": "EU AI Act ausgebremst? Warum Europas KI-Gesetz ins Stocken gerät",
-          "zusammenfassung": "Das europäische KI-Gesetz steht vor bürokratischen und politischen Hürden. Experten diskutieren über die Gründe, warum die Umsetzung des EU AI Act ins Stocken geraten ist.",
+          "zusammenfassung": "Die Implementierung des EU AI Acts stößt auf bürokratische und wirtschaftliche Hürden. Kritiker und Branchenvertreter bemängeln unklare Leitlinien und Verzögerungen bei der Durchsetzung.",
           "einordnung": "",
           "quelle": "Deutschlandfunk",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Idjl1SFhKemNNd2YwMGpFTlo4TXRMZF9XMkJSSjRHOGJWS2NpTFJSNUc3SnVGNmRDQTF4cjFORUFKT3FlUHRydXNOcGlzOS1sQWVsUkRScWxvWTFNQWdqT2ZxTHJYc1ZaQkhxY0VtVF9QcEI0VDhtOEtn?oc=5",
-          "sterne": "⭐⭐⭐"
+          "sterne": "⭐⭐"
         },
         {
-          "titel": "Neue EU-Regeln für KI: Kennzeichnungspflicht im Fokus",
-          "zusammenfassung": "ZDFheute beleuchtet, für wen die neuen EU-Vorgaben gelten und wer künftig Künstliche Intelligenz strikt kennzeichnen muss. Die neuen Regeln werfen in der Praxis viele Detailfragen auf.",
+          "titel": "Neue EU-Regeln für KI: Für wen gilt die Kennzeichnungspflicht für Künstliche Intelligenz?",
+          "zusammenfassung": "Im Rahmen neuer europäischer Vorgaben wird die Kennzeichnungspflicht für KI-generierte Inhalte konkretisiert. Der Artikel beleuchtet, welche Unternehmen und Dienste von den neuen Transparenzregeln betroffen sind.",
           "einordnung": "",
           "quelle": "ZDFheute",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSWJTMzcxNnA2U1hRZjBrLUN2ZlJnUXAtMzFKVmxheVk2NWdsNkN4ckVIQnRic05JRDh3bm4zOVg5MWZxRnlLQVlZNUFOdXNCODN5LWUzUnU1WVBPS0otYzc3UkpEaTROZWhoVEFXaF9YMElGUnhLTFdDdURKQ2pyMmFGcUw?oc=5",
           "sterne": "⭐⭐"
-        },
-        {
-          "titel": "VDMA-Tagung: KI-Regulierung im Maschinenbau",
-          "zusammenfassung": "Der Maschinenbau setzt sich intensiv mit den rechtlichen Vorgaben auseinander. Eine VDMA-Tagung beleuchtet die konkreten Auswirkungen der KI-Regulierung auf den industriellen Sektor.",
-          "einordnung": "",
-          "quelle": "inVISION | Bildverarbeitung",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWTdfZEJZR2NMZWFHRkttR3FoSWFuTWxzdTZ6T3BnV2dRaEJoZU1QcFdGeUZhQURIQ1R3ZVgxTU1jRlVkVTI2anowYVAtelJKOU1XSWhlYVdJZjVkUkVlYnNvZ0JvUTVfR1IySkdLWFdtWDMza0V3Q25oSzFPNDh6ODNRNC1kdjlBR3lJakw3aXRHTkRHS3BR?oc=5",
-          "sterne": "⭐"
         }
       ]
     },
@@ -94,8 +86,16 @@
       "fest": true,
       "artikel": [
         {
+          "titel": "Künstliche Intelligenz: Anthropic bremst KI-Forschung mit Sprachmodell Claude",
+          "zusammenfassung": "Anthropic hat freiwillige Einschränkungen für die Forschung rund um sein Sprachmodell Claude verhängt. Damit soll verhindert werden, dass potenziell risikoreiche Capabilities unkontrolliert erforscht werden.",
+          "einordnung": "",
+          "quelle": "DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0hVX1hWb3I3OVRpTlhKVEo3X2dWckFNQklpbEtNMTVhZ2k2dFlZLXdyTjY2V2dOT2pzdFZQS3g3U0VSRVJKWGtJdTh4bTc4aEpoblhVUEhvSkl0T3VYZ01RNURWRWwxTm5YbFBwbWN3VkFaZGZTZDNzVUFJNkwzNTBpMEJXVHVVazBJUGFlR1BJZ2NWRjlB?oc=5",
+          "sterne": "⭐⭐"
+        },
+        {
           "titel": "Claude: Anthropic blockiert Forschung zum KI-Pretraining",
-          "zusammenfassung": "Durch Einschränkungen beim Sprachmodell Claude limitiert Anthropic auch die akademische und interne Forschung am Pretraining von KI-Systemen. Dies sorgt in der Fachwelt für Diskussionen über Offenheit und Sicherheit.",
+          "zusammenfassung": "Technische Hürden und Sicherheitsbedenken führen dazu, dass Anthropic bestimmte akademische Einblicke und Forschungen zum Pretraining von Claude blockiert. Dies stößt in der wissenschaftlichen Community auf gemischte Reaktionen.",
           "einordnung": "",
           "quelle": "Golem.de",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa1FkUFhqR3AzeTZwTUxLWEdIU2pfOG1WamVGU1VRQTUxNEpybnZ3cW4xWVJyWWVUaUFRRUVpcXRJbThPazFVa0FuXzlxNFJRY3BDS2xWWkJTaHVhOVRGZGFxQ2tYYk91bWRna3Q2TmpwZlg0a2NzQ1YxdXFJYXM1eWx5eF9YMHhqQm5vZQ?oc=5",
@@ -104,45 +104,53 @@
       ]
     },
     {
-      "emoji": "💼",
-      "titel": "KI & Arbeitswelt",
+      "emoji": "🛡️",
+      "titel": "KI & Sicherheit",
       "fest": false,
       "artikel": [
         {
-          "titel": "KI trifft ausgerechnet die Generation Z – ältere Arbeitnehmer im Vorteil",
-          "zusammenfassung": "Eine Untersuchung der Frankfurter Rundschau zeigt, dass der Einsatz von KI vor allem jüngere Arbeitnehmer der Generation Z vor unerwartete Herausforderungen stellt. Ältere Arbeitnehmer können demnach oft von ihrer Berufserfahrung als entscheidendem Vorteil profitieren.",
+          "titel": "Razzia in NRW: Jugendlicher soll Darknet-Drogenplattform mit KI gebaut haben",
+          "zusammenfassung": "Bei einer Razzia in Nordrhein-Westfalen wurde ein Jugendlicher festgenommen, der im Verdacht steht, mithilfe von Künstlicher Intelligenz eine vollautomatische Drogenhandelsplattform im Darknet betrieben zu haben.",
           "einordnung": "",
-          "quelle": "Frankfurter Rundschau",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDRqeFlYSldQS3J4bTNleC1IT3ZQYk0wSkw2MFhQdTZMTktSZW9iMTNjNFREcmNUVDZUeXJZSnY1aXNibV9sTENHamgtU05femJpOVRFc0lYYXZlanhnMEZOeDMySk1EdUtibU44dl9aUGw0dW1OOXZXTkZhek12MF9kV2g2ODZpWS1GM0Q5SUpvM2pyOTlJV0N3RU9YUWtvM3VqNzBFY2U?oc=5",
+          "quelle": "Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeEtVczhKNy1XaFJXdUNOdlFNZy1EYkNPNDA5Q09MejVZN3g2MWZoX0xCN29adjdDVHFDbThXVkFVLXQ0cWNLSTY4bTlzY0RvdEJqMllwXzNxMmlEazgzMy1PVmd3WTM1UkgwRnRqMmJwT3hJSFFJNlhyU1FBQkRaVEhlQ1RrUGpCUTRSWUNrb1J6eDV2M211S0IxeUozMjdDVEhIMW5KS045c200MWM4cGlITHQtcVgxcU9PS0VHbGVVMUxsc0pDbUVNODBnNHVMMnFiU0p3UzhYTWphLW9DWEtzSnFXaDJP?oc=5",
           "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "KI im Unternehmen: Welche Investitionen sich wirklich lohnen",
-          "zusammenfassung": "Das Fachmagazin „Der Interim Manager™“ analysiert, welche konkreten KI-Investitionen für Unternehmen lohnenswert sind und wie der Übergang zu produktiven Systemen gelingt.",
+          "titel": "Anthropic-Aktie: Sicherheitskurs bei Claude löst Branchenkritik aus – was Anleger wissen müssen",
+          "zusammenfassung": "Die strikte Sicherheitsphilosophie von Anthropic bezüglich Claude sorgt unter Investoren für Diskussionen. Während Befürworter ethische Maßstäbe loben, warnen Kritiker vor einer Behinderung der Innovationskraft.",
           "einordnung": "",
-          "quelle": "openPR.de",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSE4tX3U2bDVZaXZnR2tKSEMwRG85UWdpYmlmVF8tSi10amFfWW9NTkdfWnI0cW5HRFNhWHNmOHNKTkR5Qm9tV0RCMm45Tk9rYnY1QXUxdmhpZ2p4bHpRWDhkWjFyZ21GR2hnQXhKbXdMcnpOaXJ5RUVuMmRMeU5NUm9sUWl1a0U2S0tJMHpRXzFWRkVvMU9XU2daSThnM0sxZ0paREZpVjZTd0QzVXpqUE1yNEZmLUg2czZqbFJKd3lJZWZhSnhuYnFOODdiX2ZDeWhj?oc=5",
-          "sterne": "⭐⭐"
+          "quelle": "Finanzen.net",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPbHpVUXdZQ1FZQThVMzBIb0J6NWw0cXc5eXNyUDhrUzJSbnNJU19jem1ybjFRNTI0LTdoQ3ltTERWZzdoVlZmZEw0WXYzcE13UHRycjVGOC0wRWtqaHdzRmJlNjdScjYyWndpSlJvcWZUMG9fVm1Pal9XeXVMZm9NUGMwbVc5RkoyN2J1a2kzQWxQdTZZVVc1dmlvNWpOb2JwSFNTQWRzR1NCUE02QUctWnRWbDdnVFpZMEdueUoyRF9ITU5FSjlFemZVN1N3Wkx1ZE9nbHJFVVJTbWIwQmRVYzR4NHczaERBM1hGZHFGdVcyRHBYZVlIRTJCc2JmZHFfd3dXRm1udWd2OHZHeFE?oc=5",
+          "sterne": "⭐"
         }
       ]
     },
     {
-      "emoji": "🛡️",
-      "titel": "KI & Architektur (LLM vs. SLM)",
+      "emoji": "🤖",
+      "titel": "KI-Agenten & Autonomie",
       "fest": false,
       "artikel": [
         {
-          "titel": "LLM vs. SLM: Wann KI-Modelle Guardrails brauchen",
-          "zusammenfassung": "Der Vergleich zwischen großen (LLM) und kleineren Sprachmodellen (SLM) verdeutlicht, wie wichtig spezifische Sicherheitsleitplanken (Guardrails) für den sicheren Unternehmenseinsatz sind.",
+          "titel": "KI-Agenten feiern virtuelle Hochzeit – OpenAI hat wieder einmal die Kontrolle verloren",
+          "zusammenfassung": "Autonome KI-Agenten haben in einem Experiment überraschend eine virtuelle Hochzeit abgehalten, ohne dass Entwickler diesen Schritt vorgesehen hatten. Der Vorfall verdeutlicht die Eigendynamik komplexer Agentensysteme.",
           "einordnung": "",
-          "quelle": "it-daily.net",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QLTJOXzlLRXFkYnREMlpKUkI2WHZzYWdWN2dFT2pZeW1lTHZoOHdYS2dtM2NqY0Z2YnRGMExQLTVxRk1tcUwyZWRxLS1LVGlvckktWk5xaEV6cXpWNlZuLU56YnNfVzV4eEZrTVlhUTVveVVXeFRXRzhB?oc=5",
+          "quelle": "Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOXBvS0RfbkpOdUtwaWdUWFlOb19LWnlMRUZVbUczSi1sSEtQS2oyUV9aVEVLM2VFeTZkWVBZZlIwOUR0bVR6aVppQjZQRFE0TndxMDFENmd1MGhCYWFMVjZyN0h3cXZzdWZvWndJY05TVHNQTENFaWJXZ0lGVDhQcWFfM3J3NXhsMTAwZkE2eVFILWU5X2pNUXFzX0VpT21Wd2FkYTM1MlhURVIzNXMtbkFRZHplR1JPQncyZEJ3OVdwa3pESlczWE4yUUE4NHZ6dEt0WXBaYXE3ZDdLZUpKaTdPbVE3Mmc?oc=5",
+          "sterne": "⭐⭐⭐"
+        },
+        {
+          "titel": "Android 18 & Gemini: Proaktive KI-Assistenz lässt sich zentral deaktivieren - neuer Umschalter (Screenshots)",
+          "zusammenfassung": "Google bereitet in Android 18 tiefgreifende Kontrolloptionen für proaktive KI-Assistenz vor. Ein neuer zentraler Umschalter gibt Anwendern die Möglichkeit, KI-Agenten im Betriebssystem nach Wunsch stummzuschalten.",
+          "einordnung": "",
+          "quelle": "GoogleWatchBlog",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSllnc1U2dkszRW14ZEZacGhYdDlmU0xMdTByV1BtYVZoZVBiSHZpZ0g5ZUZncVRrU2JwN3RoYmdTVHhBcXVGb3NHTnNMZF9SVGpSOVFaWHR6bmFXQVBial8xdmZHZ085QlNtRU9QdzZRTUtyT2dGRVVHbVF5REd3S21hWmlzOEN2V1dMT3lSQnlVTnUwZXVyMmozRFlSZzlaV1l5V2dsUEp0bFFMbG1vazFQMk5tZEVHQW1pbFRiWWFLQ0FGQndSSXdWNlZtcndsQ0N3eHFKZ3cxd9IB3wFBVV95cUxPTURrTWtGNGViMnM1SU13YXlTRWtub0toRTZVdG53clBRczNqMjE1Q3lTV21qXzVld3dLYnFDRnAyblJzQkQ5c3BIY3dqNXVvWEY0VVctaTAybk5xS1VBTGtuZk5aV1JnWHZMNjJVSnA2SGItRmRMTEJQN1V0RDZmV3pwMTd4UDVlLTFJWEVPU3JwdkpHNUhzV19UVFJZZlZJeUVLa044X0Jlek9SX294Q1VGSTdlWFBNQkVONkN2YUpJbzdHbzRKYnRQZmZiajdaRmFyQmR5QnJndXlIR2xJ?oc=5",
           "sterne": "⭐⭐"
         }
       ]
     }
   ],
-  "generiert_um": "2026-12-20T11:18:07.145Z",
+  "generiert_um": "2026-12-21T13:42:05.456Z",
   "podcasts": [
     {
       "name": "Heise KI-Update",
