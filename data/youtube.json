@@ -1,7 +1,67 @@
 {
-  "aktualisiert": "2026-12-21T16:45:28.657606+00:00",
+  "aktualisiert": "2026-12-22T14:52:56.001696+00:00",
   "zeitraum_tage": 7,
   "videos": [
+    {
+      "kanal": "ToolVibes",
+      "titel": "n8n Agents lokal mit Ollama: KI-Agent ohne Cloud-Modell | n8n Tutorial Deutsch",
+      "link": "https://www.youtube.com/watch?v=_R46XfGarrM",
+      "video_id": "_R46XfGarrM",
+      "thumbnail": "https://img.youtube.com/vi/_R46XfGarrM/mqdefault.jpg",
+      "datum": "2026-12-22T14:30:40Z",
+      "datum_de": "22.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Akademie4KI",
+      "titel": "KI-Bildbearbeitung auf einem neuen Level - Nano Banana 3 Tutorial",
+      "link": "https://www.youtube.com/watch?v=U-fY5tvYa2k",
+      "video_id": "U-fY5tvYa2k",
+      "thumbnail": "https://img.youtube.com/vi/U-fY5tvYa2k/mqdefault.jpg",
+      "datum": "2026-12-22T13:00:31+00:00",
+      "datum_de": "22.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "MASCHINENGEIST",
+      "titel": "KI-Agent außer Kontrolle: Er sagte nur Nein",
+      "link": "https://www.youtube.com/watch?v=j-rrv-G0yvM",
+      "video_id": "j-rrv-G0yvM",
+      "thumbnail": "https://img.youtube.com/vi/j-rrv-G0yvM/mqdefault.jpg",
+      "datum": "2026-12-22T12:44:19Z",
+      "datum_de": "22.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Ki Innovation",
+      "titel": "ChatGPT für Anfänger: Komplett-Tutorial auf Deutsch 2026 (kostenlos starten)",
+      "link": "https://www.youtube.com/watch?v=WE-CXdR__QI",
+      "video_id": "WE-CXdR__QI",
+      "thumbnail": "https://img.youtube.com/vi/WE-CXdR__QI/mqdefault.jpg",
+      "datum": "2026-12-21T18:00:39Z",
+      "datum_de": "21.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Kontrollblick | KI im Betrieb",
+      "titel": "ChatGPT vs. Gemini: Beide tappen in dieselbe Rechtsfalle",
+      "link": "https://www.youtube.com/watch?v=sW1w3UzC29o",
+      "video_id": "sW1w3UzC29o",
+      "thumbnail": "https://img.youtube.com/vi/sW1w3UzC29o/mqdefault.jpg",
+      "datum": "2026-12-21T17:00:13Z",
+      "datum_de": "21.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Christoph Magnussen",
+      "titel": "Die Zukunft der KI? OpenAI SKYDIVE steuert den ganzen Computer!",
+      "link": "https://www.youtube.com/watch?v=P0m1P01Mu10",
+      "video_id": "P0m1P01Mu10",
+      "thumbnail": "https://img.youtube.com/vi/P0m1P01Mu10/mqdefault.jpg",
+      "datum": "2026-12-21T16:54:52+00:00",
+      "datum_de": "21.12.2026",
+      "quelle": "kanal"
+    },
     {
       "kanal": "RelationFlow",
       "titel": "Claude Skills erstellen und mit jeder KI nutzen (Tutorial)",
@@ -9,6 +69,26 @@
       "video_id": "jlNU6WeTkbA",
       "thumbnail": "https://img.youtube.com/vi/jlNU6WeTkbA/mqdefault.jpg",
       "datum": "2026-12-21T16:00:13Z",
+      "datum_de": "21.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "AIIANER",
+      "titel": "OpenAI-Agenten feiern Hochzeit, Anthropic bremst Claude | KI News 21.12.",
+      "link": "https://www.youtube.com/watch?v=i8EUTuGyvx8",
+      "video_id": "i8EUTuGyvx8",
+      "thumbnail": "https://img.youtube.com/vi/i8EUTuGyvx8/mqdefault.jpg",
+      "datum": "2026-12-21T10:02:00Z",
+      "datum_de": "21.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Unfairer Vorteil | KI",
+      "titel": "Claude &amp; Muse haben mir Netflix für insg. 7,82 € nachgebaut.",
+      "link": "https://www.youtube.com/watch?v=SzmzMorH3Sc",
+      "video_id": "SzmzMorH3Sc",
+      "thumbnail": "https://img.youtube.com/vi/SzmzMorH3Sc/mqdefault.jpg",
+      "datum": "2026-12-21T08:24:24Z",
       "datum_de": "21.12.2026",
       "quelle": "suche"
     },
@@ -33,12 +113,12 @@
       "quelle": "kanal"
     },
     {
-      "kanal": "SmartSolution-4u KI & Automation",
-      "titel": "Ein KI-Agent schlägt das Team: Warum einfach oft besser ist",
-      "link": "https://www.youtube.com/watch?v=SlXnM-39yto",
-      "video_id": "SlXnM-39yto",
-      "thumbnail": "https://img.youtube.com/vi/SlXnM-39yto/mqdefault.jpg",
-      "datum": "2026-12-20T16:55:38Z",
+      "kanal": "الذكاء بالمصري",
+      "titel": "شرح Claude بالعربي من الصفر | إمتى تحتاجه بدل ChatGPT وGemini",
+      "link": "https://www.youtube.com/watch?v=BwrTRpCmYvI",
+      "video_id": "BwrTRpCmYvI",
+      "thumbnail": "https://img.youtube.com/vi/BwrTRpCmYvI/mqdefault.jpg",
+      "datum": "2026-12-20T17:00:17Z",
       "datum_de": "20.12.2026",
       "quelle": "suche"
     },
@@ -70,86 +150,6 @@
       "thumbnail": "https://img.youtube.com/vi/t45kKhYp0pA/mqdefault.jpg",
       "datum": "2026-12-20T14:18:36Z",
       "datum_de": "20.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Everlast AI",
-      "titel": "ChatGPT Skydive ist der Wahnsinn! KI ist jetzt besser als jeder Mensch am Computer | KI-NEWS",
-      "link": "https://www.youtube.com/watch?v=ZEMCh2h-tMw",
-      "video_id": "ZEMCh2h-tMw",
-      "thumbnail": "https://img.youtube.com/vi/ZEMCh2h-tMw/mqdefault.jpg",
-      "datum": "2026-12-20T09:15:33+00:00",
-      "datum_de": "20.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "Morpheus Tutorials",
-      "titel": "Das ist für mich gerade das beste Open-Weight-Modell",
-      "link": "https://www.youtube.com/watch?v=Yt1UBd9cros",
-      "video_id": "Yt1UBd9cros",
-      "thumbnail": "https://img.youtube.com/vi/Yt1UBd9cros/mqdefault.jpg",
-      "datum": "2026-12-20T09:00:29+00:00",
-      "datum_de": "20.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "Raw2Render",
-      "titel": "3 Wörter statt 300: So gebe ich Claude Code Aufträge (echte Chats)",
-      "link": "https://www.youtube.com/watch?v=XqMmUaekpzQ",
-      "video_id": "XqMmUaekpzQ",
-      "thumbnail": "https://img.youtube.com/vi/XqMmUaekpzQ/mqdefault.jpg",
-      "datum": "2026-12-20T09:00:11Z",
-      "datum_de": "20.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Die Futurologin",
-      "titel": "Google zahlt 1 Milliarde… wegen Kindern (+ 9 KI-News)",
-      "link": "https://www.youtube.com/watch?v=35XZ4_CA5Jg",
-      "video_id": "35XZ4_CA5Jg",
-      "thumbnail": "https://img.youtube.com/vi/35XZ4_CA5Jg/mqdefault.jpg",
-      "datum": "2026-12-20T08:44:40Z",
-      "datum_de": "20.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "KI Agenten Insider | GrokBot & Automation DE",
-      "titel": "Chaos im Downloads-Ordner vor 2027? So räumt dein KI-Agent deinen PC auf",
-      "link": "https://www.youtube.com/watch?v=ftDKDqGK-Fk",
-      "video_id": "ftDKDqGK-Fk",
-      "thumbnail": "https://img.youtube.com/vi/ftDKDqGK-Fk/mqdefault.jpg",
-      "datum": "2026-12-19T17:48:36Z",
-      "datum_de": "19.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Claude & KI Workflows | Reader Sentiment",
-      "titel": "6 Claude-Sprachfunktionen – danach tippst du NIE wieder…",
-      "link": "https://www.youtube.com/watch?v=ljXBAnXfgOQ",
-      "video_id": "ljXBAnXfgOQ",
-      "thumbnail": "https://img.youtube.com/vi/ljXBAnXfgOQ/mqdefault.jpg",
-      "datum": "2026-12-19T17:37:44Z",
-      "datum_de": "19.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Unscroll & Create Deutsch",
-      "titel": "3 KI-Agenten als Team bauen (Claude, Gemini &amp; GPT) – Schritt 1",
-      "link": "https://www.youtube.com/watch?v=s1gSHNrwqgo",
-      "video_id": "s1gSHNrwqgo",
-      "thumbnail": "https://img.youtube.com/vi/s1gSHNrwqgo/mqdefault.jpg",
-      "datum": "2026-12-19T17:30:02Z",
-      "datum_de": "19.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "NANCY | KI-Workflows im Büro",
-      "titel": "Gemini Notebook findet 3 Widersprüche in meinem Bericht",
-      "link": "https://www.youtube.com/watch?v=05T7nbLDJXA",
-      "video_id": "05T7nbLDJXA",
-      "thumbnail": "https://img.youtube.com/vi/05T7nbLDJXA/mqdefault.jpg",
-      "datum": "2026-12-19T15:00:14Z",
-      "datum_de": "19.12.2026",
       "quelle": "suche"
     }
   ]
