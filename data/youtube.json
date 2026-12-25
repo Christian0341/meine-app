@@ -1,7 +1,27 @@
 {
-  "aktualisiert": "2026-12-24T14:44:35.799756+00:00",
+  "aktualisiert": "2026-12-25T14:37:55.264782+00:00",
   "zeitraum_tage": 7,
   "videos": [
+    {
+      "kanal": "KIwi – KI einfach erklärt",
+      "titel": "AI System Design Tutorial Deutsch: LLM, RAG, AI Agents",
+      "link": "https://www.youtube.com/watch?v=CTQU0wTPItg",
+      "video_id": "CTQU0wTPItg",
+      "thumbnail": "https://img.youtube.com/vi/CTQU0wTPItg/mqdefault.jpg",
+      "datum": "2026-12-25T13:32:47Z",
+      "datum_de": "25.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "KI Agenten Insider | GrokBot & Automation DE",
+      "titel": "Leere Folien, null Zeit? So baut ein KI-Agenten-Team deine Präsentation (GrokBot)",
+      "link": "https://www.youtube.com/watch?v=MO5UpgO1H_4",
+      "video_id": "MO5UpgO1H_4",
+      "thumbnail": "https://img.youtube.com/vi/MO5UpgO1H_4/mqdefault.jpg",
+      "datum": "2026-12-24T17:47:54Z",
+      "datum_de": "24.12.2026",
+      "quelle": "suche"
+    },
     {
       "kanal": "Willi Neubauer | KI & Content",
       "titel": "Der Schöpfer von Claude Code hat gerade verraten, wie er Claude nutzt",
@@ -103,16 +123,6 @@
       "quelle": "suche"
     },
     {
-      "kanal": "RelationFlow",
-      "titel": "Was ist ein KI-Agent? Einfach erklärt mit echtem Beispiel",
-      "link": "https://www.youtube.com/watch?v=wEnHtg0LAc0",
-      "video_id": "wEnHtg0LAc0",
-      "thumbnail": "https://img.youtube.com/vi/wEnHtg0LAc0/mqdefault.jpg",
-      "datum": "2026-12-23T16:00:12Z",
-      "datum_de": "23.12.2026",
-      "quelle": "suche"
-    },
-    {
       "kanal": "Benne | KI auf Deutsch",
       "titel": "Claude Projekte, Skills &amp; Connectors einfach erklärt (2027)",
       "link": "https://www.youtube.com/watch?v=suxve8Ne9Ro",
@@ -139,16 +149,6 @@
       "video_id": "pVCLaNph_M8",
       "thumbnail": "https://img.youtube.com/vi/pVCLaNph_M8/mqdefault.jpg",
       "datum": "2026-12-23T15:08:15Z",
-      "datum_de": "23.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Unfairer Vorteil | KI",
-      "titel": "Anthropic hat gerade Claude 3D Builds veröffentlicht (Alles, was du wissen musst)",
-      "link": "https://www.youtube.com/watch?v=e1-JgeAbjS8",
-      "video_id": "e1-JgeAbjS8",
-      "thumbnail": "https://img.youtube.com/vi/e1-JgeAbjS8/mqdefault.jpg",
-      "datum": "2026-12-23T13:29:44Z",
       "datum_de": "23.12.2026",
       "quelle": "suche"
     }
