@@ -1,7 +1,117 @@
 {
-  "aktualisiert": "2026-12-27T14:20:47.170738+00:00",
+  "aktualisiert": "2026-12-28T17:37:39.828617+00:00",
   "zeitraum_tage": 7,
   "videos": [
+    {
+      "kanal": "Klartext mit Ki",
+      "titel": "n8n installieren: Dein erster KI-Agent, der Mails sortiert",
+      "link": "https://www.youtube.com/watch?v=jy5CJMCYPf4",
+      "video_id": "jy5CJMCYPf4",
+      "thumbnail": "https://img.youtube.com/vi/jy5CJMCYPf4/mqdefault.jpg",
+      "datum": "2026-12-28T17:00:34Z",
+      "datum_de": "28.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Christoph Magnussen",
+      "titel": "Knackt KI jetzt alles? Diese Basics helfen gegen CYBERANGRIFFE!",
+      "link": "https://www.youtube.com/watch?v=E6tQ2bF_ECE",
+      "video_id": "E6tQ2bF_ECE",
+      "thumbnail": "https://img.youtube.com/vi/E6tQ2bF_ECE/mqdefault.jpg",
+      "datum": "2026-12-28T16:30:23+00:00",
+      "datum_de": "28.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "KI Klar",
+      "titel": "n8n Tutorial Deutsch (2026): Erste KI-Automatisierung kostenlos bauen (+ DSGVO)",
+      "link": "https://www.youtube.com/watch?v=SP6A1eGw6KU",
+      "video_id": "SP6A1eGw6KU",
+      "thumbnail": "https://img.youtube.com/vi/SP6A1eGw6KU/mqdefault.jpg",
+      "datum": "2026-12-28T16:00:11Z",
+      "datum_de": "28.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Jana & the Agents",
+      "titel": "Jana testet Gemini (Folge 1): Einstieg – So startest du richtig mit Googles KI",
+      "link": "https://www.youtube.com/watch?v=FErNUDk-u0E",
+      "video_id": "FErNUDk-u0E",
+      "thumbnail": "https://img.youtube.com/vi/FErNUDk-u0E/mqdefault.jpg",
+      "datum": "2026-12-28T07:00:01Z",
+      "datum_de": "28.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Huzaifa ",
+      "titel": "KI-Agenten im Test: Muse, Dot, Grok Bot, Claude Duet &amp; Gemini – wer ist wirklich der Beste? 😳",
+      "link": "https://www.youtube.com/watch?v=3Uy5RkBPomo",
+      "video_id": "3Uy5RkBPomo",
+      "thumbnail": "https://img.youtube.com/vi/3Uy5RkBPomo/mqdefault.jpg",
+      "datum": "2026-12-27T21:17:56Z",
+      "datum_de": "27.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Gedankenmaschine",
+      "titel": "WhatsApp KI-Agent mit n8n: Termine 24/7 automatisch buchen (DSGVO-Check &amp; Anleitung)",
+      "link": "https://www.youtube.com/watch?v=c35WX1U1EmA",
+      "video_id": "c35WX1U1EmA",
+      "thumbnail": "https://img.youtube.com/vi/c35WX1U1EmA/mqdefault.jpg",
+      "datum": "2026-12-27T18:00:08Z",
+      "datum_de": "27.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Julian Ivanov | KI-Automatisierung",
+      "titel": "Claude 3D Builds ist da: Alles, was du wissen musst",
+      "link": "https://www.youtube.com/watch?v=YylapzVFqhw",
+      "video_id": "YylapzVFqhw",
+      "thumbnail": "https://img.youtube.com/vi/YylapzVFqhw/mqdefault.jpg",
+      "datum": "2026-12-27T17:48:57Z",
+      "datum_de": "27.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Ki Innovation",
+      "titel": "KI im Büro: 7 Workflows, die dir Stunden sparen (gratis starten) | KI Tools Deutsch",
+      "link": "https://www.youtube.com/watch?v=O-s62rSBXE0",
+      "video_id": "O-s62rSBXE0",
+      "thumbnail": "https://img.youtube.com/vi/O-s62rSBXE0/mqdefault.jpg",
+      "datum": "2026-12-27T17:00:35Z",
+      "datum_de": "27.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Tinus Klauser",
+      "titel": "Virale 3D-Videos erstellen mit Claude Code (7 Schritte)",
+      "link": "https://www.youtube.com/watch?v=FS2mTnvLFOU",
+      "video_id": "FS2mTnvLFOU",
+      "thumbnail": "https://img.youtube.com/vi/FS2mTnvLFOU/mqdefault.jpg",
+      "datum": "2026-12-27T17:00:26Z",
+      "datum_de": "27.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Kontextkern",
+      "titel": "Claude 3D Builds entwirft Ersatzteile. Hält das auch?",
+      "link": "https://www.youtube.com/watch?v=3Ko5siF0koo",
+      "video_id": "3Ko5siF0koo",
+      "thumbnail": "https://img.youtube.com/vi/3Ko5siF0koo/mqdefault.jpg",
+      "datum": "2026-12-27T17:00:05Z",
+      "datum_de": "27.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Sascha Taschan",
+      "titel": "Kostenlose Agent IDE`s die du UNBEDINGT Testen solltest",
+      "link": "https://www.youtube.com/watch?v=7jTqEjM9og8",
+      "video_id": "7jTqEjM9og8",
+      "thumbnail": "https://img.youtube.com/vi/7jTqEjM9og8/mqdefault.jpg",
+      "datum": "2026-12-27T16:15:32+00:00",
+      "datum_de": "27.12.2026",
+      "quelle": "kanal"
+    },
     {
       "kanal": "KIwi – KI einfach erklärt",
       "titel": "MCP Server Tutorial Deutsch: KI Agent mit Python und Claude Code",
@@ -9,6 +119,16 @@
       "video_id": "ZC29-JyjzNo",
       "thumbnail": "https://img.youtube.com/vi/ZC29-JyjzNo/mqdefault.jpg",
       "datum": "2026-12-27T12:46:39Z",
+      "datum_de": "27.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Samuel Peiffer",
+      "titel": "12 kranke Claude Skills, die gerade explodieren (hätte ich die früher gekannt)",
+      "link": "https://www.youtube.com/watch?v=m50QONI9II8",
+      "video_id": "m50QONI9II8",
+      "thumbnail": "https://img.youtube.com/vi/m50QONI9II8/mqdefault.jpg",
+      "datum": "2026-12-27T11:15:26Z",
       "datum_de": "27.12.2026",
       "quelle": "suche"
     },
@@ -23,133 +143,13 @@
       "quelle": "kanal"
     },
     {
-      "kanal": "AiErfolg - KI & Online Marketing meistern",
-      "titel": "Die neuen Claude Projekte verändern ALLES - Komplette Anleitung (2027 | Deutsch)",
-      "link": "https://www.youtube.com/watch?v=voXDYRN7WVs",
-      "video_id": "voXDYRN7WVs",
-      "thumbnail": "https://img.youtube.com/vi/voXDYRN7WVs/mqdefault.jpg",
-      "datum": "2026-12-27T08:30:26Z",
+      "kanal": "Shakeela ZQ",
+      "titel": "Nutze Claude besser als 99 % der Nutzer 2027 (vom Anfänger zum Profi) | Opus 5.5 | 3D Build",
+      "link": "https://www.youtube.com/watch?v=6mi6tbZSHBs",
+      "video_id": "6mi6tbZSHBs",
+      "thumbnail": "https://img.youtube.com/vi/6mi6tbZSHBs/mqdefault.jpg",
+      "datum": "2026-12-27T09:00:05Z",
       "datum_de": "27.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "AI Mentors",
-      "titel": "Claude wird UNVERSCHÄMT gut mit diesen 12 kostenlosen Skills",
-      "link": "https://www.youtube.com/watch?v=32CNDeaJaLo",
-      "video_id": "32CNDeaJaLo",
-      "thumbnail": "https://img.youtube.com/vi/32CNDeaJaLo/mqdefault.jpg",
-      "datum": "2026-12-27T08:00:23Z",
-      "datum_de": "27.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Ismajl Pukaj | KI Agentur",
-      "titel": "Claude 3D Builds ist GENIAL! (Blender &amp; CAD überflüssig?)",
-      "link": "https://www.youtube.com/watch?v=y-v2BFvT_aQ",
-      "video_id": "y-v2BFvT_aQ",
-      "thumbnail": "https://img.youtube.com/vi/y-v2BFvT_aQ/mqdefault.jpg",
-      "datum": "2026-12-26T17:04:29Z",
-      "datum_de": "26.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "KIwi – KI einfach erklärt",
-      "titel": "KI Agenten erstellen mit Claude: Tutorial Deutsch für Anfänger",
-      "link": "https://www.youtube.com/watch?v=Dk4KjXLg6nY",
-      "video_id": "Dk4KjXLg6nY",
-      "thumbnail": "https://img.youtube.com/vi/Dk4KjXLg6nY/mqdefault.jpg",
-      "datum": "2026-12-26T12:24:56Z",
-      "datum_de": "26.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Smarter mit KI",
-      "titel": "Claude 3D Builds: 1 Satz rein, 1 Ersatzteil raus",
-      "link": "https://www.youtube.com/watch?v=ZsBR7PR6sMc",
-      "video_id": "ZsBR7PR6sMc",
-      "thumbnail": "https://img.youtube.com/vi/ZsBR7PR6sMc/mqdefault.jpg",
-      "datum": "2026-12-26T09:00:28Z",
-      "datum_de": "26.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "PortMoney",
-      "titel": "Tutorial: Gemini Notebook – Anleitung für Anfänger",
-      "link": "https://www.youtube.com/watch?v=RT8fGNFov8k",
-      "video_id": "RT8fGNFov8k",
-      "thumbnail": "https://img.youtube.com/vi/RT8fGNFov8k/mqdefault.jpg",
-      "datum": "2026-12-26T08:30:34Z",
-      "datum_de": "26.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "CapitalCharts - Deutschland",
-      "titel": "Ich gebe Claude 100€ und 24h: Mach so VIEL Geld wie möglich",
-      "link": "https://www.youtube.com/watch?v=Ii4ZHrHSwIY",
-      "video_id": "Ii4ZHrHSwIY",
-      "thumbnail": "https://img.youtube.com/vi/Ii4ZHrHSwIY/mqdefault.jpg",
-      "datum": "2026-12-26T08:14:38Z",
-      "datum_de": "26.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Crawl Foundry Deutsch",
-      "titel": "SEO mit KI-Agenten in 3 Minuten: Claude Code, MCP und Skills",
-      "link": "https://www.youtube.com/watch?v=IcmjZsVvrmk",
-      "video_id": "IcmjZsVvrmk",
-      "thumbnail": "https://img.youtube.com/vi/IcmjZsVvrmk/mqdefault.jpg",
-      "datum": "2026-12-25T17:45:30Z",
-      "datum_de": "25.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "KI Agenten Insider | GrokBot & Automation DE",
-      "titel": "1 Stunde Meeting, kein Protokoll? So baut dein KI-Agent Aufgaben &amp; Follow-ups (GrokBot)",
-      "link": "https://www.youtube.com/watch?v=A5Mbd3RrP_M",
-      "video_id": "A5Mbd3RrP_M",
-      "thumbnail": "https://img.youtube.com/vi/A5Mbd3RrP_M/mqdefault.jpg",
-      "datum": "2026-12-25T17:40:15Z",
-      "datum_de": "25.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "KI-Kompass",
-      "titel": "Die 7 besten kostenlosen KI-Tools für 2027 (Echter Alltagstest)",
-      "link": "https://www.youtube.com/watch?v=ImBIasouAhg",
-      "video_id": "ImBIasouAhg",
-      "thumbnail": "https://img.youtube.com/vi/ImBIasouAhg/mqdefault.jpg",
-      "datum": "2026-12-25T17:00:34Z",
-      "datum_de": "25.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Ki Innovation",
-      "titel": "7 KI-Tools, die kaum jemand kennt (gratis starten) – Goblin Tools, Napkin AI, Wispr Flow &amp; mehr",
-      "link": "https://www.youtube.com/watch?v=R7iZndEspkE",
-      "video_id": "R7iZndEspkE",
-      "thumbnail": "https://img.youtube.com/vi/R7iZndEspkE/mqdefault.jpg",
-      "datum": "2026-12-25T17:00:02Z",
-      "datum_de": "25.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "KIwi – KI einfach erklärt",
-      "titel": "AI System Design Tutorial Deutsch: LLM, RAG, AI Agents",
-      "link": "https://www.youtube.com/watch?v=CTQU0wTPItg",
-      "video_id": "CTQU0wTPItg",
-      "thumbnail": "https://img.youtube.com/vi/CTQU0wTPItg/mqdefault.jpg",
-      "datum": "2026-12-25T13:32:47Z",
-      "datum_de": "25.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Hendrik - KI",
-      "titel": "Grok Bot im Alltags-Test: Besser als ChatGPT Dots?",
-      "link": "https://www.youtube.com/watch?v=JNILFV1yC2I",
-      "video_id": "JNILFV1yC2I",
-      "thumbnail": "https://img.youtube.com/vi/JNILFV1yC2I/mqdefault.jpg",
-      "datum": "2026-12-25T06:45:25Z",
-      "datum_de": "25.12.2026",
       "quelle": "suche"
     }
   ]
