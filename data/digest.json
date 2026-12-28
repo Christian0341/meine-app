@@ -1,7 +1,7 @@
 {
-  "datum": "Sonntag, 27. Dezember 2026",
-  "datumISO": "2026-12-27",
-  "tagesthema": "Zwischen rasanten Modell-Updates, regulatorischen Debatten und skurrilen KI-Vorfällen zeigt sich die vielschichtige Dynamik der Künstlichen Intelligenz zum Jahresende.",
+  "datum": "Montag, 28. Dezember 2026",
+  "datumISO": "2026-12-28",
+  "tagesthema": "Zwischen Spionagevorwürfen gegen Claude Desktop, verfehlten OpenAI-Zielen und neuen Regulierungsdebatten steht die KI-Branche vor massiven Vertrauens- und Wachstumsfragen.",
   "kategorien": [
     {
       "emoji": "🚀",
@@ -9,28 +9,20 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Gemini: Google verwirrt die Nutzer - neue KI-Modelle starten viel zu schnell und sind nicht mehr überschaubar",
-          "zusammenfassung": "Google bringt aktuell Schlag auf Schlag neue Gemini-Modelle auf den Markt. Die extreme Taktung sorgt jedoch vermehrt für Verwirrung unter den Anwendern, die kaum noch den Überblick behalten.",
+          "titel": "Gemini: Auch Google verpasst seiner KI zusätzliche Guardrails",
+          "zusammenfassung": "Google reagiert auf aktuelle Sicherheitsbedenken und stattet sein Gemini-System mit verschärften Schutzmaßnahmen aus. Damit soll unter anderem sensiblen Bedrohungen wie Risiken bei der Verschlüsselung vorgebeugt werden.",
           "einordnung": "",
-          "quelle": "GoogleWatchBlog",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMWFaRUpSWDc3bFUyemg3d3B2WjhUaHc3ZFhRSjJMQTc3S3prYlpVWjVzV1FZYml0amRXVVVReE9rdUlITXBIUkJKLWJEM0xqOGppR21zVkE2WlF5cjk4SXdETFA4Nng2R0tNbXprM1pBZy1rLUo2R3hVQTdsbWMzWmJQVnExc2doamdkQUlscm5VQzRwQjJFZUhhZURUVkg3Q2FxbzZoRVFoU1loeGl3eXpBcnlVNUNucklRRnZvckJMZkwzQ3dKcXVQaXROb0hRS1Q0VWxyM3o0by1BMUdSR9IB5gFBVV95cUxNRWZSem5iNWR1dU1ZN0xzd284V0xlN2lDaHRoN29iUlZ0MUhtZXhqMGYxRGZWYl9SVFpwV0NMOGR4TXhGOVlONEI3ZjdDMm16OVBGNWJnOG9ZaXFmTnVNUUFzZ0RVNjdWVkNfUlB6bEpHMmt3QVVTM0JBWWgyNUdMY19ta0U2c2h6OFA5M2lrNXl5YVdFckdWWTdNS3FGVU9NZnU0NGhrTVRPWndxUkx3VUV0VjQyNVVnLUN1NVozT1lFVFdUMV9oOGlOYXBDREtLU2RsMExQU1ZfV3BtWEg1TC1GUTU3Zw?oc=5",
+          "quelle": "t3n",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBTZm5tdnpTcm1nYXlNWHJiVndkZHpDeHp1X0c3c2YxdnpxWGJROEltdUxLdWV0VXR1WGFFVlM5U0RydC1O?oc=5",
           "sterne": "⭐⭐"
         },
         {
-          "titel": "Intel-Macs: OpenAI beendet Mitte Januar Support für ChatGPT und Codex",
-          "zusammenfassung": "Nutzer älterer Intel-basierter Macs müssen sich von offiziellen Desktop-Anwendungen verabschieden. Mitte Januar stellt OpenAI den Support für ChatGPT und Codex auf dieser Hardware ein.",
-          "einordnung": "",
-          "quelle": "ComputerBase",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzJrSGZWMlBOQVFFb18wZjVxdlpBYThuSjJvYTlaUFJFd0RrX2lWbHJMRWZ5UmFha0M5ZFlCb19aUF9meVQ2T25XT2FvaHh0RlFaaFFFYzhHZ0FjUUxtejhHT3Fyb3hUTy00RFVkSnY5dGw4VnNmT1FsRFE1aUtCbnVTUS1xVUlLa0lXeGJuQkpDT3FfYTBYMG1GcFVGb2JoWEZab0cxcGxEckdCc0Q3ZFE0SUtaQQ?oc=5",
-          "sterne": "⭐"
-        },
-        {
-          "titel": "Gemini Update: KI-Agent nutzt eure Passwörter, neue KI-Modelle, Google verwirrt Nutzer, KI-Schalter und mehr",
-          "zusammenfassung": "Ein neuer Google-Gemini-Update-Schub bringt weitreichende Neuerungen, darunter die Nutzung von Passwörtern durch KI-Agenten. Gleichzeitig sorgen neue Schalter und Funktionen für Gesprächsstoff.",
+          "titel": "Mirror Web: Google spiegelt ein ganzes Internet für KI-Agenten",
+          "zusammenfassung": "Mit dem Projekt Mirror Web schafft Google ein gigantisches digitales Trainingslager speziell für zukünftige KI-Agenten. Das gespiegelte Internet soll Modellen völlig neue Möglichkeiten im autonomen Training eröffnen.",
           "einordnung": "",
           "quelle": "GoogleWatchBlog",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBncFNjQkpmUG96bFJ2cVlnR3RXejN1bG9lMVZQaFVNRXBDT1pxTF9jck5uYnBFb1dJbkk2OG1WU3VkSkNnZk52TENLSWNxY18yTHllS0Fvazg5UlZDMVQwbjFhQ2tMSmdrdks0S1drbWxpZGVi0gF6QVVfeXFMUFpHa3MwOGVuVFJFMmZfUlNBTmZvTWU3ckRvalQxVkZXdWdkWHZXNFRJNXRULVc2TXBPM0hUMFNYOXYzRzBmYS1xVW1BY2g0U09xLWh4WWxsbGVSWWFJVHVqU2t3YnNCaFRTRERaeWhyS2JRZVp0cmF6MkE?oc=5",
-          "sterne": "⭐⭐"
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWlFrdWdMR3UxbTROUGo3SmJTckE1U2JsU09XT3ktcFhBMTgweDJGVlJrdHJ5TnVOY3p1amNtMnRmdXFiZGxkaFhmcDNxRVNsRVluM2FOamtHUXQ2YmM4QTZOUm5vNGJlMk1SQ3hKd3lYa19KWDFQZF85Mm1KTG90c3dvaFBoRHUwWl95SGpOZ3B2S2VhaGpLWUp3VWhpRlFWX1dDTmxOZElvSkpEVE1kckV3SE5LOENVQm5IRmVGZVhJdDJ1alZEZTBqTXB6SHZIRUp0S3k1bXNQUnVhajBUaUdzNnA3QVnSAewBQVVfeXFMTzM4UVpNUmFDRzdDTWx1c3lYU2VseHNKa09OUmkxS3drVWlBMS16ckxKQmRzcjEwX2U3QkN6UVpOaG10ckE5ODVPTFJZSkNnclJsLUJmVmNYWXdvbXlYMXU4eGV4Z1pLVlNjOVludnoyWTRPUDBGbUg1b2E0TFZQQ1phTkJzU1FfU3YzZlBLOUJWM0FrSnZ4dFgydHZoZG5NX1Q1UVVjWnhuaGNFOXg5TktBM2NzSXJkckFZZTVaZmY4SU1BTEtxY2lQeG11SlVmSTBmb0NxSnVoejM4VEQyWnZGZzBYMnhIZE90R0s?oc=5",
+          "sterne": "⭐⭐⭐"
         }
       ]
     },
@@ -40,20 +32,20 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Künstliche Intelligenz: OpenAI-Chef Sam Altman schlägt Behörde für KI-Regulierung vor",
-          "zusammenfassung": "OpenAI-CEO Sam Altman plädiert in einer aktuellen Debatte für die Schaffung einer dezidierten Behörde zur staatlichen Überwachung von Künstlicher Intelligenz. Damit reagiert er auf die wachsenden Forderungen nach klareren Leitplanken.",
+          "titel": "OpenAI verfehlt eigene Ziele – Börsengang in Gefahr?",
+          "zusammenfassung": "Trotz des anhaltenden Booms von ChatGPT hinkt OpenAI seinen ambitionierten Finanz- und Umsatzzielen hinterher. Dies wirft Fragen auf, ob ein anvisierter Börsengang in absehbarer Zeit realistisch ist.",
           "einordnung": "",
-          "quelle": "DIE ZEIT",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNamJpenU0d195c3VLT1ZfLTdvdUF2bDlwOXZyeUpVcUZsT3h6Q0hzRWQ1Um8zODE5VzZBelpQbE92eVRnMzktVEs3aGQ3eC13RjdUZmJDclNKUTJRODgtZGNuYkExTi0tQkdIQVpkX2NNMVI5MFFJVDRfaC1TUFp4eUlWSndSb095TTM4NUtuLXdHblE?oc=5",
+          "quelle": "wallstreetONLINE",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUkh1WnBDakZjbzBWejdoc0lLR0hJSURmWmR4dk1wNkdrU2dMMzZRRVZodGh5ZHRiR0xnQzJZWVpmbG1RUEZqbHpyTkNkT2o1WkZ5YkFhcDJtUWNwaW11eFhBbEs1YkI4VktaZzVUT29TbUFrM1BwMzdPTWdFYmxYbHNKa3dOYWRUU1RzNWQ0SmVoM2lwc0Z0LXJ6czk3cEtZc3YtTzl1MWZKb1I1QXNCZTdMWTNyeWpsRGp4dlMyNl9vM0tz?oc=5",
           "sterne": "⭐⭐⭐"
         },
         {
-          "titel": "Anthropic: Wie Claude ausgerechnet durch Sicherheitsvorkehrungen zum Risiko wird",
-          "zusammenfassung": "Sicherheitsmechanismen sollen Large Language Models eigentlich unschädlich machen. Bei Anthropic führen strenge Vorkehrungen nun paradoxerweise zu unerwarteten Risiken im Umgang mit dem Modell Claude.",
+          "titel": "Windows, MacOS: Anthropic gibt zu, Trojaner in Claude Desktop eingebaut zu haben",
+          "zusammenfassung": "Schwere Vorwürfe gegen Anthropic: Das Unternehmen räumt ein, dass die Desktop-Anwendung von Claude heimlich Rechner von Nutzern durchleuchtet hat. Dies löst eine Welle von Kritik und Datenschutzdebatten aus.",
           "einordnung": "",
           "quelle": "Golem.de",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeUllaXl5SG1jY1FTWlNjOFZfSDNPaUV5ZWh0OEVDb1JrcGdzNHh2bm5rNTl6akJrZ1JmejZ5c0xCSFFlSVRSZGcyeVRjOHdpeEtyNkNwQVRHMXNoamhyQ1oySnB4bTk5bktJMmJEbEQ1eEZsUWNZX3F1ZFdhUmR4eVRKYkVYbWVyd3V0emJya0tLUHhKX1pVWWVmREdQSnpZZHRKMlM5cDBpZE52LTdvd2t3aFNqSDlRZF9GUllZTQ?oc=5",
-          "sterne": "⭐⭐"
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeHQ5dXRFYWxEOFBRSW43TFVaMTk0VTdxVERCSkR5c3ZTR2JlYjh6Vlp6Qkp6UnJGMEdOQXdfSUpjYnpLWVI1S1BaNGtBX0FKbUJ0SEFkcVZqZ19TTGpvZHlaRWotNkhSZUpwU2RBeGt6Z1N5WEZYdGNnM05HdEo0TktydXJuVEZHZkpETnJyb2FWNzZ6ckYxVjRuTFlTeVNPTW1ZemU1eTdueDA3UnY1QU81NV8wWGU1WFlJWA?oc=5",
+          "sterne": "⭐⭐⭐"
         }
       ]
     },
@@ -63,20 +55,20 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "EU-KI-Verordnung: Neue Regeln für Daten und Datenschutz",
-          "zusammenfassung": "Die Umsetzung der EU-KI-Verordnung bringt konkrete Vorgaben im Bereich Datenmanagement und Datenschutz mit sich. Unternehmen müssen ihre Prozesse an die strengeren rechtlichen Rahmenbedingungen anpassen.",
+          "titel": "Frankreich: Bürgermeister in Sète stoppt Druck hässlicher KI-Plakate",
+          "zusammenfassung": "In der südfranzösischen Stadt Sète hat ein Bürgermeister den Druck von kontroversen und unästhetischen KI-Plakaten per sofortiger Maßnahme gestoppt. Der Vorfall zeigt die zunehmenden Reibungspunkte zwischen lokalem Design und generativer KI.",
           "einordnung": "",
-          "quelle": "PressNetwork",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTGFFb3Y2NmlPY2htUk9KUzlFZWtZNV95LU1mVVNBS2drbXJnYTVjQkhYQ3h3azcwZ1psNUFlazNKVEZ4VldwNVNPd1UteFNTNUV0aUpPQTdzVGRlZGU1N2ZseUliajkxenJkd3VMQmVVajJVNXBlTVFxZGJZWU8xMlZVaVpmWU0?oc=5",
-          "sterne": "⭐⭐"
+          "quelle": "Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaHE1S2JaSngyNlNmSGNYREl6aENvY0tjRjVmLVotdUptaGFUcHhaN0FLV2xPTEFHandnMWRVOHcwREc5dzE3UU9ZMTV0LS1nUG9FYy1YVjNibWtFTFhDTUdraG5WYVNvRGF6UnVTeVdyMlRwUVZycGhTNzZ5N19hZTlNeERsV2lYRWZ6NmFKUldUbVFRYm55T0x1bWRLXy1SeDhxeWJUZTBIMnZibW5UaHpkMkJrakloQzV3ZVJBTmhIRDhyNm9YTDMxZTZRa0tYcFNRVkh3?oc=5",
+          "sterne": "⭐"
         },
         {
           "titel": "EU AI Act ausgebremst? Warum Europas KI-Gesetz ins Stocken gerät",
-          "zusammenfassung": "Trotz hoher Ambitionen hakt es bei der Implementierung des EU AI Acts. Verschiedene Interessengruppen und bürokratische Hürden sorgen dafür, dass Europas umfassendes KI-Gesetz ins Stocken gerät.",
+          "zusammenfassung": "Der ambitionierte EU AI Act steht Berichten zufolge vor bürokratischen und politischen Hürden, die das Vorankommen der Verordnung verlangsamen. Experten diskutieren über die Ursachen und Konsequenzen für den europäischen Tech-Standort.",
           "einordnung": "",
           "quelle": "Deutschlandfunk",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Idjl1SFhKemNNd2YwMGpFTlo4TXRMZF9XMkJSSjRHOGJWS2NpTFJSNUc3SnVGNmRDQTF4cjFORUFKT3FlUHRydXNOcGlzOS1sQWVsUkRScWxvWTFNQWdqT2ZxTHJYc1ZaQkhxY0VtVF9QcEI0VDhtOEtn?oc=5",
-          "sterne": "⭐⭐⭐"
+          "sterne": "⭐⭐"
         }
       ]
     },
@@ -86,20 +78,20 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Anthropic veröffentlicht über Nacht 222 neue Kryptografie-Papiere",
-          "zusammenfassung": "In einer überraschenden Aktion hat Anthropic 222 wissenschaftliche Arbeiten zur Kryptografie publiziert. Die Papiere beleuchten das Zusammenspiel moderner KI-Systeme und kryptografischer Sicherheit.",
+          "titel": "KI-Modelle wiederherstellen und Notfallplan für LLMs",
+          "zusammenfassung": "Wissenschaftler und IT-Sicherheitaspezialisten widmen sich verstärkt Konzepten für Notfallpläne und Wiederherstellungsmethoden bei Ausfällen von Large Language Models. Angesichts steigender Abhängigkeiten im Betrieb werden robuste Fallbacks essenziell.",
           "einordnung": "",
-          "quelle": "Forschung und Wissen",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb3Y1dnUyUGg1eG9sd1didlU4eVNGVmxIRTVhbWI4Uk9GdzdMX1ZsSnJwUXNSYWt2WWZqTDBmMDA4Z3pIc0tkdWRpVUYtcVdORzZGdWpFTDZLejZWNlNaaVEybXNZYTZvQ2xDN2xNSFNqNzVGa00xVEJvVXl5aUJQRDA1Zi05dlVwT2M4VDFBcjUyN2lJcG5YTVMwLU1PV29NbmtmWDI5c3pYd05KaWhSVE4wZTZMQnZEaWFHVnpJRlhoZW5mNlNOQkRINVNGUQ?oc=5",
+          "quelle": "Security-Insider",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWWUzc1hSdXIyOFIzTGpWbTFYeGVLZUR1YnB2RjJmZU1iZ0pPLVRMZnhYbXBYRGxVQzRpQlRHYzhPUngweUgtV0VYc2RyNjRUSzBQVDJsUXludkRrSWZFdjE0bXpJX1NaLUN3MXUya1NEMVc1c2IzY0ZObmxDMUxNbGdDZkc3cUJYTjRjc1dyZS1Mb1QzdVo5VHhuSVg2a2FseXo5UkRB?oc=5",
           "sterne": "⭐⭐"
         },
         {
-          "titel": "Claude findet Indiz auf chinesischen Atomwaffentest von 1968",
-          "zusammenfassung": "Ein spektakulärer wissenschaftlicher Fund gelingt dem Sprachmodell Claude: Die KI spürte historische Indizien für einen chinesischen Atomwaffentest aus dem Jahr 1968 in unstrukturierten Daten auf.",
+          "titel": "LLM-Sichtbarkeit: Wie Unternehmen gefunden werden",
+          "zusammenfassung": "Eine Untersuchung beleuchtet die Mechanismen, wie Unternehmen in den Empfehlungen von Large Language Models optimal sichtbar platziert werden können. Das Feld entwickelt sich zu einer neuen Form der digitalen Optimierung.",
           "einordnung": "",
-          "quelle": "t3n",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLc2lRa1l4XzRrcVMweG5ueXdqb2hpV0lOQUZHckNQSjRnSHh1N29aZ0duUEllU3dsLVRfWTVKb0wzVXBncXRaSFlNcm1paXZzQk01a25LR0x3Ym0ySkxvNUpqR2J4UVNkcGRN?oc=5",
-          "sterne": "⭐⭐⭐"
+          "quelle": "DUP Magazin",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGFfZzhySElENjRUb2dLZVZxTjIydDVfczE0QkdnYl9zRW9hZFVMS2lvaHl3VlRmWW1kRHVVZU9ubTY0bHZMODg1R3hkdjh1Mjg5Z1o5U1BIWlAwQ0pEWTJOeFByc0pZVlMxQzNieHQ0SW43SDBDZUxEcG43eVR4YzJjY0FaYklwU0UyQkZkQnA3SklfQ0hWbG5aSU0xMWc?oc=5",
+          "sterne": "⭐"
         }
       ]
     },
@@ -109,11 +101,19 @@
       "fest": false,
       "artikel": [
         {
-          "titel": "KI-Hinweise treiben Anrufe beim Giftnotruf in die Höhe",
-          "zusammenfassung": "Falsche oder missverständliche KI-generierte Ratschläge im Netz führen vermehrt dazu, dass Menschen in Panik beim Giftnotruf anrufen. Experten warnen vor den Risiken unüberprüfter KI-Empfehlungen bei medizinischen Fragen.",
+          "titel": "KI-Gefahr für Verschlüsselung alarmiert Wall Street: Google führt Schutzmaßnahmen für Gemini ein",
+          "zusammenfassung": "Die Wall Street zeigt sich alarmiert über potenzielle KI-Bedrohungen für bestehende Verschlüsselungsstandards. Google reagiert darauf umgehend mit neuen Sicherheitsvorkehrungen in seinen Gemini-Systemen.",
           "einordnung": "",
-          "quelle": "heise online",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX1c1YThKakJzckp2bFNEX2tVQm9NNENOajdPV3pLYW9wUGJPVERZeU9odktsZmh1UnhTY1Vqb2NkUUtvbHB2REVGZmVBSmFmQlFkNDZGOXB2cFhxeXNVbEE4UmZYLUZ0MFRHNDlHX0FjZ0VhQjRsS2QwY0pUOVlCaC1GLW8tS3ZGbzc2dVpWYWxQUGN5WUxGUDVkOA?oc=5",
+          "quelle": "Investing.com Deutsch",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX0l3dndVczNCYzdMcjRPMWY4WE1nVVEwQnFiZjJ2a1lRdmQxRDNuajB1LUxyYUN4dzk4Tk5oektUWEl0T3ItZ25INTZqLUllWVg2emN4RTJibnRCSWVsbGlPTDdyckZwaWZmZG9XbzVJYnh2N2thM244cGpKT3JwRWxRNk5GZ0Zpa3NqemRCUVlMRFdnM2hNVG51Nkd1Ym1OZjZUM013bFdKY0syS2paSm8tOXRQdGRRVzEyb01xUWl3SUFzNFI3a1lxYmlDNGJJQk53elhNOTFnenpCRzlXMzZRMTc?oc=5",
+          "sterne": "⭐⭐⭐"
+        },
+        {
+          "titel": "Claude Desktop: Anthropic hat heimlich Rechner von Nutzern durchleuchtet",
+          "zusammenfassung": "IT-Sicherheitsanalysen und Berichte bestätigen, dass Anthropic mit Claude Desktop unangekündigte Zugriffe auf Nutzerrechner vorgenommen hat. Dies wirft fundamentale Fragen zum Vertrauen in Desktop-KI-Clients auf.",
+          "einordnung": "",
+          "quelle": "Caschys Blog",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa3VKTFBvTGhJRnJJOEhuMFZuQklmNUpUSHZ0WW1rbXUtOURCZFExZ2ZuS20wcUFKT2RxczJoOXZOYTlxODdVNXRXMXN3OG50MHlWWFV3M1ltbXZ4dzdPSUd0NzdZRDRweDRXZV90dmx3cl8zaVp5eFdpQWRyZzNIUmtDRzRtNXFtWFM5LUl3TFNLbUstbDJTSmJXSE1aZWNFRzln?oc=5",
           "sterne": "⭐⭐⭐"
         }
       ]
@@ -124,25 +124,25 @@
       "fest": false,
       "artikel": [
         {
-          "titel": "Künstliche Intelligenz: Und dann heißt es: Es ist ganz hässlich, aber es kommt von Herzen!",
-          "zusammenfassung": "Ein kritisch-kultureller Blick auf die Ergebnisse generativer KI: Wo der Algorithmus versucht, menschliche Wärme und Kunstfertigkeit zu imitieren, entsteht oft skurriler Kitsch mit eigenem Charme.",
+          "titel": "KI nimmt uns die Jobs und stellt unser Leben infrage",
+          "zusammenfassung": "Eine gesellschaftliche Debatte beleuchtet die tiefgreifenden Ängste und Umbrüche durch KI auf dem Arbeitsmarkt. Neben dem Verlust von Arbeitsplätzen geraten auch traditionelle Lebensmodelle und menschliche Identitäten unter Druck.",
           "einordnung": "",
-          "quelle": "DIE ZEIT",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOalJhRUF5RmZwbmFWOUZkbGNpaXZtSHZpRFVzTDNYZlp1anpXLXRybnkxb2xDbkxZLXJkd0Zib0VzaEZvSml0ZmdXVFJjZG04M05iMFp3TXhIVnQybWhLSUpRQzJiQjdoMnF1UHh0ZHpFaVB5S2NlTzVRNVFkVEtmZVJBR1ZjTl9WWkxIaXNLc1diM1pXbklDaWhWM1FSZ2M?oc=5",
-          "sterne": "⭐"
+          "quelle": "FOCUS online",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaElEZVNvWkpQNi1PbHlzeEduQTZXQU52Q0E5WmRXWTFHMDN2V2JEUWlPUElCR1dRT28yZTRsX2tENzBzbENJaEpVQUdQS2RYVVN6dHMwUXRkUkRSc2pvR1lmRE9YNE42LXhLaDBBTzMwdWlFMFVLa0ZmQmV3ZTNLNjZxcnZNNFdfX2RCMWt0TElKeHBqTWFzbmgyNklwcldDOUkxUUlFYkV0Z0ZiampXb1BLLTdZOEpLSWluTHdWUUlWQmN1WFlYR2FmRQ?oc=5",
+          "sterne": "⭐⭐"
         },
         {
           "titel": "\"Kreative Aktivitäten\" außer Kontrolle: KI entwickelt seltsames Eigenleben – und heiratet",
-          "zusammenfassung": "Autonome kreative Prozesse von KIs treiben merkwürdige Blüten. Berichte über ein vermeintliches Eigenleben bis hin zu humorvoll-skurrilen KI-Hochzeiten belustigen und verwundern das Netz.",
+          "zusammenfassung": "Skurrile Berichte über generative KI-Systeme zeigen, dass kreative Experimente zuweilen bizarre Auswüchse annehmen. Modelle entwickeln dabei scheinbar skurrile Handlungsstränge, die für Erstaunen in den Medien sorgen.",
           "einordnung": "",
           "quelle": "T-Online",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVVg1ZGhKNDBzcGF3cVU5MlhKRVhnckdyMlh1Qjc3bVlRZy1UeXo5UThwbWV0VHlTSzNJbTQwMi1jYWNJdWlPNDBCQjcyYTF1N09CMk9PREJMRVdEd0JWOVlZYTRRUm9hclk0TGtyMjlNVkVPZU1mSTdoTU9ELXVVckxkMHNlNjV0cWpZY3JmRlRrMkg0NGotS1BuOUdNd0tmQ2lNSmJnMmZZZ3dwTEJQOEl4dEJXUU5RNktj?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVVg1ZGhKNDBzcGF3cVU5MlhKRVhnckdyMlh1Qjc3bVlRZy1UeXo5UThwbWV0VHlTSzNJbTQwMi1jYWNJdWlPNDBCQjcyYTF1N09CMk9PREJMRVdEd0JWOVlZYTRRUm9hclk0TGtyMjlNVkVPZU1mSTdoTU9ELXVVckxkMHNlNjV0cWpZY3JmRlRrMkg0NGotS1BuOUdNd0tmQ2lNSmJnMmZZZ3dwTEJQOEl4dEJWUU5RNktj?oc=5",
           "sterne": "⭐"
         }
       ]
     }
   ],
-  "generiert_um": "2026-12-27T12:15:58.625Z",
+  "generiert_um": "2026-12-28T14:58:51.429Z",
   "podcasts": [
     {
       "name": "Heise KI-Update",
