@@ -1,7 +1,47 @@
 {
-  "aktualisiert": "2026-12-28T17:37:39.828617+00:00",
+  "aktualisiert": "2026-12-29T15:41:37.890736+00:00",
   "zeitraum_tage": 7,
   "videos": [
+    {
+      "kanal": "sandan AI",
+      "titel": "Was ist Agentic Marketing? KI-Agenten im Marketing einfach erklärt",
+      "link": "https://www.youtube.com/watch?v=zyaRiuWJbpk",
+      "video_id": "zyaRiuWJbpk",
+      "thumbnail": "https://img.youtube.com/vi/zyaRiuWJbpk/mqdefault.jpg",
+      "datum": "2026-12-29T08:00:08Z",
+      "datum_de": "29.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "Morpheus Tutorials",
+      "titel": "Das Gratis-Modell schlägt Fable 5.2?!",
+      "link": "https://www.youtube.com/watch?v=g6Fjt-12OxI",
+      "video_id": "g6Fjt-12OxI",
+      "thumbnail": "https://img.youtube.com/vi/g6Fjt-12OxI/mqdefault.jpg",
+      "datum": "2026-12-29T07:35:31+00:00",
+      "datum_de": "29.12.2026",
+      "quelle": "kanal"
+    },
+    {
+      "kanal": "Dein KI-Handbuch",
+      "titel": "ChatGPT richtig fragen: Bessere Antworten Schritt für Schritt",
+      "link": "https://www.youtube.com/watch?v=YeRm32ppOQE",
+      "video_id": "YeRm32ppOQE",
+      "thumbnail": "https://img.youtube.com/vi/YeRm32ppOQE/mqdefault.jpg",
+      "datum": "2026-12-28T21:05:02Z",
+      "datum_de": "28.12.2026",
+      "quelle": "suche"
+    },
+    {
+      "kanal": "KI Agenten Insider | GrokBot & Automation DE",
+      "titel": "Budget 2027, Zahlen verstreut? So plant dein KI-Agent dein Jahresbudget (GrokBot)",
+      "link": "https://www.youtube.com/watch?v=Oe215-OoeQM",
+      "video_id": "Oe215-OoeQM",
+      "thumbnail": "https://img.youtube.com/vi/Oe215-OoeQM/mqdefault.jpg",
+      "datum": "2026-12-28T17:42:25Z",
+      "datum_de": "28.12.2026",
+      "quelle": "suche"
+    },
     {
       "kanal": "Klartext mit Ki",
       "titel": "n8n installieren: Dein erster KI-Agent, der Mails sortiert",
@@ -53,16 +93,6 @@
       "quelle": "suche"
     },
     {
-      "kanal": "Gedankenmaschine",
-      "titel": "WhatsApp KI-Agent mit n8n: Termine 24/7 automatisch buchen (DSGVO-Check &amp; Anleitung)",
-      "link": "https://www.youtube.com/watch?v=c35WX1U1EmA",
-      "video_id": "c35WX1U1EmA",
-      "thumbnail": "https://img.youtube.com/vi/c35WX1U1EmA/mqdefault.jpg",
-      "datum": "2026-12-27T18:00:08Z",
-      "datum_de": "27.12.2026",
-      "quelle": "suche"
-    },
-    {
       "kanal": "Julian Ivanov | KI-Automatisierung",
       "titel": "Claude 3D Builds ist da: Alles, was du wissen musst",
       "link": "https://www.youtube.com/watch?v=YylapzVFqhw",
@@ -104,7 +134,7 @@
     },
     {
       "kanal": "Sascha Taschan",
-      "titel": "Kostenlose Agent IDE`s die du UNBEDINGT Testen solltest",
+      "titel": "Kostenlose Agent IDEs: T3 Code vs. Orca im direkten Vergleich",
       "link": "https://www.youtube.com/watch?v=7jTqEjM9og8",
       "video_id": "7jTqEjM9og8",
       "thumbnail": "https://img.youtube.com/vi/7jTqEjM9og8/mqdefault.jpg",
@@ -113,42 +143,12 @@
       "quelle": "kanal"
     },
     {
-      "kanal": "KIwi – KI einfach erklärt",
-      "titel": "MCP Server Tutorial Deutsch: KI Agent mit Python und Claude Code",
-      "link": "https://www.youtube.com/watch?v=ZC29-JyjzNo",
-      "video_id": "ZC29-JyjzNo",
-      "thumbnail": "https://img.youtube.com/vi/ZC29-JyjzNo/mqdefault.jpg",
-      "datum": "2026-12-27T12:46:39Z",
-      "datum_de": "27.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Samuel Peiffer",
-      "titel": "12 kranke Claude Skills, die gerade explodieren (hätte ich die früher gekannt)",
-      "link": "https://www.youtube.com/watch?v=m50QONI9II8",
-      "video_id": "m50QONI9II8",
-      "thumbnail": "https://img.youtube.com/vi/m50QONI9II8/mqdefault.jpg",
-      "datum": "2026-12-27T11:15:26Z",
-      "datum_de": "27.12.2026",
-      "quelle": "suche"
-    },
-    {
-      "kanal": "Everlast AI",
-      "titel": "GPT-Ada & Claude Opus 5.6: Alles was du jetzt wissen musst | KI-NEWS",
-      "link": "https://www.youtube.com/watch?v=O69fLZxdf-s",
-      "video_id": "O69fLZxdf-s",
-      "thumbnail": "https://img.youtube.com/vi/O69fLZxdf-s/mqdefault.jpg",
-      "datum": "2026-12-27T09:15:08+00:00",
-      "datum_de": "27.12.2026",
-      "quelle": "kanal"
-    },
-    {
-      "kanal": "Shakeela ZQ",
-      "titel": "Nutze Claude besser als 99 % der Nutzer 2027 (vom Anfänger zum Profi) | Opus 5.5 | 3D Build",
-      "link": "https://www.youtube.com/watch?v=6mi6tbZSHBs",
-      "video_id": "6mi6tbZSHBs",
-      "thumbnail": "https://img.youtube.com/vi/6mi6tbZSHBs/mqdefault.jpg",
-      "datum": "2026-12-27T09:00:05Z",
+      "kanal": "KI Praxis",
+      "titel": "ChatGPT für Excel: 10 Formeln, die du nie wieder auswendig lernen musst",
+      "link": "https://www.youtube.com/watch?v=GM52ZHJUrrs",
+      "video_id": "GM52ZHJUrrs",
+      "thumbnail": "https://img.youtube.com/vi/GM52ZHJUrrs/mqdefault.jpg",
+      "datum": "2026-12-27T13:36:06Z",
       "datum_de": "27.12.2026",
       "quelle": "suche"
     }
