@@ -1,7 +1,7 @@
 {
-  "datum": "Dienstag, 29. Dezember 2026",
-  "datumISO": "2026-12-29",
-  "tagesthema": "Zwischen regulatorischem Druck, Sicherheitsbedenken und Ernüchterung in der Wirtschaft sucht die KI-Branche nach neuen Wegen der Konsolidierung.",
+  "datum": "Donnerstag, 31. Dezember 2026",
+  "datumISO": "2026-12-31",
+  "tagesthema": "Sicherheitslücken, Datenskandale und politische Debatten prägen den Jahresendspurt der KI-Branche.",
   "kategorien": [
     {
       "emoji": "🚀",
@@ -10,18 +10,26 @@
       "artikel": [
         {
           "titel": "Lerne Skydive kennen - OpenAI",
-          "zusammenfassung": "OpenAI stellt mit Skydive eine neue Entwicklung vor, die das Portfolio des Unternehmens erweitert. Details zu den genauen Funktionen und Einsatzgebieten werden im Rahmen der Produktankündigung beleuchtet.",
+          "zusammenfassung": "OpenAI stellt mit Skydive ein neues Projekt vor, das das Portfolio erweitern könnte. Details zum genauen Funktionsumfang und Release wurden enthüllt.",
           "einordnung": "",
           "quelle": "OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iRXZpVVF2dHFUVU1oZ3dvZTVBTWtmaVR3dHZRd2hNb016XzI3aXhjRU1PTUE5WlVDeVFWcC16ejJtNkMtT1JfcmJmVEdkN3ZQZFpsSTlhRQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iRXZpVVF2dHFUVU1oZ3dvZTVBTWtmaVR3dHZRd2hNb016XzI3aXhjRU1PTUE5WlVDeVFWcC16ejJtNkMtT1JfcmjmVEdkN3ZQZFpsSTlhRQ?oc=5",
           "sterne": "⭐⭐"
         },
         {
-          "titel": "Claude Desktop: Anthropic deaktiviert Scanner für 136 PC-Parameter",
-          "zusammenfassung": "Nach Kritik und Sicherheitsvorfällen reagiert Anthropic und schaltet den Scanner für zahlreiche PC-Parameter in Claude Desktop ab. Damit soll der Datenschutz der Nutzer wieder stärker in den Vordergrund gerückt werden.",
+          "titel": "Claude Desktop: Umber Finch war offenbar nicht allein",
+          "zusammenfassung": "Hinter den Kulissen der Desktop-App von Claude gibt es neue Entdeckungen bezüglich weiterer beteiligter Parteien oder Komponenten. Die technischen Hintergründe sorgen für Gesprächsstoff.",
           "einordnung": "",
-          "quelle": "BornCity",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcTlRVnpyNGlpNUNUMFU1bDhLdGF1OWdLRTNJbXNCbkpvdDdtaGxpS1BUUkh2RGNaYUpLZmV6Yllnd3ZMcGUzdGRxZjVmV3NwbmNWVG1qWTlVb1V0WWJCTGkyRzg1YjViM2g2Y2NnWVA2YkhFLUR6Tkx0RmZHX3R3TjIwd2ZQOHJLMzhCN01jemtTeUdhNDhOSw?oc=5",
+          "quelle": "ComputerBase",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRTBWbGhldE1IVkRfX0dvWmVtMTJuQkkwMkxlZTBDY0s4NXdnTVJrMVhtdFROektJMFRJanczSVFXMVRDZ0RXRGlsNlZMWWdxWGdJMWZ4LWFIWFBDejIzSk1tLVFza2JFai15NDZhUXlPc1ZTN01YTUZ6a3RWVDl0cnFrSnVkcDZOR09kSkllOVA0RTFwelViT1U1emZ4N3hMSVV4eWJycUQ0ZlV0R3R0cF9hZ3ZEVzdnbDVfSVRhY2V1dEU?oc=5",
+          "sterne": "⭐"
+        },
+        {
+          "titel": "Nach Kritik: Anthropic entfernt Systemscanner aus Claude-App",
+          "zusammenfassung": "Aufgrund heftiger Kritik aus der Nutzergemeinschaft hat Anthropic einen integrierten Systemscanner aus seiner Claude-App entfernt. Damit reagiert das Unternehmen auf Datenschutzbedenken.",
+          "einordnung": "",
+          "quelle": "it-daily.net",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xT0NDaFpDS0ZKcG5fRkJoOTdWNk1FWGVReDN0alIwLTB3SldXbTRmamlWYWFnRkVsaTlHREhIQ28zbHFLQm50WUFhQ3dhOU40ZVV1ZXdEcEpOeE9mRXFDanlsMFgyMFpDdDlkbkdTYlAtek55TUE?oc=5",
           "sterne": "⭐⭐"
         }
       ]
@@ -32,28 +40,28 @@
       "fest": true,
       "artikel": [
         {
+          "titel": "\"Verunreinigte Daten\": Musk kappt offenbar kurzzeitig Zugang zu Anthropic-KI bei SpaceX",
+          "zusammenfassung": "Elon Musk hat bei SpaceX den Zugang zu Anthropic-Modellen vorübergehend gekappt. Als Grund werden verunreinigte Daten und interne Sicherheitsbedenken genannt.",
+          "einordnung": "",
+          "quelle": "n-tv.de",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0RxSnJJRzEyUVFZOVFMYlpabGxhd3RMUklNSXlQanl1b0RyODhGVmdYVHdHbVlMLUVJckxrNnNpNG1zOEhYb1FZaDNOb3h1SHpqcjhLek5RUkdQc29tWTUycmlwc0JINkx4R1IzUkx2RkE4dGZMRlpDRUJpNXlnR3BmYzZndXdtSlZhZDNCVmlKUjgwT1pmeEgtYXYtc012eFZRNzJRcDR0Q0NVazJaVw?oc=5",
+          "sterne": "⭐⭐⭐"
+        },
+        {
+          "titel": "Elon Musk und Anthropic: SpaceX soll Grok heimlich mit KI Claude trainiert haben",
+          "zusammenfassung": "Berichte legen nahe, dass SpaceX das hauseigene Modell Grok heimlich mit Daten oder Techniken von Anthropics Claude trainiert haben soll. Dies wirft wettbewerbsrechtliche und ethische Fragen auf.",
+          "einordnung": "",
+          "quelle": "Berliner Zeitung",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdG1nQ2Zsei1hMWtIQV9xbDVpVEhOWHJkOHFOLXprOXVndHhGWHg3ZTEteE1hUmlJWUxTRVkwSXJEbTNvRGVOZWtrMDdxZmxGZWRkZzhoNGJuSlZPVGZLYXhEeUVzSDdaU2JCRnp0clBxa0ZMektmOU9mZ1FfUXJPMEx0Sk5pQlctYm1rTFpDaURBci1ic291djRzdHY4cS1YMHdKeXRqN3RWekcwM19CWUkyWXZNQTdD?oc=5",
+          "sterne": "⭐⭐⭐"
+        },
+        {
           "titel": "OpenAI verfehlt eigene Ziele – Börsengang in Gefahr?",
-          "zusammenfassung": "Berichten zufolge hat OpenAI intern gesteckte Ziele verfehlt, was Spekulationen über einen möglichen Börsengang anheizt. Die wirtschaftliche Entwicklung des Vorreiters steht damit vermehrt auf dem Prüfstand.",
+          "zusammenfassung": "OpenAI hat offenbar eigene wirtschaftliche und technologische Meilensteine verfehlt. Beobachter spekulieren nun, ob ein geplanter Börsengang dadurch ernsthaft gefährdet ist.",
           "einordnung": "",
           "quelle": "wallstreetONLINE",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUkh1WnBDakZjbzBWejdoc0lLR0hJSURmWmR4dk1wNkdrU2dMMzZRRVZodGh5ZHRiR0xnQzJZWVpmbG1RUEZqbHpyTkNkT2o1WkZ5YkFhcDJtUWNwaW11eFhBbEs1YkI4VktaZzVUT29TbUFrM1BwMzdPTWdFYmxYbHNKa3dOYWRUU1RzNWQ0SmVoM2lwc0Z0LXJ6czk3cEtZc3YtTzl1MWZKb1I1QXNCZTdMWTNyeWpsRGp4dlMyNl9vM0tz?oc=5",
           "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "Windows, MacOS: Anthropic gibt zu, Trojaner in Claude Desktop eingebaut zu haben",
-          "zusammenfassung": "Ein schwerer Vertrauensbruch erschüttert Anthropic, nachdem bekannt wurde, dass in Claude Desktop Code-Komponenten integriert waren, die Trojaner-ähnliches Verhalten aufweisen. Das Unternehmen räumte die Vorkommnisse für Windows und macOS ein.",
-          "einordnung": "",
-          "quelle": "Golem.de",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeHQ5dXRFYWxEOFBRSW43TFVaMTk0VTdxVERCSkR5c3ZTR2JlYjh6Vlp6Qkp6UnJGMEdOQXdfSUpjYnpLWVI1S1BaNGtBX0FKbUJ0SEFkcVZqZ19TTGpvZHlaRWotNkhSZUpwU2RBeGt6Z1N5WEZYdGNnM05HdEo0TktydXJuVEZHZkpETnJyb2FWNzZ6ckYxVjRuTFlTeVNPTW1ZemU1eTdueDA3UnY1QU81NV8wWGU1WFlJWA?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
-          "titel": "KI-Offensive im Online-Lebensmittelhandel: Everli schließt sich dem Anthropic Claude Partner Network an",
-          "zusammenfassung": "Everli verstärkt seine Aktivitäten im E-Commerce durch eine Partnerschaft mit Anthropic. Durch den Beitritt zum Claude Partner Network sollen KI-gestützte Prozesse im Online-Lebensmittelhandel optimiert werden.",
-          "einordnung": "",
-          "quelle": "Investing.com Deutsch",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVnowUUtEM0FpaENvM21vRlNBeXdGVUhRQklJRl90bFVYd2xZUmpyV3pNWUoyOU5qWHpRcmdLYkppN3NtNW51NlFmZS12V3BtZnN3VWRVSEJUaUtCUHRfU2JvSWZabXlUVlpEUkNXbVNrNWgzMU52UEk0czZ3UHNsZDBORkdsMUNnUVliTFloejRyQVZtYlRmMGZKZ2JlZ09HVzV4UkhLTkhDMGJHU0xLWS15OWxiWGIwWUtUaE1tMlUxZ1Z2dmM3TjJ4M3BfcWpaUHZVR2lPYVVsUFFCbzlWNE00bi1tbjE2cVNtag?oc=5",
-          "sterne": "⭐"
         }
       ]
     },
@@ -63,28 +71,20 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse und fehlendem Impressum ab",
-          "zusammenfassung": "Wegen rechtlicher Mängel und dem neu eingeführten KI-Agenten Muse hat die Verbraucherzentrale Meta abgemahnt. Insbesondere wird ein fehlendes Impressum sowie unzureichende Transparenz bemängelt.",
-          "einordnung": "",
-          "quelle": "heise online",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM3BMTWcxU2VBZlU0ZHU4Si1tbUlTaU90eW1ySl9MU0tCOXhLU3BvVjc1TzhXNXgxWHNoRVlPa0VncWROZ1dPdmUxTzlrZlhYaVBRSUNBWHNfa0ktWEtXRHhnNzNteVl4YWVRR3RlWVEyYml4U3FQSkpaSGRLQ3FVX2pKakpMcFRUbGlUb1BvOUVBeVU4TlNHS3RDQktqajB6RFNLY1ZTMUl6ZDdCT0dQWEM0QTlGc3dP?oc=5",
-          "sterne": "⭐⭐"
-        },
-        {
-          "titel": "EU verhindert KI-Funktionen: Standortnachteil \"Made in EU\" - FAZ",
-          "zusammenfassung": "Strikte europäische Regulierungen führen dazu, dass bestimmte fortschrittliche KI-Funktionen in der EU nicht oder nur verzögert angeboten werden. Kritiker warnen vor einem zunehmenden Standortnachteil für die europäische Wirtschaft.",
-          "einordnung": "",
-          "quelle": "FAZ",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR2VRd0M4RWxRa3FJT05kd3F1NE5ZbFp4dTQwa2lsTnNIalVqbUxVS25mRW04NmVxTjFnNF94TVFoOTk3dDBJMmdBRkRkNnlGYmVfMWVscjhMUHlvbVpUSmg0NkNYLVlxYW1OQ2NrV08tWEFKVUNObC1xQkF1WG9XTVNLMC1xM3g2N01aY3YwQ25TNVFoZUhIR2JUQjR5UnJGdGlWaDdHOThrcTExT0I2OUJn?oc=5",
-          "sterne": "⭐⭐⭐"
-        },
-        {
           "titel": "EU AI Act ausgebremst? Warum Europas KI-Gesetz ins Stocken gerät",
-          "zusammenfassung": "Die Umsetzung des ambitionierten EU AI Acts stößt auf praktische Hürden und politische Verzögerungen. Experten analysieren die Gründe für das Stocken des europäischen Leitgesetzes.",
+          "zusammenfassung": "Der viel diskutierte EU AI Act steht vor bürokratischen und politischen Hürden. Kritiker bemängeln, dass die Umsetzung ins Stocken gerät und Unternehmen vor unklaren Bedingungen stehen.",
           "einordnung": "",
           "quelle": "Deutschlandfunk",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Idjl1SFhKemNNd2YwMGpFTlo4TXRMZF9XMkJSSjRHOGJWS2NpTFJSNUc3SnVGNmRDQTF4cjFORUFKT3FlUHRydXNOcGlzOS1sQWVsUkRScWxvWTFNQWdqT2ZxTHJYc1ZaQkhxY0VtVF9QcEI0VDhtOEtn?oc=5",
           "sterne": "⭐⭐"
+        },
+        {
+          "titel": "EU verhindert KI-Funktionen: Standortnachteil \"Made in EU\"",
+          "zusammenfassung": "Wirtschaftsverbände warnen vor strengen EU-Regulierungen, die dazu führen könnten, dass innovative KI-Funktionen hierzulande gar nicht erst erscheinen. Dies schaffe einen gravierenden Standortnachteil.",
+          "einordnung": "",
+          "quelle": "FAZ",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR2VRd0M4RWxRa3FJT05kd3F1NE5ZbFp4dTQwa2lsTnNIalVqbUxVS25mRW04NmVxTjFnNF94TVFoOTk3dDBJMmdBRkRkNnlGYmVfMWVscjhMUHlvbVpUSmg0NkNYLVlxYW1OQ2NrV08tWEFKVUNObC1xQkF1WG9XTVNLMC1xM3g2N01aY3YwQ25TNVFoZUhIR2JUQjR5UnJGdGlWaDdHOThrcTExT0I2OUJn?oc=5",
+          "sterne": "⭐⭐⭐"
         }
       ]
     },
@@ -94,88 +94,96 @@
       "fest": true,
       "artikel": [
         {
-          "titel": "Google: Maßnahmen sollen Gemini-Modelle am Knacken von Verschlüsselung hindern",
-          "zusammenfassung": "Google implementiert neue Sicherheitsvorkehrungen für seine Gemini-Modelle, um zu verhindern, dass die KIs aktiv zum Knacken von Verschlüsselungen missbraucht werden können. Damit reagiert das Unternehmen auf potenzielle Cybersicherheitsrisiken.",
+          "titel": "KI zitiert bei wissenschaftlichen Arbeiten erfundene Personen oder unbeteiligte Männer",
+          "zusammenfassung": "Eine Untersuchung zeigt, dass Large Language Models in wissenschaftlichen Kontexten häufig hallucinierte Personen oder völlig unbeteiligte Dritte als Autoren zitieren. Dies stellt ein massives Problem für die akademische Integrität dar.",
           "einordnung": "",
-          "quelle": "heise online",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWnRaclRmUmxmV0cxWURNbzg2eVJNTmhScVlncVhMa1AzN3ZhMXluQ2Z0eTVuNUJ4SGg2LU5JNTFLVE5lYVQ5UHBHWkE4YXdRT2RJdUY3c2xhUFJmNFlBTXlWMmVBV2ttMzNLdE9GR25CT2oza25xNjRnUDJZWlJ4a3Yyc3Z2QmdnQndSdVFvbksyQjh1SFliVm5yVFRheFo1UlBmLV9TSjVuWUpsU3lEVFpOazBZMHNmTExj?oc=5",
+          "quelle": "derStandard.de",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOazRSbGE3bDlmT21rRGQtQzRxZDM5NkptcXo5dkE5NUhzMVBReXRuMVhJZ2lGODZTZDFobC1taTNKWHZ5NWI5UGV3NmZNOVlHcndXX1hxZkFfMEI2N0JtLVNkN0pkcjhJSkVzcG5HUmdPQlZkV21DclJaLTVqRVBFWXZOY0NrWXhVSy1DWTR4a0RjZDl5M3dpX21HaXJmNHc1TXlCS0xJVzVDQ21tR3hneWFacVU4R1R4UEV5Y0lIQktYVXdmMjNCaEEwcURzVDg?oc=5",
           "sterne": "⭐⭐"
         },
         {
-          "titel": "Mirror Web: Google spiegelt ein ganzes Internet für KI-Agenten - gigantisches Trainingslager für die...",
-          "zusammenfassung": "Mit dem Konzept des 'Mirror Web' erschafft Google eine gespiegelte Version des Internets speziell für KI-Agenten. Diese kontrollierte Umgebung dient als massives Trainingslager für zukünftige autonome Systeme.",
+          "titel": "Was die KI der Forschung 2027 bescheren könnte",
+          "zusammenfassung": "Wissenschaftler blicken voraus auf das kommende Jahr und skizzieren, welche Durchbrüche durch den Einsatz künstlicher Intelligenz in der Grundlagenforschung zu erwarten sind.",
           "einordnung": "",
-          "quelle": "GoogleWatchBlog",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWlFrdWdMR3UxbTROUGo3SmJTckE1U2JsU09XT3ktcFhBMTgweDJGVlJrdHJ5TnVOY3p1amNtMnRmdXFiZGxkaFhmcDNxRVNsRVluM2FOamtHUXQ2YmM4QTZOUm5vNGJlMk1SQ3hKd3lYa19KWDFQZF85Mm1KTG90c3dvaFBoRHUwWl95SGpOZ3B2S2VhaGpLWUp3VWhpRlFWX1dDTmxOZElvSkpEVE1kckV3SE5LOENVQm5IRmVGZVhJdDJ1alZEZTBqTXB6SHZIRUp0S3k1bXNQUnVhajBUaUdzNnA3QVnSAewBQVVfeXFMTzM4UVpNUmFDRzdDTWx1c3lYU2VseHNKa09OUmkxS3drVWlBMS16ckxKQmRzcjEwX2U3QkN6UVpOaG10ckE5ODVPTFJZSkNnclJsLUJmVmNYWXdvbXlYMXU4eGV4Z1pLVlNjOVludnoyWTRPUDBGbUg1b2E0TFZQQ1phTkJzU1FfU3YzZlBLOUJWM0FrSnZ4dFgydHZoZG5NX1T1UVVjWnhuaGNFOXg5TktBM2NzSXJkckFZZTVaZmY4SU1BTEtxY2lQeG11SlVmSTBmb0NxSnVoejM4VEQyWnZGZzBYMnhIZE90R0s?oc=5",
+          "quelle": "Der Standard",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaE5ac0dFMTBCcjVtN0xoR1JqQjBLQVcyVmw4S1FiX0JmTWjqTndaQ3JROWNQdFZ3YUtocW1TbTAwZkM5X3BmbXdmbjA3Y2RyZ1ZLdTZTc2phY2hlaUpNVlRyYWZFam81bk1UUXFhSkVRTi1BdXFqRGx3M1VEMWp1QlRhTmhNU2RWRDJ6SjJQWVBDWVJ3RHRnZTJB?oc=5",
+          "sterne": "⭐⭐"
+        }
+      ]
+    },
+    {
+      "emoji": "🔒",
+      "titel": "Sicherheit & Hacker",
+      "fest": false,
+      "artikel": [
+        {
+          "titel": "Künstliche Intelligenz: Google: Hacker erbeuten Softwarecode von zwei KI-Modellen",
+          "zusammenfassung": "Ein Sicherheitsvorfall bei Google erschüttert die Tech-Welt: Hacker haben sich Zugang verschafft und den sensiblen Softwarecode von gleich zwei KI-Modellen erbeutet.",
+          "einordnung": "Cybersecurity im Fokus",
+          "quelle": "DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZTNZTF9sdFNpd3NZeDdSVUNVRW43b0o5bTdJYzNYYXEzVDVXOUo5cGNwTG1xUVloTkE5MFlHQlVsb0JWQV9uWWZEano3ajdqNWUyLUJGR0RjQVcxeS1lcWNWS3FwOE5UODM3ODRqVFZsV2tNVnBtN25NbmNmYU5xR0xBdWVxdU92M3lReDFIRk1yc3V6SU5z?oc=5",
+          "sterne": "⭐⭐⭐"
+        },
+        {
+          "titel": "Hacker dringt über Mitarbeiterzugang bei Google ein und stiehlt Gemini-Code",
+          "zusammenfassung": "Über einen kompromittierten Mitarbeiterzugang gelang es einem Angreifer, tief in Googles Infrastruktur einzudringen und den wertvollen Code von Gemini zu entwenden.",
+          "einordnung": "Cybersecurity im Fokus",
+          "quelle": "WELT",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa0d6YkdoR0R1c0FkQXV6Y2dKWDR6YWxRRDlhUHA4RXlKb3BudTFKOVE1ZXU0Z0N4YnNvZUNKS3NobnZOd2J6eU8zMWE0eEJmMmJYNXRJcEFrbEVoU255bVA4TnVMQkpMSTlKZ0NjX0RlYXFDMUt4RG5lX2E5LTZMNTRad1ZmN3gtbkRtWjNlWjV4YlJxalU5Q1hmd0tlNGpxQzgyNVdyNEtua3RiTXloVUVkY29IVG41MDVTMjNmVHRMZ3VJMkp0bXpVdzBjeExhWGpuV0NYSQ?oc=5",
           "sterne": "⭐⭐⭐"
         }
       ]
     },
     {
-      "emoji": "💼",
-      "titel": "KI & Arbeit",
+      "emoji": "🍿",
+      "titel": "Mensch & Kultur",
       "fest": false,
       "artikel": [
         {
-          "titel": "KI-Probleme in der Arbeitswelt: Warum Firmen von KI ernüchtert sind - Spiegel",
-          "zusammenfassung": "Nach dem anfänglichen Hype macht sich in vielen Unternehmen Ernüchterung breit. Hohe Kosten, unklare Produktivitätsgewinne und Implementierungsprobleme sorgen für eine realistischere Sicht auf den KI-Einsatz im Büro.",
-          "einordnung": "",
-          "quelle": "Spiegel",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaDZLTG1Xd3MxVUtDR0lTb19rQlVVNG8zXzN5bkZoMFdueWwyNzYzRGlwVkVKVVdfbHg0RkF5VmZRQ1ZDV00xaG9OWXNRSU5MUDZzaWdYR0dicHBTU3BaRjFpWmpfRVotcUhWWkFvVGI3dkJUWlR6cGZvbUY5b0ZEbjdsUzNWYlFNempoc3dpTm5reE1qOG1ZcTh1bG5GbHc3OW9vZ0w1RW5pMjZKQjlLaGx3ZlVuUGl0UkpWelVtQnJvdnd1NlNVSER2SHZ4dGZkU09pQQ?oc=5",
-          "sterne": "⭐⭐⭐"
-        }
-      ]
-    },
-    {
-      "emoji": "🛒",
-      "titel": "KI im Alltag & Handel",
-      "fest": false,
-      "artikel": [
-        {
-          "titel": "KI-Agent goes shopping: Verschwindet die Produktmarke? - LTO.de",
-          "zusammenfassung": "Wenn autonome KI-Agenten künftig den Einkauf für Verbraucher übernehmen, könnte die klassische Markenloyalität an Bedeutung verlieren. Der Artikel beleuchtet die rechtlichen und marktwirtschaftlichen Konsequenzen dieses Wandels.",
-          "einordnung": "",
-          "quelle": "LTO.de",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZzFQbTBTbzViX1B4czE1eVZQT1RnR01uZnpPQlNTcnVOZ0h5RDh3TUFXbkdkSDBDWnlOYm4wZmc3VGY2UmpFMnBjS3N0WFNhaXNfQkg1TTl2QkoyUHYtRjBRMVdETzluRDFSYlBUdjltMVBGWl9NMDB0bFZfNVdMd1JkeDNmLVZ3SmY5NVZ4eDVsTHBGdnpTSA?oc=5",
-          "sterne": "⭐⭐"
-        },
-        {
-          "titel": "Ein einziger Prompt reicht: So findest du heraus, was die KI really über dich weiß - t3n",
-          "zusammenfassung": "Mit gezielten Prompts lässt sich herausfinden, welche Daten und Profile Sprachmodelle über einen gespeichert haben. Der Beitrag gibt praktische Tipps zur Überprüfung des eigenen digitalen Fußabdrucks bei KI-Diensten.",
-          "einordnung": "",
-          "quelle": "t3n",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRIdUFRbGE0Wnl6UVFYR1dVc0V6eURNOTFZT2V5ejNQanl4LWJHRG1jb1JpXzBYdTFvWGRhV0FXWGxqazRBZ1RXSWdIU295MkdZR0xncWhUZmY1RzY5MUE2M2VGRFB4TnBvaGV0UHppRzEtaEZZNjZWOXFOcGJvc0VwYXZEWC1Fd1pPT3NR?oc=5",
+          "titel": "Der schwule Mann hinter ChatGPT kommt ins Kino",
+          "zusammenfassung": "Die faszinierende Lebensgeschichte einer prägenden Persönlichkeit hinter der Entwicklung von ChatGPT wird verfilmt und kommt demnächst ins Kino.",
+          "einordnung": "Popkultur & KI",
+          "quelle": "Queer.de",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsYXRqZXdqNndsTHBIZG05NDBQcEN0Q0w0eFJsZXpDZ0Q4OV94LWdEazlYbXVVMlRFOG5GUWgyamtqSjZSRzY3TW9iSWxPZGhNNlpOMnQ1WWR3bFlmS1E?oc=5",
           "sterne": "⭐"
+        },
+        {
+          "titel": "Seit over 20 Jahren erforsche ich KI – darum habe ich keine Angst vor Superintelligenz - WELT",
+          "zusammenfassung": "Ein langjähriger KI-Forscher blickt auf zwei Jahrzehnte Arbeit zurück und erklärt in einem Gastbeitrag, warum er Untergangsszenarien rund um eine Superintelligenz skeptisch sieht.",
+          "einordnung": "Popkultur & KI",
+          "quelle": "WELT",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRUg2N3FlR0xETmpJTjNyS2hTcTBJV0l4UjdkWk5KeWFtMlMxS2ltTUo4eVZUZWk3bFRKZUhTczNLZ29kNG1SN0VqMDZYNkhZNnJaMXpPcEZMRFk1Z2l3WXhJdGhfQVRKazRwUmE2ZXdtVVoxLUhMTk9HT3hlUUxfZUJfd3NJY2ZETU9MalNhZFk2SHNMdUZTUkZMZDdIajVlZlN0Mm1iMnphVEJ1RW9uelFRc2pmVXYycER3LVpPdFhpSEpLM1l2Vm90Y3I3WEVLOWtwTGVKRjJEcXJJMUVFRkNCdUs?oc=5",
+          "sterne": "⭐⭐"
         }
       ]
     }
   ],
-  "generiert_um": "2026-12-29T14:07:09.651Z",
+  "generiert_um": "2026-12-31T13:36:12.932Z",
   "podcasts": [
     {
       "name": "Heise KI-Update",
       "desc": "Mo, Mi, Fr · mit The Decoder",
-      "episode": "KI–Update Deep-Dive: Macht KI uns besser oder dümmer? - Beides!",
-      "datum": "23.12.2026",
-      "dauer": "45 Min.",
+      "episode": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
+      "datum": "30.12.2026",
+      "dauer": "34 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/f1/22/9bf12286-42a8-2765-8a9d-91a07df6b535/mza_1407979254960059607.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/1rm6gMybQWnHePvY2eCpzp"
     },
     {
       "name": "Doppelgänger Tech Talk",
       "desc": "Glöckler & Klöckner · 2x pro Woche",
-      "episode": "Warum bremst McKinsey seine größten KI-Nutzer? #626",
-      "datum": "25.12.2026",
-      "dauer": "79 Min.",
+      "episode": "Jahresrückblick 2026: Unsere Predictions und Portfolios #627",
+      "datum": "29.12.2026",
+      "dauer": "87 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/96/12/e1/9612e1f9-9bc2-a1d2-8b29-36d414b0f85e/mza_14362010053483303385.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/3vBAacJIGDEb7hBHgdYlw3"
     },
     {
       "name": "OMR Podcast",
       "desc": "Philipp Westermeyer · Tech & Business",
-      "episode": "Zerstört KI euer Geschäftsmodell? Personio-Gründer Hanno Renner (#970)",
-      "datum": "27.12.2026",
-      "dauer": "64 Min.",
+      "episode": "Milliardenumsatz mit Aufbackbrötchen: Harry-Brot-Chef Thomas Blohm (#971)",
+      "datum": "30.12.2026",
+      "dauer": "74 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/05/26/e1052677-7242-8dee-615d-47e244e4975c/mza_612793993452847160.jpg/600x600bb.jpg",
       "spotify": "https://open.spotify.com/show/4rION5Qm2nPvDbzIB1wUiH"
     },
@@ -191,9 +199,9 @@
     {
       "name": "KI verstehen · Deutschlandfunk",
       "desc": "Wöchentlich · verständlich erklärt",
-      "episode": "Crashkurs Chatbots - Diese Einstellungen sollte jeder prüfen",
-      "datum": "24.12.2026",
-      "dauer": "35 Min.",
+      "episode": "Kritik und Hack: KI auf dem 40. Chaos Communication Congress",
+      "datum": "31.12.2026",
+      "dauer": "41 Min.",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c6/e3/d6/c6e3d6bd-e018-153d-939e-0aa7c6916b21/0.jpg/100x100bb.jpg",
       "spotify": "https://open.spotify.com/show/0rktSeF3DOjOyk2f0VPFwO"
     },
